@@ -20,31 +20,31 @@ TEAM | ROL | MIEMBROS DEL EQUIPO 👥
 
 # 2. Requisitos del proyecto 📝 
 
-La etapa de la recopilación y documentación de los requisitos es el punto de partida esencial en cualquier proyecto. En este proceso se establece el alcance, se delimitan las funcionalidades necesarias y se identifican las restricciones. En nuestro caso se dividen en función de cada tipo de usuario, para ello podemos distinguir varios tipos de usuarios:
+La etapa de la recopilación y documentación de los requisitos es el punto de partida esencial en cualquier proyecto. En este proceso se establece el alcance, se delimitan las funcionalidades necesarias y se identifican las restricciones. En nuestro caso se dividimos en función de cada tipo de usuario, para ello podemos distinguir varios tipos de usuarios:
 
-# Docentes 👤 :
+## Docentes 👤 :
 
-- **RF1.**   ☑️ Añadir, editar, borrar, mostrar información y planificar horarios de sus eventos
+- **RF1.** ☑️ Añadir, editar, borrar, mostrar información y planificar horarios de sus eventos
 - **RF2.** ☑️ Abrir eventos para recoger asistencia
 - **RF3.** ☑️ Generar Certificados de asistencia a los eventos
 - **RF4.** ☑️ Lanzar y gestionar encuestas de calidad
 - **RF5.** ☑️ Gestionar consultas
 
-# Alumnos👤:
-- **RF6.**  ☑️ Consultar los eventos       
-- **RF7.**  ☑️ Añadir los eventos a sus calendarios
-- **RF8.**  ☑️ Registrarse en un evento
-- **RF9.**  ☑️ Valorar un evento
+## Alumnos👤:
+- **RF6.** ☑️ Consultar los eventos       
+- **RF7.** ☑️ Añadir los eventos a sus calendarios
+- **RF8.** ☑️ Registrarse en un evento
+- **RF9.** ☑️ Valorar un evento
 - **RF10.** ☑️ Solicitar certificados de asistencia
-- **RF11.**  ☑️ Realizar consultas
+- **RF11.** ☑️ Realizar consultas
 - **RF12.** ☑️ Solicitar y recoger certificados de asistencia de un conjunto de eventos
 
-# Personal Administrativo 👤:
--**RF13.** Asignar alumnos a una asignatura
--**RF14.** Asignar Profesores a una asignatura
--**RF15.** Generar informes de la actividad organizativa
--**RF16.** Generar informes de la actividad asistencial
--**RF17.** Generar informes sobre los resultados de las encuestas
+## Personal Administrativo 👤:
+- **RF13.** ☑️ Asignar alumnos a una asignatura
+- **RF14.** ☑️ Asignar Profesores a una asignatura
+- **RF15.** ☑️ Generar informes de la actividad organizativa
+- **RF16.** ☑️ Generar informes de la actividad asistencial
+- **RF17.** ☑️ Generar informes sobre los resultados de las encuestas
 
 
 
