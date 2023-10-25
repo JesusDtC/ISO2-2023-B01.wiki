@@ -4,7 +4,7 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
 
 - Nos organizaremos en tres grupos:
 
-    Team 1| Requirementos & Analisis| Rubén 
+    Team 1| Requirementos & Analisis | Rubén 
 -- | -- | --
     Team 2 |Diseño| Jose Javier 
     Team 3 |Impelementación y pruebas|
@@ -20,6 +20,6 @@ FR1 | UC1 | 1 | It0 | Planificación UDP
 FR2 | UC1 | 1 | It1 | 
 
 
-
+jfh
 
 
