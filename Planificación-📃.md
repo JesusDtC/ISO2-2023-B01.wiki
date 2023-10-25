@@ -8,7 +8,7 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
   No siempre será así ya que en cada momento necesitaremos avanzar más en una u otras de las partes 
 
 
-TEAM | ROL | MIEMBRO DEL EQUIPO 👥
+TEAM | ROL | MIEMBROS DEL EQUIPO 👥
 -- | -- | -- 
 1️⃣  | Requerimentos & Analisis | JESÚS DÍAZ-TOLEDO CRIADO & GEORGI ANGELOV CHERVENYASHKI 
 2️⃣  |Diseño| JOSÉ JAVIER BOGADO CANDIA & IVÁN JIMÉNEZ QUINTANA
