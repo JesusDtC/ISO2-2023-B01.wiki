@@ -16,6 +16,7 @@ TEAM | ROL | MIEMBROS DEL EQUIPO 👥
 
 > [!Note]
 >  🚩 El director del proyecto será: Jesús Díaz- Toledo Criado
+
 >  🚩 El secretario: David Carrobles Illán 
 
 # 2. Requisitos del proyecto 📝 
