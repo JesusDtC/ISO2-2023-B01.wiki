@@ -1,6 +1,7 @@
 # Primera reunión 
 
-**Note**
+**Note** 
+
 Roles election and team groups creating
 
 2. Meetings schedule
