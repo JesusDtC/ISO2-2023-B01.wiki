@@ -1,5 +1,5 @@
 
-Desde la Escuela Superior de Informática en la asignatura de Ingeniería de Software 2 se nos plantea el siguiente problema, donde en la actualidad, la gestión de control de asistencia a eventos se ha convertido en un componente crítico para organizadores y participantes. Ya sea un congreso, una conferencia, un concierto o cualquier otro tipo de reunión, la capacidad de administrar eficazmente quién asiste a un evento y cómo se registra su participación es esencial para garantizar el éxito y la seguridad del mismo.
+Desde la Escuela Superior de Informática en la asignatura de Ingeniería de Software 2 se nos plantea el siguiente problema, en la actualidad, la gestión de control de asistencia a eventos se ha convertido en un componente crítico para organizadores y participantes. Ya sea un congreso, una conferencia, un concierto o cualquier otro tipo de reunión, la capacidad de administrar eficazmente quién asiste a un evento y cómo se registra su participación es esencial para garantizar el éxito y la seguridad del mismo.
 
 En este proyecto se centra en explorar cómo la metodología del Proceso Unificado de Desarrollo puede ser aplicada de manera efectiva en la gestión de control de asistencia a eventos. Examinaremos las etapas clave del PUD y cómo se pueden adaptar para gestionar proyectos de este tipo. 
 
