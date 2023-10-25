@@ -1,4 +1,5 @@
-# 1. Organización y roles del equipo
+# 1. Organización y roles del equipo :busts_in_silhouette:
+
 
 Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es compartir todos los roles en cada iteración, para que todos experimenten cada rol.
 
@@ -68,9 +69,7 @@ RF17 | UC1 | 1 | It1 | Generar informes de la actividad organizativa
 RF18 | UC1 | 1 | It1 | Generar informes de la actividad asistencial
 RF19 | UC1 | 1 | It1 | Generar informes sobre los resultados de las encuestas
 
-# 3. Tiempo estimado 
-
-:hourglass:
+# 3. Tiempo estimado :hourglass:
 
 INICIO | ELABORARACIÓN | CONSTRUCIÓN | TRANSICIÓN
 -- | -- | -- | --
@@ -82,7 +81,6 @@ REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | T
 -- | -- | -- | -- | -- | -- | -- | -- | --
 f | -- | -- | -- | -- | -- | -- | -- | --
 
-# 4. Calendario  
-:calendar:
+# 4. Calendario  :calendar:
 
-Deberemos cumplir el calendario.:hourglass:
+Deberemos cumplir el calendario.
