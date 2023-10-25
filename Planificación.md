@@ -1,4 +1,4 @@
-1. Organización y roles del equipo
+# 1. Organización y roles del equipo
 
 Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es compartir todos los roles en cada iteración, para que todos experimenten cada rol.
 
@@ -7,6 +7,8 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
     Grupo 1 Requisitos
     Grupo 2 Diseño
     Grupo 3 Testers
+
+# 2. Requisitos del proyecto
 
 
 
