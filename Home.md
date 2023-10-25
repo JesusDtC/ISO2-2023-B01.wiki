@@ -1,4 +1,4 @@
-
+#ffffff
 Nuestro equipo esta formado por los siguientes integrantes: 
 
 - JESÚS DÍAZ-TOLEDO CRIADO - Project manager
