@@ -10,9 +10,9 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
 
 TEAM | ROL | MIEMBROS DEL EQUIPO 👥
 -- | -- | -- 
-1️⃣  | Requerimentos & Analisis | JESÚS DÍAZ-TOLEDO CRIADO & GEORGI ANGELOV CHERVENYASHKI 
+1️⃣  | Requisitos & Análisis | JESÚS DÍAZ-TOLEDO CRIADO & GEORGI ANGELOV CHERVENYASHKI 
 2️⃣  |Diseño| JOSÉ JAVIER BOGADO CANDIA & IVÁN JIMÉNEZ QUINTANA
-3️⃣  |Impelementación y pruebas| RUBEN ROMERO FERNANDEZ MONGE & DAVID CARROBLES ILLÁN & ARTURO AVILÉS MORILLAS
+3️⃣  |Implementación & Pruebas| RUBEN ROMERO FERNANDEZ MONGE & DAVID CARROBLES ILLÁN & ARTURO AVILÉS MORILLAS
 
 > [!Note]
 >- 🚩 El director del proyecto será: Jesús Díaz- Toledo Criado
@@ -88,7 +88,7 @@ f | -- | -- | -- | -- | -- | -- | -- | --
 
 ***
 
-# 4. Calendario  📆 
+# 4. Calendarios  📆 
 
 >[!IMPORTANT]
 >En este primer calendario aparecerán simplemente el calendario de los trabajadores de días de reuniones, el día de la entrega y las entregas de las iteraciones según podemos ver en la leyenda de abajo.
