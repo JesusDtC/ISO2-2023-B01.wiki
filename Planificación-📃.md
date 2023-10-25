@@ -12,10 +12,9 @@ TEAM | ROL | MIEMBRO DEL EQUIPO 👥
 1️⃣  | Requerimentos & Analisis | JESÚS DÍAZ-TOLEDO CRIADO & GEORGI ANGELOV CHERVENYASHKI 
 2️⃣  |Diseño| JOSÉ JAVIER BOGADO CANDIA & IVÁN JIMÉNEZ QUINTANA
 3️⃣  |Impelementación y pruebas| RUBEN ROMERO FERNANDEZ MONGE & DAVID CARROBLES ILLÁN & ARTURO AVILÉS MORILLAS
-> [!WARNING]
-> Critical content demanding immediate user attention due to potential risks.
-- 🚩 El director del proyecto será: Jesús Díaz- Toledo Criado
-- 🚩 El secretario: David Carrobles Illán 
+> [!Note]
+> 🚩 El director del proyecto será: Jesús Díaz- Toledo Criado
+> 🚩 El secretario: David Carrobles Illán 
 
 
 # 2. Requisitos del proyecto 📝 
