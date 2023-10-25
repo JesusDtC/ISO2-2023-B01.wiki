@@ -11,4 +11,16 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
 # 2. Requisitos del proyecto
 
 
+<html>
+<body>
+<!--StartFragment-->
+
+FR# | UC | PRIORITY | ITERATION | DEFINITION
+-- | -- | -- | -- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
+
 
