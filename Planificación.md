@@ -14,13 +14,17 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
 
 
 
+
+
+INCICIO | ELABORARACIÓN | CONSTRUCIÓN | TRANSICIÓN
+-- | -- | -- | --
+It0 | It1 | It | It1
+
+
 FR# | UC | PRIORIDAD | ITERACION | DEFINICIÓN
 -- | -- | -- | -- | --
 FR1 | UC1 | 1 | It0 | Planificación UDP
 FR2 | UC1 | 1 | It1 | 
-
-
-
 
 
 
