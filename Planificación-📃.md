@@ -1,4 +1,4 @@
-# 1. Organización y roles del equipo 👥 
+# 1. Organización y roles  👥 
 
 
 Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es compartir todos los roles en cada iteración, para que todos experimenten cada rol.
@@ -9,12 +9,12 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
 
 TEAM | ROL | MIEMBRO DEL EQUIPO 👥
 -- | -- | -- 
-TEAM 1 | Requerimentos & Analisis | JESÚS DÍAZ-TOLEDO CRIADO & GEORGI ANGELOV CHERVENYASHKI 
-TEAM 2 |Diseño| JOSÉ JAVIER BOGADO CANDIA & IVÁN JIMÉNEZ QUINTANA
-Team 3 |Impelementación y pruebas| RUBEN ROMERO FERNANDEZ MONGE & DAVID CARROBLES ILLÁN & ARTURO AVILÉS MORILLAS
+1️⃣  | Requerimentos & Analisis | JESÚS DÍAZ-TOLEDO CRIADO & GEORGI ANGELOV CHERVENYASHKI 
+2️⃣  |Diseño| JOSÉ JAVIER BOGADO CANDIA & IVÁN JIMÉNEZ QUINTANA
+3️⃣  |Impelementación y pruebas| RUBEN ROMERO FERNANDEZ MONGE & DAVID CARROBLES ILLÁN & ARTURO AVILÉS MORILLAS
 
 - 🚩 El director del proyecto será: Jesús Díaz- Toledo Criado
-+ 🚩 El secretario: David Carrobles Illán 
+- 🚩 El secretario: David Carrobles Illán 
 
 
 # 2. Requisitos del proyecto 📝 
