@@ -12,10 +12,8 @@ TEAM 1 | Requerimentos & Analisis | JESÚS DÍAZ-TOLEDO CRIADO & GEORGI ANGELOV 
 TEAM 2 |Diseño| JOSÉ JAVIER BOGADO CANDIA & IVÁN JIMÉNEZ QUINTANA
 Team 3 |Impelementación y pruebas| RUBEN ROMERO FERNANDEZ MONGE & DAVID CARROBLES ILLÁN & ARTURO AVILÉS MORILLAS
 
-El director del proyecto será Jesús Díaz- Toledo Criado
-El secretario David Carrobles Illán 
-![UCLM-Symbole](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/60c100d2-9ba6-4f71-8f24-7f2423bf0ebc)
-
+El director del proyecto será: Jesús Díaz- Toledo Criado
+El secretario: David Carrobles Illán 
 
 
 
