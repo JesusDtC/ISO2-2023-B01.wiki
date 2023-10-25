@@ -6,7 +6,7 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
 
 
 
-TEAM | ROL | PERSONA
+TEAM | ROL | MIEMBRO DEL EQUIPO
 -- | -- | -- 
 TEAM 1 | Requerimentos & Analisis | JESÚS DÍAZ-TOLEDO CRIADO & GEORGI ANGELOV CHERVENYASHKI 
 TEAM 2 |Diseño| JOSÉ JAVIER BOGADO CANDIA & IVÁN JIMÉNEZ QUINTANA
