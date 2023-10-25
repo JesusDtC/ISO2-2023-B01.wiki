@@ -70,6 +70,8 @@ RF19 | UC1 | 1 | It1 | Generar informes sobre los resultados de las encuestas
 
 # 3. Tiempo estimado 
 
+
+
 INICIO | ELABORARACIÓN | CONSTRUCIÓN | TRANSICIÓN
 -- | -- | -- | --
 It0 | It1 | It | It1
