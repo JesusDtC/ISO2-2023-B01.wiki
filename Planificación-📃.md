@@ -13,8 +13,8 @@ TEAM | ROL | MIEMBRO DEL EQUIPO 👥
 2️⃣  |Diseño| JOSÉ JAVIER BOGADO CANDIA & IVÁN JIMÉNEZ QUINTANA
 3️⃣  |Impelementación y pruebas| RUBEN ROMERO FERNANDEZ MONGE & DAVID CARROBLES ILLÁN & ARTURO AVILÉS MORILLAS
 > [!Note]
-> 🚩 El director del proyecto será: Jesús Díaz- Toledo Criado
-> 🚩 El secretario: David Carrobles Illán 
+> - 🚩 El director del proyecto será: Jesús Díaz- Toledo Criado
+> - 🚩 El secretario: David Carrobles Illán 
 
 
 # 2. Requisitos del proyecto 📝 
