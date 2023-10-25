@@ -20,6 +20,11 @@ FR1 | UC1 | 1 | It0 | Planificación UDP
 FR2 | UC1 | 1 | It1 | 
 
 
-jfh
+
+
+REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING
+-- | -- | -- | -- | -- | -- | -- | -- | --
+f | -- | -- | -- | -- | -- | -- | -- | --
+
 
 
