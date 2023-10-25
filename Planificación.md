@@ -4,6 +4,13 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
 
 - Nos organizaremos en tres grupos:
 
+
+
+TEAM | ROL | PERSONA
+-- | -- | -- 
+1 | It1, It2, It3, It5 | It4, It6, It7, It8, It9
+
+
     Team 1| Requirementos & Analisis | Rubén 
 -- | -- | --
     Team 2 |Diseño| Jose Javier |
