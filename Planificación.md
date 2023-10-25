@@ -8,13 +8,11 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
 
 TEAM | ROL | PERSONA
 -- | -- | -- 
-1 | It1, It2, It3, It5 | It4, It6, It7, It8, It9
+TEAM 1 | Requerimentos & Analisis | 
+TEAM 2 |Diseño| Jose Javier 
+Team 3 |Impelementación y pruebas|
 
 
-    Team 1| Requirementos & Analisis | Rubén 
--- | -- | --
-    Team 2 |Diseño| Jose Javier |
-    Team 3 |Impelementación y pruebas|
 
 # 2. Requisitos del proyecto
 
