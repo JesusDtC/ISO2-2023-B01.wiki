@@ -14,7 +14,7 @@ Team 3 |Impelementación y pruebas| RUBEN ROMERO FERNANDEZ MONGE & DAVID CARROBL
 
 El director del proyecto será Jesús Díaz- Toledo Criado
 El secretario David Carrobles Illán 
-![UCLM-Symbol (1)](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/ccdcac95-e6f8-4989-812f-3c6d5e4bdf78)
+![UCLM-Symbole](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/60c100d2-9ba6-4f71-8f24-7f2423bf0ebc)
 
 
 
