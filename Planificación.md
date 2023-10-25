@@ -17,7 +17,7 @@ Team 3 |Impelementación y pruebas| RUBEN ROMERO FERNANDEZ MONGE & DAVID CARROBL
 - El secretario: David Carrobles Illán 
 
 
-# 2. Requisitos del proyecto
+# 2. Requisitos del proyecto :memo: :pencil:
 
 Los requisitos se dividen en función de cada tipo de usuario:
 
