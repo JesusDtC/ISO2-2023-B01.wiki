@@ -1,18 +1,16 @@
 # 1. Organización y roles  👥 
 
+> Nuestro proyecto consiste en la gestión de la asistencia, que se ha convertido en una necesidad, ya que abarca una amplia gama de actividades esenciales, desde clases de teoría y laboratorios hasta charlas divulgativas y reuniones directivas. Para abordar este desafío y mejorar la experiencia de estudiantes, profesores y personal administrativo, la Universidad de Castilla-La Mancha se ha propuesto implementar un servicio de Asistencia.
 
-Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es compartir todos los roles en cada iteración, para que todos experimenten cada rol.
+Nosotros como equipo sin experiencia hasta el momento, nuestra intención es compartir todos los roles de trabajo en cada iteración, para que todos experimenten cada rol. En un comienzo nuestro equipo de trabajo quedara ordenado de la siguiente forma, en tres grupos:
 
-- En un comienzo nuestro equipo de trabajo quedara ordenado de la siguiente forma, en tres grupos:
-
-  No siempre será así ya que en cada momento necesitaremos avanzar más en una u otras de las partes 
-
+En un comienzo comenzáremos tres en análisis y requisitos ya que es nuestra máxima prioridad hasta el momento, sin tener nuestro PUD bien definido no podemos avanzar el otras iteraciones. Por ello nuestro equipo se centrara en ello para poder seguir avanzando en el proyecto en los demás campos que se nos afronte en un futuro.
 
 TEAM | ROL | MIEMBROS DEL EQUIPO 👥
 -- | -- | -- 
-1️⃣  | Requisitos & Análisis | JESÚS DÍAZ-TOLEDO CRIADO & GEORGI ANGELOV CHERVENYASHKI 
+1️⃣  | Requisitos & Análisis | JESÚS DÍAZ-TOLEDO CRIADO & GEORGI ANGELOV CHERVENYASHKI & DAVID CARROBLES ILLÁN
 2️⃣  |Diseño| JOSÉ JAVIER BOGADO CANDIA & IVÁN JIMÉNEZ QUINTANA
-3️⃣  |Implementación & Pruebas| RUBEN ROMERO FERNANDEZ MONGE & DAVID CARROBLES ILLÁN & ARTURO AVILÉS MORILLAS
+3️⃣  |Implementación & Pruebas| RUBEN ROMERO FERNANDEZ MONGE  & ARTURO AVILÉS MORILLAS
 
 > [!Note]
 >- 🚩 El director del proyecto será: Jesús Díaz- Toledo Criado
