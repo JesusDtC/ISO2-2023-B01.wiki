@@ -84,6 +84,6 @@ f | -- | -- | -- | -- | -- | -- | -- | --
 # 4. Calendario  📆 
 
 >[!IMPORTANT]
->Este primer calendario aparecerán simplemente los días de reuniones, el día de la entrega y los días de entrega de las iteraciones según podemos ver en la leyenda de abajo.
-https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA?e=EWbz7T
+>En este primer calendario aparecerán simplemente los días de reuniones, el día de la entrega y los días de entrega de las iteraciones según podemos ver en la leyenda de abajo.
+>- https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA?e=EWbz7T
 Deberemos cumplir el calendario.
