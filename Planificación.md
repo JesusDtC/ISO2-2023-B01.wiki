@@ -14,10 +14,21 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
 
 
 FR# | UC | PRIORIDAD | ITERACION | DEFINICIÓN
+-- | -- | -- | -- | --
 FR1 | UC1 | 1 | It0 | Planificación UDP
 FR2 | UC1 | 1 | It1 | 
 
+<html>
+<body>
+<!--StartFragment-->
 
+FR | Name
+-- | --
+FR.BO.01 | Business information management
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 
