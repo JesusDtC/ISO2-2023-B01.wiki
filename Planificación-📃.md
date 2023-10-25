@@ -5,7 +5,7 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
 
 - En un comienzo nuestro equipo de trabajo quedara ordenado de la siguiente forma, en tres grupos:
 
-  No siempre será así ya que en cada momento necesitaremos avanzar más en una u otras de las partes: 
+  No siempre será así ya que en cada momento necesitaremos avanzar más en una u otras de las partes 
 
 
 TEAM | ROL | MIEMBRO DEL EQUIPO 👥
