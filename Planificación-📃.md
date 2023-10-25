@@ -15,9 +15,10 @@ TEAM | ROL | MIEMBROS DEL EQUIPO 👥
 3️⃣  |Impelementación y pruebas| RUBEN ROMERO FERNANDEZ MONGE & DAVID CARROBLES ILLÁN & ARTURO AVILÉS MORILLAS
 
 > [!Note]
->  🚩 El director del proyecto será: Jesús Díaz- Toledo Criado
-> [!Note]
->  🚩 El secretario: David Carrobles Illán 
+>- 🚩 El director del proyecto será: Jesús Díaz- Toledo Criado
+>- 🚩 El secretario: David Carrobles Illán 
+
+***
 
 # 2. Requisitos del proyecto 📝 
 
@@ -71,6 +72,8 @@ RF17 | UC1 | 1 | It1 | Generar informes de la actividad organizativa
 RF18 | UC1 | 1 | It1 | Generar informes de la actividad asistencial
 RF19 | UC1 | 1 | It1 | Generar informes sobre los resultados de las encuestas
 
+***
+
 # 3. Tiempo estimado ⌛ 
 
 INICIO | ELABORARACIÓN | CONSTRUCIÓN | TRANSICIÓN
@@ -82,6 +85,8 @@ It0 | It1 | It | It1
 REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING
 -- | -- | -- | -- | -- | -- | -- | -- | --
 f | -- | -- | -- | -- | -- | -- | -- | --
+
+***
 
 # 4. Calendario  📆 
 
