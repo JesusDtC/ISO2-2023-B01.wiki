@@ -8,9 +8,9 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
 
 TEAM | ROL | PERSONA
 -- | -- | -- 
-TEAM 1 | Requerimentos & Analisis | 
-TEAM 2 |Diseño| Jose Javier 
-Team 3 |Impelementación y pruebas|
+TEAM 1 | Requerimentos & Analisis | JESÚS DÍAZ-TOLEDO CRIADO & GEORGI ANGELOV CHERVENYASHKI 
+TEAM 2 |Diseño| JOSÉ JAVIER BOGADO CANDIA & 
+Team 3 |Impelementación y pruebas|  &
 
 
 
