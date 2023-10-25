@@ -4,7 +4,8 @@
 Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es compartir todos los roles en cada iteración, para que todos experimenten cada rol.
 
 - En un comienzo nuestro equipo de trabajo quedara ordenado de la siguiente forma, en tres grupos:
-
+![UCLM-Symbol](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/fb3bd18d-e5a1-4a52-97fe-bda7d3be9089)
+<img src="https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/fb3bd18d-e5a1-4a52-97fe-bda7d3be9089" width="48">
 
 
 TEAM | ROL | MIEMBRO DEL EQUIPO 👥
