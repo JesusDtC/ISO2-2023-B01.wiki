@@ -4,9 +4,9 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
 
 - Nos organizaremos en tres grupos:
 
-    Team 1| Requirementos & Analisis| 
-    -- | -- | --
-    Team 2 |Diseño|
+    Team 1| Requirementos & Analisis| Rubén 
+-- | -- | --
+    Team 2 |Diseño| Jose Javier 
     Team 3 |Impelementación y pruebas|
 
 # 2. Requisitos del proyecto
