@@ -1,4 +1,4 @@
-# 1. Organización y roles del equipo :busts_in_silhouette:
+# 1. Organización y roles del equipo 👥 
 
 
 Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es compartir todos los roles en cada iteración, para que todos experimenten cada rol.
@@ -17,7 +17,7 @@ Team 3 |Impelementación y pruebas| RUBEN ROMERO FERNANDEZ MONGE & DAVID CARROBL
 - El secretario: David Carrobles Illán 
 
 
-# 2. Requisitos del proyecto :memo: :pencil:
+# 2. Requisitos del proyecto 📝 
 
 Los requisitos se dividen en función de cada tipo de usuario:
 
@@ -69,7 +69,7 @@ RF17 | UC1 | 1 | It1 | Generar informes de la actividad organizativa
 RF18 | UC1 | 1 | It1 | Generar informes de la actividad asistencial
 RF19 | UC1 | 1 | It1 | Generar informes sobre los resultados de las encuestas
 
-# 3. Tiempo estimado :hourglass:
+# 3. Tiempo estimado ⌛ 
 
 INICIO | ELABORARACIÓN | CONSTRUCIÓN | TRANSICIÓN
 -- | -- | -- | --
@@ -81,6 +81,6 @@ REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | T
 -- | -- | -- | -- | -- | -- | -- | -- | --
 f | -- | -- | -- | -- | -- | -- | -- | --
 
-# 4. Calendario  :calendar:
+# 4. Calendario  📆 
 
 Deberemos cumplir el calendario.
