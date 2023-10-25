@@ -70,7 +70,7 @@ RF19 | UC1 | 1 | It1 | Generar informes sobre los resultados de las encuestas
 
 # 3. Tiempo estimado 
 
-
+:hourglass:
 
 INICIO | ELABORARACIÓN | CONSTRUCIÓN | TRANSICIÓN
 -- | -- | -- | --
@@ -82,6 +82,7 @@ REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | T
 -- | -- | -- | -- | -- | -- | -- | -- | --
 f | -- | -- | -- | -- | -- | -- | -- | --
 
-# 4. Calendario # :calendar:
-[!IMPORTANT]
+# 4. Calendario  
+:calendar:
+
 Deberemos cumplir el calendario.:hourglass:
