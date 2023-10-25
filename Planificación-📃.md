@@ -16,6 +16,7 @@ TEAM | ROL | MIEMBRO DEL EQUIPO 👥
 > - 🚩 El director del proyecto será: Jesús Díaz- Toledo Criado
 > - 🚩 El secretario: David Carrobles Illán 
 
+![UCLM-Symbol](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/fb3bd18d-e5a1-4a52-97fe-bda7d3be9089)
 
 # 2. Requisitos del proyecto 📝 
 
