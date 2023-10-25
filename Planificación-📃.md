@@ -13,8 +13,8 @@ TEAM 1 | Requerimentos & Analisis | JESÚS DÍAZ-TOLEDO CRIADO & GEORGI ANGELOV 
 TEAM 2 |Diseño| JOSÉ JAVIER BOGADO CANDIA & IVÁN JIMÉNEZ QUINTANA
 Team 3 |Impelementación y pruebas| RUBEN ROMERO FERNANDEZ MONGE & DAVID CARROBLES ILLÁN & ARTURO AVILÉS MORILLAS
 
-🚩 El director del proyecto será: Jesús Díaz- Toledo Criado
-🚩 El secretario: David Carrobles Illán 
+- 🚩 El director del proyecto será: Jesús Díaz- Toledo Criado
++ 🚩 El secretario: David Carrobles Illán 
 
 
 # 2. Requisitos del proyecto 📝 
