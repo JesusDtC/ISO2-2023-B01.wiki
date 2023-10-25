@@ -16,7 +16,6 @@ El director del proyecto será: Jesús Díaz- Toledo Criado
 El secretario: David Carrobles Illán 
 
 
-
 # 2. Requisitos del proyecto
 
 Los requisitos se dividen en función de cada tipo de usuario:
