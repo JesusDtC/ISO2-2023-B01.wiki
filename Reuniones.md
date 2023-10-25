@@ -1,5 +1,5 @@
 # Primera reunión 
-:round_pushpin: CASA
+:round_pushpin:Reunión 0
 # Segunda reunión 
 
 # Tercera reunión 
