@@ -1,6 +1,5 @@
 # Primera reunión 
 
-PLANNING FOR THIS MEETING:
 [!IMPORTANT]
 Roles election and team groups creating
 
