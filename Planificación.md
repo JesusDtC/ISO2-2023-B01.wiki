@@ -4,9 +4,10 @@ Ya que nuestra experiencia hasta el momento es ninguna, nuestra intención es co
 
 - Nos organizaremos en tres grupos:
 
-    Grupo 1 Requisitos
-    Grupo 2 Diseño
-    Grupo 3 Testers
+    Team 1| Requirementos & Analisis| 
+    -- | -- | --
+    Team 2 |Diseño|
+    Team 3 |Impelementación y pruebas|
 
 # 2. Requisitos del proyecto
 
