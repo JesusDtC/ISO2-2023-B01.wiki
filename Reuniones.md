@@ -7,6 +7,9 @@ PLANNING FOR THIS MEETING:
 3. First touch with the project statement
 4. Functional requirements
 
+
+1. Rold dajsh
+
 # Segunda reunión 
 
 # Tercera reunión 
