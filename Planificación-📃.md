@@ -87,7 +87,7 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 
 | REC  | UC   | DEFINITION                            | PRIORITY | REQS | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 | ---- | ---- | ------------------------------------ | -------- | ---- | -------- | ------ | -------------- | ------- |
-| RF1  | UC1  | Poder registrarse y hacer login      | 1        | 10   | 5        | 8      | 4              | 3       |
+| RF1  | UC1  | Poder registrarse y hacer login      | 1        | 4   | 5        | 8      | 4              | 3       |
 | RF2  | UC2  | Añadir, editar, borrar, mostrar información y planificar horarios de sus eventos | 2 | 8 | 4 | 9 | 6 | 5 |
 | RF3  | UC3  | Abrir eventos para recoger asistencia | 4 | 4 | 2 | 7 | 9 | 6 |
 | RF4  | UC4  | Generar número, código QR o Bluetooth para los asistentes | 5 | 2 | 1 | 9 | 8 | 6 |
