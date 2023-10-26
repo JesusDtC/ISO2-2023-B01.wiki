@@ -105,7 +105,7 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 | RF16 | UC16 | Asignar Profesores a una asignatura | 2 | 8 | 4 | 8 | 5 | 2 |
 | RF17 | UC17 | Generar informes de la actividad organizativa | 7 | 4 | 7 | 10 | 9 | 6 |
 | RF18 | UC18 | Generar informes de la actividad asistencial | 7 | 4 | 8 | 10 | 9 | 6 |
-| RF19 | UC19 | Generar informes sobre los resultados de las encuestas | 7 | 0 | 0 | 10 | 9 | 5 |
+| RF19 | UC19 | Generar informes sobre los resultados de las encuestas | 7 | 6 | 0 | 10 | 9 | 5 |
 
 
 
