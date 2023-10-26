@@ -60,9 +60,9 @@ RF5 | UC4 | 1 | It1 | Generar número, código QR o Bluetooth para los asistente
 RF6 | UC5 | 1 | It1 | Generar Certificados de asistencia a los eventos
 RF7 | UC6 | 1 | It1 | Lanzar y gestionar encuestas de calidad
 RF8 | UC7 | 1 | It1 | Gestionar consultas y listados parametrizables
-RF9 | UC8 | 1 | It1 | Consultar los eventos  
-RF10 | UC10 | 1 | It1 | Añadir los eventos a sus calendarios
-RF11 | UC11 | 2 | It1 | Registrarse en un evento
+RF9 | UC8 | 3 | It1 | Consultar los eventos  
+RF10 | UC10 | 3 | It1 | Añadir los eventos a sus calendarios
+RF11 | UC11 | 3 | It1 | Registrarse en un evento
 RF12 | UC12 | 1 | It1 | Valorar un evento
 RF13 | UC13 | 1 | It1 | Solicitar certificados de asistencia
 RF14 | UC14 | 1 | It1 | Realizar consultas
