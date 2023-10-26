@@ -84,7 +84,7 @@ INICIO | ELABORARACIÓN | CONSTRUCIÓN | TRANSICIÓN
 It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 
 
-## 3.1 Estimado Servidor
+## 3.1 Estimación Servidor
 | REC  | UC   | DEFINITION                            | PRIORITY | REQS | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 | ---- | ---- | ------------------------------------ | -------- | ---- | -------- | ------ | -------------- | ------- |
 | RF1  | UC1  | Poder registrarse y hacer login      | 1        | 3   | 4        | 5      | 4              | 3       |
@@ -108,6 +108,36 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 | RF19 | UC19 | Generar informes sobre los resultados de las encuestas | 7 | 3 | 3 | 7 | 5 | 4 |
 
 
+## 3.2 Estimación Docentes
+| REC  | UC   | DEFINITION                            | PRIORITY | REQS | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
+| ---- | ---- | ------------------------------------ | -------- | ---- | -------- | ------ | -------------- | ------- |
+| RF1  | UC1 | Poder registrarse y hacer login | 1 | 3 | 4 | 5 | 4 | 3 |
+| RF2  | UC2  | Añadir, editar, borrar, mostrar información y planificar horarios de sus eventos | 2 | 2 | 4 | 5 | 3 | 2 |
+| RF3  | UC3  | Abrir eventos para recoger asistencia | 4 | 2 | 2 | 4 | 4 | 3 |
+| RF4  | UC4  | Generar número, código QR o Bluetooth para los asistentes | 2 | 2 | 1 | 5 | 4 | 2 |
+| RF5  | UC5  | Generar Certificados de asistencia a los eventos | 6 | 2 | 1 | 4 | 3 | 3 |
+| RF6  | UC6  | Lanzar y gestionar encuestas de calidad | 5 | 3 | 2 | 4 | 5 | 2 |
+| RF7  | UC7  | Gestionar consultas y listados parametrizables | 5 | 3 | 5 | 7 | 6 | 4 |
+
+
+## 3.3 Estimación Asistentes
+| RF1  | UC1 | Poder registrarse y hacer login | 1 | 3 | 4 | 5 | 4 | 3 |
+| RF8  | UC2  | Consultar los eventos | 3 | 3 | 3 | 6 | 5 | 3 |
+| RF9  | UC3  | Añadir los eventos a sus calendarios | 4 | 4 | 2 | 5 | 4 | 4 |
+| RF10 | UC4 | Registrarse en un evento | 3 | 2 | 3 | 6 | 5 | 3 |
+| RF11 | UC5 | Valorar un evento | 4 | 4 | 2 | 6 | 4 | 3 |
+| RF12 | UC6 | Solicitar certificados de asistencia | 6 | 2 | 1 | 5 | 6 | 2 |
+| RF13 | UC7 | Realizar consultas | 3 | 1 | 3 | 6 | 5 | 2 |
+| RF14 | UC7 | Solicitar y recoger certificados de asistencia de un conjunto de eventos | 6 | 2 | 1 | 4 | 3 | 1 |
+
+
+## 3.4 Estimación Personal Administrativo
+| RF1  | UC1 | Poder registrarse y hacer login | 1 | 3 | 4 | 5 | 4 | 3 |
+| RF15 | UC2 | Asignar alumnos a una asignatura | 2 | 2 | 4 | 6 | 5 | 2 |
+| RF16 | UC3 | Asignar Profesores a una asignatura | 2 | 1 | 4 | 6 | 5 | 2 |
+| RF17 | UC4 | Generar informes de la actividad organizativa | 7 | 3 | 2 | 8 | 7 | 3 |
+| RF18 | UC5 | Generar informes de la actividad asistencial | 7 | 2 | 3 | 9 | 6 | 3 |
+| RF19 | UC6 | Generar informes sobre los resultados de las encuestas | 7 | 3 | 3 | 7 | 5 | 4 |
 
 ***
 
