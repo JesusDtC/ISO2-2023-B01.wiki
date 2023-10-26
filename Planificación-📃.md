@@ -54,24 +54,24 @@ La etapa de la recopilación y documentación de los requisitos es el punto de p
 FR# | UC | PRIORIDAD | ITERACION | DEFINICIÓN
 -- | -- | -- | -- | --
 RF1 | UC1 | 1 | It1 | Poder registrarse y hacer login
-RF2 | UC2 | 2 | It1 | Añadir, editar, borrar, mostrar información y planificar horarios de sus eventos
-RF3 | UC3 | 4 | It1 | Abrir eventos para recoger asistencia
-RF4 | UC4 | 5 | It1 | Generar número, código QR o Bluetooth para los asistentes
-RF5 | UC5 | 6 | It1 | Generar Certificados de asistencia a los eventos
-RF6 | UC6 | 5 | It1 | Lanzar y gestionar encuestas de calidad
-RF7 | UC7 | 5 | It1 | Gestionar consultas y listados parametrizables
-RF8 | UC8 | 3 | It1 | Consultar los eventos  
-RF9 | UC9 | 4 | It1 | Añadir los eventos a sus calendarios
-RF10 | UC10 | 3 | It1 | Registrarse en un evento
-RF11 | UC11 | 4 | It1 | Valorar un evento
-RF12 | UC12 | 6 | It1 | Solicitar certificados de asistencia
-RF13 | UC13 | 3 | It1 | Realizar consultas
-RF14 | UC14 | 6 | It1 | Solicitar y recoger certificados de asistencia de un conjunto de eventos
-RF15 | UC15 | 2 | It1 | Asignar alumnos a una asignatura
-RF16 | UC16 | 2 | It1 | Asignar Profesores a una asignatura
-RF17 | UC17 | 7 | It1 | Generar informes de la actividad organizativa
-RF18 | UC18 | 7 | It1 | Generar informes de la actividad asistencial
-RF19 | UC19 | 7 | It1 | Generar informes sobre los resultados de las encuestas
+RF2 | UC2 | 2 | It2 | Añadir, editar, borrar, mostrar información y planificar horarios de sus eventos
+RF3 | UC3 | 4 | It4 | Abrir eventos para recoger asistencia
+RF4 | UC4 | 5 | It5 | Generar número, código QR o Bluetooth para los asistentes
+RF5 | UC5 | 6 | It6 | Generar Certificados de asistencia a los eventos
+RF6 | UC6 | 5 | It5 | Lanzar y gestionar encuestas de calidad
+RF7 | UC7 | 5 | It5 | Gestionar consultas y listados parametrizables
+RF8 | UC8 | 3 | It3 | Consultar los eventos  
+RF9 | UC9 | 4 | It4 | Añadir los eventos a sus calendarios
+RF10 | UC10 | 3 | It3 | Registrarse en un evento
+RF11 | UC11 | 4 | It4 | Valorar un evento
+RF12 | UC12 | 6 | It6 | Solicitar certificados de asistencia
+RF13 | UC13 | 3 | It3 | Realizar consultas
+RF14 | UC14 | 6 | It6 | Solicitar y recoger certificados de asistencia de un conjunto de eventos
+RF15 | UC15 | 2 | It2 | Asignar alumnos a una asignatura
+RF16 | UC16 | 2 | It2 | Asignar Profesores a una asignatura
+RF17 | UC17 | 7 | It7 | Generar informes de la actividad organizativa
+RF18 | UC18 | 7 | It7 | Generar informes de la actividad asistencial
+RF19 | UC19 | 7 | It7 | Generar informes sobre los resultados de las encuestas
 ***
 
 # 3. Tiempo estimado ⌛ 
