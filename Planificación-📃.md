@@ -89,7 +89,7 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 | ---- | ---- | ------------------------------------ | -------- | ---- | -------- | ------ | -------------- | ------- |
 | RF1  | UC1  | Poder registrarse y hacer login      | 1        | 10   | 5        | 8      | 4              | 3       |
 | RF2  | UC2  | Añadir, editar, borrar, mostrar información y planificar horarios de sus eventos | 2 | 8 | 4 | 9 | 6 | 5 |
-| RF3  | UC3  | Abrir eventos para recoger asistencia | 4 | 4 | 2 | 7 | 10 | 6 |
+| RF3  | UC3  | Abrir eventos para recoger asistencia | 4 | 4 | 2 | 7 | 9 | 6 |
 | RF4  | UC4  | Generar número, código QR o Bluetooth para los asistentes | 5 | 2 | 1 | 9 | 8 | 6 |
 | RF5  | UC5  | Generar Certificados de asistencia a los eventos | 6 | 2 | 1 | 9 | 9 | 7 |
 | RF6  | UC6  | Lanzar y gestionar encuestas de calidad | 5 | 3 | 5 | 8 | 7 | 5 |
@@ -105,7 +105,7 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 | RF16 | UC16 | Asignar Profesores a una asignatura | 2 | 8 | 4 | 8 | 5 | 2 |
 | RF17 | UC17 | Generar informes de la actividad organizativa | 7 | 4 | 7 | 10 | 9 | 6 |
 | RF18 | UC18 | Generar informes de la actividad asistencial | 7 | 4 | 8 | 10 | 9 | 6 |
-| RF19 | UC19 | Generar informes sobre los resultados de las encuestas | 7 | 6 | 0 | 10 | 9 | 5 |
+| RF19 | UC19 | Generar informes sobre los resultados de las encuestas | 7 | 6 | 8 | 9 | 9 | 5 |
 
 
 
