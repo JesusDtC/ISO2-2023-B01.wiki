@@ -122,6 +122,7 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 
 ## 3.3 Estimación Asistentes
 | REC  | UC   | DEFINITION                            | PRIORITY | REQS | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
+| ---- | ---- | ------------------------------------ | -------- | ---- | -------- | ------ | -------------- | ------- |
 | RF1  | UC1 | Poder registrarse y hacer login | 1 | 3 | 4 | 5 | 4 | 3 |
 | RF8  | UC2  | Consultar los eventos | 3 | 3 | 3 | 6 | 5 | 3 |
 | RF9  | UC3  | Añadir los eventos a sus calendarios | 4 | 4 | 2 | 5 | 4 | 4 |
@@ -134,6 +135,7 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 
 ## 3.4 Estimación Personal Administrativo
 | REC  | UC   | DEFINITION                            | PRIORITY | REQS | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
+| ---- | ---- | ------------------------------------ | -------- | ---- | -------- | ------ | -------------- | ------- |
 | RF1  | UC1 | Poder registrarse y hacer login | 1 | 3 | 4 | 5 | 4 | 3 |
 | RF15 | UC2 | Asignar alumnos a una asignatura | 2 | 2 | 4 | 6 | 5 | 2 |
 | RF16 | UC3 | Asignar Profesores a una asignatura | 2 | 1 | 4 | 6 | 5 | 2 |
