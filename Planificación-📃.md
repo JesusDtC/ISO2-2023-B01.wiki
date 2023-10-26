@@ -78,7 +78,7 @@ RF19 | UC19 | 7 | It7 | Generar informes sobre los resultados de las encuestas
 
 INICIO | ELABORARACIÓN | CONSTRUCIÓN | TRANSICIÓN
 -- | -- | -- | --
-It0 | It1 | It | It1
+It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 
 
 
