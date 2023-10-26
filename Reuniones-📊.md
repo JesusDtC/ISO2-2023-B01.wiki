@@ -1,7 +1,7 @@
 # 📍Primera reunión 
 > [!IMPORTANT]
-> {Día 0.
-dia ejemplo}
+> 1. apunte 1
+> 2. apunte 2
 # 📍Segunda reunión 
 > [!IMPORTANT]
 > D.
