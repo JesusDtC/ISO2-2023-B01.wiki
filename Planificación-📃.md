@@ -84,7 +84,7 @@ INICIO | ELABORARACIÓN | CONSTRUCIÓN | TRANSICIÓN
 It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 
 
-
+## 3.1 Estimado Servidor
 | REC  | UC   | DEFINITION                            | PRIORITY | REQS | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
 | ---- | ---- | ------------------------------------ | -------- | ---- | -------- | ------ | -------------- | ------- |
 | RF1  | UC1  | Poder registrarse y hacer login      | 1        | 4   | 5        | 8      | 4              | 3       |
