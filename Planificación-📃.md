@@ -100,12 +100,12 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 | RF11 | UC11 | Valorar un evento | 4 | 4 | 2 | 7 | 6 | 4 |
 | RF12 | UC12 | Solicitar certificados de asistencia | 6 | 2 | 1 | 9 | 9 | 7 |
 | RF13 | UC13 | Realizar consultas | 3 | 6 | 3 | 6 | 5 | 3 |
-| RF14 | UC14 | Solicitar y recoger certificados de asistencia de un conjunto de eventos | 6 | 2 | 1 | 9 | 9 | 7 |
+| RF14 | UC14 | Solicitar y recoger certificados de asistencia de un conjunto de eventos | 6 | 2 | 1 | 9 | 7 | 7 |
 | RF15 | UC15 | Asignar alumnos a una asignatura | 2 | 8 | 4 | 8 | 5 | 2 |
 | RF16 | UC16 | Asignar Profesores a una asignatura | 2 | 8 | 4 | 8 | 5 | 2 |
-| RF17 | UC17 | Generar informes de la actividad organizativa | 7 | 4 | 7 | 10 | 9 | 6 |
-| RF18 | UC18 | Generar informes de la actividad asistencial | 7 | 4 | 8 | 10 | 9 | 6 |
-| RF19 | UC19 | Generar informes sobre los resultados de las encuestas | 7 | 6 | 8 | 9 | 9 | 5 |
+| RF17 | UC17 | Generar informes de la actividad organizativa | 7 | 4 | 2 | 8 | 7 | 6 |
+| RF18 | UC18 | Generar informes de la actividad asistencial | 7 | 4 | 3 | 9 | 6 | 6 |
+| RF19 | UC19 | Generar informes sobre los resultados de las encuestas | 7 | 5 | 3 | 7 | 5 | 5 |
 
 
 
