@@ -85,27 +85,28 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 
 
 
-REC | UC | DEFINITION | PRIORITY | REQS | ANALYSIS | DESING | IMPLEMENTATION | TESTING
--- | -- | -- | -- | -- | -- | -- | -- | --
-RF1 | UC1 | Poder registrarse y hacer login | 1
-RF2 | UC2 | Añadir, editar, borrar, mostrar información y planificar horarios de sus eventos | 2 
-RF3 | UC3 | Abrir eventos para recoger asistencia | 4
-RF4 | UC4 | Generar número, código QR o Bluetooth para los asistentes | 5 |
-RF5 | UC5 | Generar Certificados de asistencia a los eventos | 6 | 
-RF6 | UC6 | Lanzar y gestionar encuestas de calidad | 5 |
-RF7 | UC7 | Gestionar consultas y listados parametrizables | 5 |
-RF8 | UC8 | Consultar los eventos  | 3 |
-RF9 | UC9 | Añadir los eventos a sus calendarios | 4 |
-RF10 | UC10 | Registrarse en un evento | 3 | 
-RF11 | UC11 | Valorar un evento | 4 | 
-RF12 | UC12 | Solicitar certificados de asistencia | 6 |
-RF13 | UC13 | Realizar consultas | 3 |
-RF14 | UC14 | Solicitar y recoger certificados de asistencia de un conjunto de eventos | 6 |
-RF15 | UC15 | Asignar alumnos a una asignatura | 2 |
-RF16 | UC16 | Asignar Profesores a una asignatura | 2 |
-RF17 | UC17 | Generar informes de la actividad organizativa | 7 |
-RF18 | UC18 | Generar informes de la actividad asistencial | 7 |
-RF19 | UC19 | Generar informes sobre los resultados de las encuestas | 7 |
+| REC  | UC   | DEFINITION                            | PRIORITY | REQS | ANALYSIS | DESIGN | IMPLEMENTATION | TESTING |
+| ---- | ---- | ------------------------------------ | -------- | ---- | -------- | ------ | -------------- | ------- |
+| RF1  | UC1  | Poder registrarse y hacer login      | 1        | 10   | 0        | 2      | 4              | 2       |
+| RF2  | UC2  | Añadir, editar, borrar, mostrar información y planificar horarios de sus eventos | 2 | 8 | 0 | 4 | 6 | 4 |
+| RF3  | UC3  | Abrir eventos para recoger asistencia | 4 | 4 | 0 | 8 | 10 | 6 |
+| RF4  | UC4  | Generar número, código QR o Bluetooth para los asistentes | 5 | 2 | 0 | 10 | 8 | 6 |
+| RF5  | UC5  | Generar Certificados de asistencia a los eventos | 6 | 2 | 0 | 10 | 10 | 8 |
+| RF6  | UC6  | Lanzar y gestionar encuestas de calidad | 5 | 3 | 0 | 8 | 10 | 6 |
+| RF7  | UC7  | Gestionar consultas y listados parametrizables | 5 | 3 | 0 | 6 | 8 | 6 |
+| RF8  | UC8  | Consultar los eventos | 3 | 6 | 0 | 4 | 6 | 4 |
+| RF9  | UC9  | Añadir los eventos a sus calendarios | 4 | 4 | 0 | 6 | 6 | 4 |
+| RF10 | UC10 | Registrarse en un evento | 3 | 6 | 0 | 4 | 4 | 4 |
+| RF11 | UC11 | Valorar un evento | 4 | 4 | 0 | 6 | 6 | 4 |
+| RF12 | UC12 | Solicitar certificados de asistencia | 6 | 2 | 0 | 8 | 8 | 8 |
+| RF13 | UC13 | Realizar consultas | 3 | 6 | 0 | 4 | 4 | 4 |
+| RF14 | UC14 | Solicitar y recoger certificados de asistencia de un conjunto de eventos | 6 | 2 | 0 | 8 | 8 | 8 |
+| RF15 | UC15 | Asignar alumnos a una asignatura | 2 | 8 | 0 | 2 | 4 | 2 |
+| RF16 | UC16 | Asignar Profesores a una asignatura | 2 | 8 | 0 | 2 | 4 | 2 |
+| RF17 | UC17 | Generar informes de la actividad organizativa | 7 | 0 | 0 | 10 | 10 | 10 |
+| RF18 | UC18 | Generar informes de la actividad asistencial | 7 | 0 | 0 | 10 | 10 | 10 |
+| RF19 | UC19 | Generar informes sobre los resultados de las encuestas | 7 | 0 | 0 | 10 | 10 | 10 |
+
 
 ***
 
