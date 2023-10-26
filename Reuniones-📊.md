@@ -1,7 +1,7 @@
 # 📍Primera reunión 
 > [!IMPORTANT]
 > Día 0.
-> JDWEJIWD
+> 
 # 📍Segunda reunión 
 > [!IMPORTANT]
 > D.
