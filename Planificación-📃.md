@@ -143,6 +143,9 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 | RF18 | UC5 | Generar informes de la actividad asistencial | 7 | 2 | 3 | 9 | 6 | 3 |
 | RF19 | UC6 | Generar informes sobre los resultados de las encuestas | 7 | 3 | 3 | 7 | 5 | 4 |
 
+> [!Note]
+> https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA
+
 ***
 
 # 4. Calendarios  📆 
