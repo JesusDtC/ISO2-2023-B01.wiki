@@ -144,6 +144,7 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 | RF19 | UC6 | Generar informes sobre los resultados de las encuestas | 7 | 3 | 3 | 7 | 5 | 4 |
 
 > [!Note]
+> Aquí el archivo excel con las estimaciones 
 > https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA
 
 ***
