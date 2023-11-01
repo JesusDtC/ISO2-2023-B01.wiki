@@ -115,7 +115,7 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 
 
 ## 3.2. Estimación Docentes
-| REC   | UC  | DEFINITION                                         | PRIORITY | R | A | D | I | T | Columna1 |
+| REC   | UC  | DEFINITION                                         | PRIORITY | R | A | D | I | T | Total Horas|
 |-------|----|--------------------------------------------------|----------|---|---|---|---|---|----------|
 | RF1   | UC1 | Poder registrarse y hacer login                   | 1        | 2 | 3 | 2 | 2 | 1 |          |
 | RF2   | UC2 | Añadir, editar, borrar, mostrar información y planificar horarios de sus eventos | 2 | 1 | 2 | 3 | 2 | 2 | |
@@ -129,7 +129,7 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 
 
 ## 3.3. Estimación Asistentes
-| REC   | UC  | DEFINITION                                         | PRIORITY | R | A | D | I | T | Columna1 |
+| REC   | UC  | DEFINITION                                         | PRIORITY | R | A | D | I | T | Total Horas|
 |-------|----|--------------------------------------------------|----------|---|---|---|---|---|----------|
 | RF1   | UC1 | Poder registrarse y hacer login                   | 1        | 2 | 2 | 3 | 2 | 1 |          |
 | RF8   | UC2 | Consultar los eventos                             | 3        | 1 | 3 | 2 | 1 | 1 |          |
@@ -144,7 +144,7 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 
 
 ## 3.4. Estimación Personal Administrativo
-| REC   | UC  | DEFINITION                                         | PRIORITY | R | A | D | I | T | Columna1 |
+| REC   | UC  | DEFINITION                                         | PRIORITY | R | A | D | I | T | Total Horas|
 |-------|----|--------------------------------------------------|----------|---|---|---|---|---|----------|
 | RF1   | UC1 | Poder registrarse y hacer login                   | 1        | 1 | 2 | 2 | 2 | 1 |          |
 | RF15  | UC2 | Asignar alumnos a una asignatura                   | 2        | 2 | 1 | 3 | 2 | 1 |          |
@@ -179,7 +179,8 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 | RF19  | UC19 | Generar informes sobre los resultados de las encuestas | 7 | 2 | 5 | 5 | 3 | 3 |     |
 |       |     | | | 54       | 75 | 117 | 91 | 61 | 398     |
 
-
+>[!IMPORTANT]
+> La duración del proyecto será de 50 días.
 
 
 
