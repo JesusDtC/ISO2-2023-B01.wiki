@@ -24,7 +24,7 @@ El usuario debe poder:
 - Desde el punto de vista del análisis estático obtenemos el siguiente diagrama:
 - Donde por un lado el usuario podrá hacer login en la interfaz de usuario,  y por otro el control de registro se encargara de recuperar credenciales y validarlos. Y esto dará acceso al usuario.
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/bd234efc-fe30-465c-a2ba-e6c4706e1dd7)
-
+[IT_1_Req&Ana.vpp](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/IT_1_Req%26Ana.vpp)
 ***
 # Diseño  📌
 
