@@ -180,15 +180,11 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 |       |     | | | 54       | 75 | 117 | 91 | 61 | 398     |
 
 >[!IMPORTANT]
-> La duración del proyecto será de 50 días.
-
-
-
-
+> La duración estimada del proyecto es de 50 días.
 
 
 > [!Note]
-> Aquí el archivo excel con las estimaciones 
+> Aquí el archivo excel con las estimaciones
 > https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA
 
 ***
