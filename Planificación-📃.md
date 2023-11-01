@@ -80,12 +80,16 @@ RF19 | UC19 | 7 | It7 | Generar informes sobre los resultados de las encuestas
 ***
 # 3. Tiempo estimado ⌛ 
 
-> La estimación de un proyecto es un proceso fundamental en la gestión de proyectos que implica la evaluación cuidadosa de los recursos necesarios, el tiempo y el presupuesto requeridos para llevar a cabo con éxito una iniciativa. En este contexto, es esencial comprender las diferentes etapas del proyecto, desde su concepción hasta su implementación y transición. El proyecto que vamos a analizar se divide en varias iteraciones, con un enfoque en la metodología del Proceso Unificado de Desarrollo (PUD). En este artículo, exploraremos las estimaciones de cada iteración, centrándonos especialmente en la fase de inicio (IT0), seguida de las etapas de elaboración (IT1-IT3), construcción (IT4-IT7) y, finalmente, la transición (IT8). Cada una de estas etapas requiere una planificación y estimación adecuada para garantizar un desarrollo eficiente y exitoso del proyecto.
+> La estimación de un proyecto es un proceso fundamental en la gestión de proyectos que implica la evaluación de los recursos necesarios, el tiempo y el presupuesto requeridos para llevarlo con éxito. El proyecto que vamos a analizar se divide en varias iteraciones, con un enfoque en la metodología del Proceso Unificado de Desarrollo (PUD). Exploraremos las estimaciones de cada iteración:
+- Fase de inicio (IT0), las salidas de está fase serán el Acta de constituciñon y el PGP (Plan de dirección para el Proyecto).
+- Fase de elaboración (IT1-IT4), la salida de está fase será la línea base del sistema (Versión inicial pactada a partir de la cual avanzaremos).
+- Fase de construcción (IT5-IT7), en está fase implementaremos el resto de casos de uso hasta tener el Sistema completo.
+- Fase de transición (IT8), en está fase liberamos la versión final del Proyecto.
 
 
 INICIO | ELABORARACIÓN | CONSTRUCIÓN | TRANSICIÓN
 -- | -- | -- | --
-It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
+It0 | It1,It2,It3,It4 | It5,It6,It7 | It8
 
 
 ## 3.1. Estimación Servidor
