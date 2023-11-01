@@ -30,9 +30,14 @@ El usuario debe poder:
 > Aquí el archivo de requisitos y análisis 📲  [IT_1_Req&Ana.vpp](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/IT_1_Req%26Ana.vpp)
 ***
 # Diseño  📌
+Todos los usuarios son agrupados en la misma clase Usuario cuyos objetos pueden ser de diferente tipoUsuario.
+El registro y validación de los usuarios seria mediante la clase RegistroUsuario y se muestran en la misma pantalla
+Estas especificaciones se ajustan al siguiente diagrama:
 
+![it1](https://github.com/JesusDtC/ISO2-2023-B01/assets/114737693/a9fc5f8b-4585-4b59-908e-e1db569b748c)
 ***
 # Implementación  📌
+
 
 ***
 # Pruebas  📌
