@@ -21,7 +21,7 @@ El usuario debe poder:
 
 # Análisis  📌
 
-
+Desde el punto de vista del analisis estatico obtenemos el siguiente diagrama 
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/bd234efc-fe30-465c-a2ba-e6c4706e1dd7)
 
 ***
