@@ -83,8 +83,8 @@ RF19 | UC19 | 7 | It7 | Generar informes sobre los resultados de las encuestas
 > La estimación de un proyecto es un proceso fundamental en la gestión de proyectos que implica la evaluación de los recursos necesarios, el tiempo y el presupuesto requeridos para llevarlo con éxito. El proyecto que vamos a analizar se divide en varias iteraciones, con un enfoque en la metodología del Proceso Unificado de Desarrollo (PUD). Exploraremos las estimaciones de cada iteración:
 - Fase de inicio (IT0), las salidas de está fase serán el Acta de constituciñon y el PGP (Plan de dirección para el Proyecto).
 - Fase de elaboración (IT1-IT4), la salida de está fase será la línea base del sistema (Versión inicial pactada a partir de la cual avanzaremos).
-- Fase de construcción (IT5-IT7), en está fase implementaremos el resto de casos de uso hasta tener el Sistema completo.
-- Fase de transición (IT8), en está fase liberamos la versión final del Proyecto.
+- Fase de construcción (IT5-IT7), en está fase implementaremos el resto de casos de uso hasta tener el Proyecto completo.
+- Fase de transición (IT8), fase en la que liberamos la versión final del Proyecto.
 
 
 INICIO | ELABORARACIÓN | CONSTRUCIÓN | TRANSICIÓN
