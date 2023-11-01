@@ -110,7 +110,7 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 | RF17  | UC17 | Generar informes de la actividad organizativa    | 7 | 2 | 2 | 2 | 3 | 2 |             |
 | RF18  | UC18 | Generar informes de la actividad asistencial     | 7 | 2 | 2 | 3 | 2 | 1 |             |
 | RF19  | UC19 | Generar informes sobre los resultados de las encuestas | 7 | 1 | 3 | 3 | 2 | 1 |         |
-|       |    | Total                                            | 25       | 38 | 66 | 52 | 29 | 210         |
+|       |    | Total                                          |  | 25       | 38 | 66 | 52 | 29 | 210         |
 
 
 
