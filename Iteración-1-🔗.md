@@ -21,6 +21,9 @@ El usuario debe poder:
 
 # Análisis  📌
 
+
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/bd234efc-fe30-465c-a2ba-e6c4706e1dd7)
+
 ***
 # Diseño  📌
 
