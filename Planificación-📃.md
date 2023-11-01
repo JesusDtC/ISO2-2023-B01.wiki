@@ -72,7 +72,10 @@ RF17 | UC17 | 7 | It7 | Generar informes de la actividad organizativa
 RF18 | UC18 | 7 | It7 | Generar informes de la actividad asistencial
 RF19 | UC19 | 7 | It7 | Generar informes sobre los resultados de las encuestas
 ***
-## Asignación de prioridades y casos de uso
+
+## Asignación de prioridades y casos de uso 📋 
+
+
 
 ***
 # 3. Tiempo estimado ⌛ 
