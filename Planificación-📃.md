@@ -49,6 +49,9 @@ La etapa de la recopilación y documentación de los requisitos es el punto de p
 - **RF20.** ☑️ Generar informes de la actividad asistencial
 - **RF21.** ☑️ Generar informes sobre los resultados de las encuestas
 
+## Asignación de prioridades y casos de uso
+
+***
 
 
 FR# | UC | PRIORIDAD | ITERACION | DEFINICIÓN
@@ -157,4 +160,4 @@ It0 | It1,It2,It3 | It4,It5,It6,It7 | It8
 
 ***
 
-# 5.Presupuestos y otras estimaciones 💵 
+# 5. Presupuestos y otras estimaciones 💵 
