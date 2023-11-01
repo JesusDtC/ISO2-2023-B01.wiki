@@ -31,9 +31,9 @@ El usuario debe poder:
 ***
 # Diseño  📌
 
--Todos los usuarios son agrupados en la misma clase Usuario cuyos objetos pueden ser de diferente tipoUsuario.
--El registro y validación de los usuarios seria mediante la clase RegistroUsuario y se muestran en la misma pantalla.
--Estas especificaciones se ajustan al siguiente diagrama:
+- Todos los usuarios son agrupados en la misma clase Usuario cuyos objetos pueden ser de diferente tipoUsuario.
+- El registro y validación de los usuarios seria mediante la clase RegistroUsuario y se muestran en la misma pantalla.
+- Estas especificaciones se ajustan al siguiente diagrama:
 
 ![it1](https://github.com/JesusDtC/ISO2-2023-B01/assets/114737693/a9fc5f8b-4585-4b59-908e-e1db569b748c)
 ***
