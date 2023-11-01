@@ -6,10 +6,10 @@ El usuario debe poder:
 - Registrarse
 - Acceder
 - Validar sus credenciales
-Este caso de uso esta presente en cada tipo de usuario que nos encontramos:
-- [Asistentes 👤:](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificaci%C3%B3n-%F0%9F%93%83#asistentes-)
-- [Personal Administrativo 👤:](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificaci%C3%B3n-%F0%9F%93%83#personal-administrativo-)
-- [Docentes 👤 :](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificaci%C3%B3n-%F0%9F%93%83#docentes--)
+> Dependiendo de quién inicia sesión, identificamos los siguientes actores:
+ 1. [Asistentes 👤:](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificaci%C3%B3n-%F0%9F%93%83#asistentes-)
+ 2. [Personal Administrativo 👤:](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificaci%C3%B3n-%F0%9F%93%83#personal-administrativo-)
+ 3. [Docentes 👤 :](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificaci%C3%B3n-%F0%9F%93%83#docentes--)
 
 ***
 
