@@ -38,9 +38,11 @@ El usuario debe poder:
 ![it1](https://github.com/JesusDtC/ISO2-2023-B01/assets/114737693/a9fc5f8b-4585-4b59-908e-e1db569b748c)
 ***
 # Implementación  📌
-
+Se ha creado el proyecto en maven con el arquetipo basico maven-archetype-quickstart y se ha seguido el desarrollo a partir de las clases de la etapa de diseño
 
 ***
 # Pruebas  📌
+Se ha realizado las pruebas con la herramienta maven en eclipse
+[test1](https://ibb.co/ZBdSX0Y)
 
 ***
