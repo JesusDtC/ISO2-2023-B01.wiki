@@ -211,4 +211,5 @@ Teniendo en cuenta:
 - 10% para cambios y contingencias.
 - coste fijo de 1000€ de la iteración 0
 - Coste fijo de 2000€ de la iteración 8
+
 Daría un coste total de 48.152,8€ para completar el proyecto.
