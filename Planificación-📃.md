@@ -202,3 +202,13 @@ It0 | It1,It2,It3,It4 | It5,It6,It7 | It8
 ***
 
 # 5. Presupuestos y otras estimaciones 💵 
+
+Teniendo en cuenta:
+- El sueldo de un desarrollador software 28.500€/Año o 14,66€/hora.
+- El tiempo estimado del proyecto de 50 días laborables.
+- Un horario de jornada completa de 8h (400h en total).
+- Los 7 integrantes del equipo. 
+- 10% para cambios y contingencias.
+- coste fijo de 1000€ de la iteración 0
+- Coste fijo de 2000€ de la iteración 8
+Daría un coste total de 48.152,8€ para completar el proyecto.
