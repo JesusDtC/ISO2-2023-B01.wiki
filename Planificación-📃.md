@@ -75,6 +75,13 @@ RF19 | UC19 | 7 | It7 | Generar informes sobre los resultados de las encuestas
 
 ## Asignación de prioridades y casos de uso 📋 
 
+Casos de uso
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/127775042/1b830000-2a57-47f6-b140-f7b5b2cbd785)
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/127775042/759ebfb8-b2df-43b7-b7ab-5396bc833eed)
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/127775042/bd440c7e-6fb9-479c-b92b-360c2fe3f6cf)
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/127775042/d3a23e77-fb06-4085-959b-671edba53508)
+
+
 
 
 ***
