@@ -14,9 +14,9 @@ Pero nos hemos dado cuenta que en realidad el caso de uso 4 no tiene tanta prior
 # Diseño  📌
 
 En esta iteración 2 hemos añadido dentro del dominio del servidor los tipos de usuario: 
-- docente
-- asistente 
-- administrador 
+- Docente
+- Asistente 
+- Administrador 
 
 Además de esto hemos creado las clases:
 - La clase **evento** 📆 , juntos a sus clases necesarias obtenidas de la fase de análisis y requisitos (controlEvento....) 
