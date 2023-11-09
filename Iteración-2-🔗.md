@@ -18,7 +18,7 @@ En esta iteración 2 hemos añadido dentro del dominio del servidor los tipos de
 - Asistente 
 - Administrador 
 
-Además de esto hemos creado las clases:
+Además de esto, hemos creado las clases:
 - La clase **evento** 📆 , juntos a sus clases necesarias obtenidas de la fase de análisis y requisitos (controlEvento....) 
 - La clase **asignatura** 📝 , al igual con sus clases correspondientes en el dominio del servidor y en el dominio de cliente, que será utilizada para ser asignada una asignatura a un profesor, al igual que a los docentes.
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/7e52e4eb-47e0-4333-863e-95423d66352b)
