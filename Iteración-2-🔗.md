@@ -28,7 +28,12 @@ Además de esto, hemos creado las clases:
 ***
 # Implementación  📌
 
+Se ha continuadoel proyecto en maven con el arquetipo basico maven-archetype-quickstart y se ha seguido el desarrollo a partir de las clases de la etapa de diseño
 ***
 # Pruebas  📌
+
+Se ha realizado las pruebas con la herramienta maven en eclipse
+![test2](https://github.com/JesusDtC/ISO2-2023-B01/assets/114737693/561762b4-a1bd-4d63-a6b8-8f37d6b4729c)
+
 
 ***
