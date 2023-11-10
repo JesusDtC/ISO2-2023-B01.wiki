@@ -6,9 +6,9 @@ En primer lugar nuestro intención para realizar en la iteración 2 eran hacer l
 >- ✔️UC4 (Generar número, código QR o Bluetooth para los asistentes)
 Pero nos hemos dado cuenta que en realidad el caso de uso 4 no tiene tanta prioridad como los otros, por tanto hemos decidido cambiar este caso de uso a una iteración posterior. 
 
-En estos casos de uso hemos identificado una diferencia significativa con el caso de uso de la iteración 1 siendo que en estos casos solo uno de los roles puede realizarlos, específicamente el caso de uso 2 solo puede ser realizado por docentes resultando en el siguiente modelo en el que el docente puede alterar completamente los eventos ya sea añadiéndolos, borrándolos editándolos etc.
+En estos casos de uso hemos identificado una diferencia significativa con el caso de uso de la iteración 1 siendo que en estos casos solo uno de los roles puede realizarlos, específicamente el caso de uso 2 solo puede ser realizado por docentes o organizadores de eventos, resultando en el siguiente modelo en el que el docente puede alterar completamente los eventos ya sea añadiéndolos, borrándolos editándolos etc.
 
-
+![](blob:https://web.whatsapp.com/73f13d5f-04db-4764-ac22-5bc7bc89d47f)
 Y para los casos de uso 15 y 16 han de ser realizados por el personal administrativo donde estos incorporaran tanto al alumnado como a los docentes en clases.
 
 
@@ -18,7 +18,7 @@ Y para los casos de uso 15 y 16 han de ser realizados por el personal administra
 - En cuanto al análisis podemos diferenciar dos diagramas pues el caso de uso 15 y 16 son prácticamente idénticos.
 - El primer diagrama seria el siguiente, en este el docente a través de una interfaz altera los datos de los eventos los cuales son revisados para asegurarnos que sean viables y luego son almacenados en la base de datos.
 
-- El segundo diagrama funcionaria de una manera similar solo que en este caso el administrativo alteraría los listados de las clases especificamente sus integrantes.
+- El segundo diagrama funcionaria de una manera similar solo que en este caso el administrativo alteraría los listados de las clases específicamente sus integrantes.
 
 ***
 # Diseño  📌
