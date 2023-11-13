@@ -201,7 +201,7 @@ It0 | It1,It2,It3,It4 | It5,It6,It7 | It8
 
 # 4. Calendarios  📆 
 
->En este calendario se puede distinguir visualmente como se ha divido el trabajo entre los miembros del equipo, además de saber que días se trabajará en en el proyecto y cuando será la finalización del mismo.
+En este calendario se puede distinguir visualmente como se ha divido el trabajo entre los miembros del equipo, además de saber que días se trabajará en en el proyecto y cuando será la finalización del mismo.
 
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/Calen1.png)
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/Calen2.png)
