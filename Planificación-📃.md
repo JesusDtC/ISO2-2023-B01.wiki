@@ -201,6 +201,8 @@ It0 | It1,It2,It3,It4 | It5,It6,It7 | It8
 
 # 4. Calendarios  📆 
 
+![image](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA?e=EWbz7T)
+
 >[!IMPORTANT]
 >En este primer calendario aparecerán simplemente el calendario de los trabajadores de días de reuniones, el día de la entrega y las entregas de las iteraciones según podemos ver en la leyenda de abajo.
 >- https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA?e=EWbz7T
