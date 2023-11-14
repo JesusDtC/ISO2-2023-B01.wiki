@@ -3,7 +3,8 @@
 Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a los cambios más urgentes y rentables. Para que nuestro proyecto sea viable y beneficioso. Reduciendo coste, como son los ejemplos siguientes:
 
 - Iteración 2: Mala priorización en el Caso de Uso 5 con una prioridad no adecuada que será pospuesta para una futura iteración.
-- Iteración 3: Hemos detectado un fallo en uno de los calendarios y una parte de análisis y requisitos de la iteración 2. Ponemos nombres de las versiones.
+- Iteración 3: Hemos detectado un fallo en uno de los calendarios y una parte de análisis y requisitos de la iteración 2. 
+Además nos damos cuenta que nos falta la revisión de los pull requests. Y por último añadimos el listado del versionado que nos faltaba.
 
 ***
 
