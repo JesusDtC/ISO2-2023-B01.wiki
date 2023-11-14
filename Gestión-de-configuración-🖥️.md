@@ -24,7 +24,7 @@ Esta versión saldrá para ser utilizada el XX/12/23, para corregir posibles err
 - Beta release: ◀️ v.1.0.0-beta
 Posteriormente una vez ya corregido los errores encontrados en la versión alpha, lanzamos esta versión el día XX/12/23 con el objetivo de reparar de los errores encontrados en la última versión, dontendrá la funcionalidad completa de los sistemas y estará libre bugs.
 
-- Final release:◀️ v.1.0.1
+- Final release:◀️ v.1.0.0
 Será la versión final entregada a nuestro cliente, la salida a la luz de esta versión será 
 ***
 
