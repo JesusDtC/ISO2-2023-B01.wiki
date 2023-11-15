@@ -23,7 +23,11 @@ Y para los casos de uso 15 y 16 han de ser realizados por el personal administra
 - En cuanto al análisis podemos diferenciar dos diagramas pues el caso de uso 15 y 16 son prácticamente idénticos.
 - El primer diagrama seria el siguiente, en este el docente a través de una interfaz altera los datos de los eventos los cuales son revisados para asegurarnos que sean viables y luego son almacenados en la base de datos.
 
+![WhatsApp Image 2023-11-15 at 12 50 52](https://github.com/JesusDtC/ISO2-2023-B01/assets/146983233/d2ad2d43-b907-4836-8556-2d865d403551)
+
 - El segundo diagrama funcionaria de una manera similar solo que en este caso el administrativo alteraría los listados de las clases específicamente sus integrantes.
+
+![WhatsApp Image 2023-11-15 at 12 53 39](https://github.com/JesusDtC/ISO2-2023-B01/assets/146983233/6d503826-e7d3-4cd9-bffc-c9296b12f70f)
 
 ***
 # Diseño  📌
