@@ -15,7 +15,8 @@ El usuario debe poder:
  2. [Personal Administrativo 👤:](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificaci%C3%B3n-%F0%9F%93%83#personal-administrativo-)
  3. [Docentes 👤 :](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificaci%C3%B3n-%F0%9F%93%83#docentes--)
 
-![Imagen de WhatsApp 2023-11-01 a las 19 16 21_ad7c934b](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/cbb133b2-710b-4593-8b80-29ee268eb4aa)
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/67acbb18-4a9c-40c4-859a-affa923ef8d2)
+
 
 ***
 
