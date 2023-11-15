@@ -8,7 +8,8 @@ Pero nos hemos dado cuenta que en realidad el caso de uso 4 no tiene tanta prior
 
 En estos casos de uso hemos identificado una diferencia significativa con el caso de uso de la iteración 1 siendo que en estos casos solo uno de los roles puede realizarlos, específicamente el caso de uso 2 solo puede ser realizado por docentes o organizadores de eventos, resultando en el siguiente modelo en el que el docente puede alterar completamente los eventos ya sea añadiéndolos, borrándolos editándolos etc.
 
-![](blob:https://web.whatsapp.com/73f13d5f-04db-4764-ac22-5bc7bc89d47f)
+![WhatsApp Image 2023-11-10 at 11 01 12](https://github.com/JesusDtC/ISO2-2023-B01/assets/146983233/5a7198bb-b747-4dee-a788-a6b1b06a2899)
+
 
 Y para los casos de uso 15 y 16 han de ser realizados por el personal administrativo donde estos incorporaran tanto al alumnado como a los docentes en clases.
 
