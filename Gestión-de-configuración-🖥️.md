@@ -1,3 +1,13 @@
+# Gestión de Issues 🔢 
+
+- Documentación:
+ 
+- Tarea de iteración:
+
+- Bug:
+
+- Question:
+
 # Gestión de problemas/cambios ✅ 
 
 Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a los cambios más urgentes y rentables. Para que nuestro proyecto sea viable y beneficioso. Reduciendo coste, como son los ejemplos siguientes:
