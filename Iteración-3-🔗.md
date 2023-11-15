@@ -1,5 +1,5 @@
 # Requisitos 📌 
-En primer lugar en la iteración 3 trabajaremos los casos de usos siguientes:
+En primer lugar, en esta iteración 3 trabajaremos los casos de usos siguientes:
 >- ✔️UC8 (Consultar eventos), 
 >- ✔️ UC10 (Registrarse en un evento), 
 >- ✔️UC13(Realizar consulta)  
