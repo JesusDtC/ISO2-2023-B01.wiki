@@ -21,13 +21,12 @@ En estos casos de uso identificamos la siguiente diferencia significativa respec
 ***
 # Diseño  📌
 
-***
-# Implementación  📌
-
--En esta iteración hemos añadido una nueva clase en la capa de presentación para realizar consultas y hemos añadido una nueva funcionalidad en la capa de dominio para poder registrarse en los eventos
+- En esta iteración hemos añadido una nueva clase en la capa de presentación para realizar consultas y hemos añadido una nueva funcionalidad en la capa de dominio para poder registrarse en los eventos
 
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/127775042/fe06c40d-a335-41f6-97d0-183941c4adb0)
 
+***
+# Implementación  📌
 
 ***
 # Pruebas  📌
