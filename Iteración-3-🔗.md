@@ -1,6 +1,6 @@
 # Requisitos 📌 
 En primer lugar, en esta iteración 3 trabajaremos los casos de usos siguientes:
->- ✔️UC8 (Consultar eventos), 
+>- ✔️ UC8 (Consultar eventos), 
 >- ✔️ UC10 (Registrarse en un evento), 
 >- ✔️UC13(Realizar consulta)  
 
@@ -27,7 +27,10 @@ En estos casos de uso identificamos la siguiente diferencia significativa respec
 
 ***
 # Implementación  📌
-
+En primer lugar en esta fase 3 de iteración el grupo de implementación y creo las nuevas clases necesarias para implementar las nuevas funcionalidades de los casos de usos incluidos en esta iteración, como se muestra en el diagrama para que la nueva funcionalidad funcione.
+>- ✔️ UC8 (Consultar eventos), 
+>- ✔️ UC10 (Registrarse en un evento), 
+>- ✔️UC13(Realizar consulta) 
 ***
 # Pruebas  📌
 
