@@ -27,11 +27,16 @@ En estos casos de uso identificamos la siguiente diferencia significativa respec
 
 ***
 # Implementación  📌
-En primer lugar en esta fase 3 de iteración el grupo de implementación y creo las nuevas clases necesarias para implementar las nuevas funcionalidades de los casos de usos incluidos en esta iteración, como se muestra en el diagrama para que la nueva funcionalidad funcione.
->- ✔️ UC8 (Consultar eventos), 
->- ✔️ UC10 (Registrarse en un evento), 
->- ✔️UC13(Realizar consulta) 
+En primer lugar en la fase de iteración 3, el grupo de implementación creó las nuevas clases necesarias para implementar las funcionalidades de los casos de usos incluidos en esta iteración, como se muestra en el diagrama para que la nueva funcionalidad funcione.
+
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/703b4b85-9051-4afb-b4e7-fa2513ce6cad)
+
+> Así quedaría dividido el lado del servidor y el lado del cliente
+
 ***
 # Pruebas  📌
+Y esta última fase de pruebas hemos añadido la dependencia de Junit en el pom.xml de la iteración 3 para los test, como se puede ver a continuación en la siguiente imagen:
+
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/31d8fcff-da91-4907-a905-98244c312033)
 
 ***
