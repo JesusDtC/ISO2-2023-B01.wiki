@@ -212,7 +212,8 @@ En este calendario se puede distinguir visualmente como se ha divido el trabajo 
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/Calen4.png)
 
 
-![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/b397200b-ff15-4cc1-8005-9cbb4e68fba0)
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/e54b0723-cfd7-4de9-a32f-7473e5ae5ead)
+
 
 > [!Note]
 > Y este calendario que aparece a continuación será el calendario que seguirán los trabajadores.  
