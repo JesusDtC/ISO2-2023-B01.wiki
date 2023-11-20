@@ -1,12 +1,12 @@
 # Gestión de Issues 🔢 
 
-- Documentación:
+- Documentación: Aquí se tratan de temas de documentación principalmente, relacionados con planificación y respecto a la calidad.
  
-- Tarea de iteración:
+- Tarea de iteración: Estarán relacionado con el nivel correspondiente de la iteración 1 hasta la iteración 9.
 
-- Bug:
+- Bug: Relacionados con los posibles problemas.
 
-- Question:
+- Question: Aquí se responde las posibles preguntan que aparecen según vamos avanzando en el proyecto.
 
 # Gestión de problemas/cambios ✅ 
 
@@ -21,19 +21,26 @@ Además nos damos cuenta que nos falta la revisión de los pull requests donde l
 
 # Listado de versionado 🚀 
 
-- Iteración 1: ◀️ v.0.1.0 Fecha 2/11/23
+- Iteración 1: ◀️ v.0.1.0 Fecha 2/11/23 
+> Esta primera iteración se centrara el registro y acceso del sistema por el lado del servidor y por el lado del cliente.
 - Iteración 2: ◀️ v.0.2.0 Fecha 9/11/23
+> Esta segunda iteración la versión trata principalmente en la edición de la información (añadir,editar,....) 
 - Iteración 3: ◀️ v.0.3.0 Fecha 16/11/23
+> Esta tercera versión del proyecto se basara en la diferencia de la versión anterior en que se añadiran funciones relacionadas con consultar la información.
 - Iteración 4: ◀️ v.0.4.0 Fecha 23/11/23
+> Esta cuarta versión se añadirán funcionalidades relacionadas con los casos de uso de prioridad 4.
 - Iteración 5: ◀️ v.0.5.0 Fecha 30/11/23
+> Esta quinta versión se basa en la gestión de eventos activos.
 - Iteración 6: ◀️ v.0.6.0 Fecha 07/12/23
+> Esta sexta versión se basa en la generación y solicitud de certificados.
 - Iteración 7: ◀️ v.0.7.0 Fecha 14/12/23
+> Esta séptima versión se basara en la generación de informes principalmente
 - Iteración 8: ◀️ v.0.8.0 Fecha 21/12/23
-- Iteración 9: ◀️ v.0.9.0 Fecha 22/12/23
+> Esta octava versión corregiremos posibles fallos, se realizara en la fase de transición de la planificación del proyecto.
 - Alpha release:◀️ v.1.0.0-alpha
-Esta versión saldrá para ser utilizada el XX/12/23, para corregir posibles errores en el funcionamiento y posibles bug. Pero con todas las funcionalidades del sistema. 
+> Esta versión saldrá para ser utilizada el XX/12/23, para corregir posibles errores en el funcionamiento y posibles bug. Pero con todas las funcionalidades del sistema. 
 - Beta release: ◀️ v.1.0.0-beta
-Posteriormente una vez ya corregido los errores encontrados en la versión alpha, lanzamos esta versión el día XX/12/23 con el objetivo de reparar de los errores encontrados en la última versión, dontendrá la funcionalidad completa de los sistemas y estará libre bugs.
+> Posteriormente una vez ya corregido los errores encontrados en la versión alpha, lanzamos esta versión el día XX/12/23 con el objetivo de reparar de los errores encontrados en la última versión, donde tendrá la funcionalidad completa de los sistemas y estará libre bugs.
 
 - Final release:◀️ v.1.0.0
 Será la versión final entregada a nuestro cliente, la salida a la luz de esta versión será 
