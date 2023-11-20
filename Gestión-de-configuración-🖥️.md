@@ -55,9 +55,9 @@ Será la versión final entregada a nuestro cliente, la salida a la luz de esta 
 | 5         | v.0.5.0     | 30/11/23   | Gestión de eventos activos                         |
 | 6         | v.0.6.0     | 07/12/23   | Generación y solicitud de certificados             |
 | 7         | v.0.7.0     | 14/12/23   | Generación de informes principalmente              |
-| 8         | v.0.8.0     | 21/12/23   | Corrección de posibles fallos en la fase de transición de la planificación del proyecto|
-| Alpha     | v.1.0.0-alpha| XX/12/23   | Corrección de errores y bugs, todas las funcionalidades del sistema|
-| Beta      | v.1.0.0-beta | XX/12/23   | Reparación de errores encontrados, funcionalidad completa, libre de bugs|
+| 8         | v.0.8.0     | 16/12/23   | Corrección de posibles fallos en la fase de transición de la planificación del proyecto|
+| Alpha     | v.1.0.0-alpha| 18/12/23   | Corrección de errores y bugs, todas las funcionalidades del sistema|
+| Beta      | v.1.0.0-beta | 20/12/23   | Reparación de errores encontrados, funcionalidad completa, libre de bugs|
 | Final     | v.1.0.0     | -          | Versión final entregada al cliente  
 ***
 
