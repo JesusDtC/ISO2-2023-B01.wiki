@@ -38,7 +38,7 @@ Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a
 - Beta release: ◀️ v.1.0.0-beta
 > Posteriormente una vez ya corregido los errores encontrados en la versión alpha, lanzamos esta versión el día XX/12/23 con el objetivo de reparar de los errores encontrados en la última versión, donde tendrá la funcionalidad completa de los sistemas y estará libre bugs.
 - Final release:◀️ v.1.0.0
-Será la versión final entregada a nuestro cliente, la salida a la luz de esta versión será 
+> Será la versión final entregada a nuestro cliente, la salida a la luz de esta versión será 
 
 
 | Iteración | Versión     | Fecha      | Descripción                                       |
