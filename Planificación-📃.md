@@ -211,6 +211,11 @@ En este calendario se puede distinguir visualmente como se ha divido el trabajo 
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/Calen3.png)
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/Calen4.png)
 
+
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/b397200b-ff15-4cc1-8005-9cbb4e68fba0)
+
+> [!Note]
+> Y este calendario que aparece a continuación será el calendario que seguirán los trabajadores.  
 En este enlace se podrá tener una mejor vista del calendario de trabajo:
 >- https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA?e=EWbz7T
 
