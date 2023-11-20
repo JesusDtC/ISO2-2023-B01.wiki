@@ -62,3 +62,7 @@ Será la versión final entregada a nuestro cliente, la salida a la luz de esta 
 ***
 
 # Ramas
+- Tendremos un total de ocho ramas, una por iteración.
+- Una rama para la versión Alpha.
+- Una rama para la versión Beta.
+- Main/Master es la rama principal en el que convergirán el resto de ramas que compondrán la versión final.
