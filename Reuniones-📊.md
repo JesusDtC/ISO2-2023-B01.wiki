@@ -58,8 +58,39 @@ Duracion: 1h 30 mins
 # 📍Tercera reunión (#2)
 Fecha 01/11/2023  
 Duracion: 1h
+
+### Lista de asuntos de reunion:
 > [!IMPORTANT]
-> Df.
+> 1. Configuración del entorno de maven en eclipse 
+> 2. Puesta en marcha de los issues de github en el repositorio
+> 3. Solución de duda en clase sobre los issues (ahora todos tienen nuevos issues y los primeros seran abiertos y cerrados para dejar constancia, pero ya estarán resueltos) 
+> 4. Concluir iteración 1  
+
+1. Configuramos Maven para la realización de la parte de implementación y pruebas.
+2. Comenzamos a abrir los primeros [issues](https://github.com/JesusDtC/ISO2-2023-B01/issues).
+3. Solucionamos duda sobre el método de uso de los [issues](https://github.com/JesusDtC/ISO2-2023-B01/issues) en el repositorio (resuelta en clase por Ismael).
+4. Comenzamos a trabajar en la primera iteración teniendo en cuenta cada uno de nuestros roles.
+
+### Revision de acuerdos tomados:
+> 1. Incluida la parte de [planificación](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificaci%C3%B3n-%F0%9F%93%83) en la wiki
+> 2. Todos los campos de la planificación completos
+> 3. Queda la planificación terminada con el reparto de trabajo de la siguiente forma:
+> - Roles, requisitos y estimación:  Jesus, Georgi y David
+> - Case diagrams: Rubén
+> - Presupuesto:  Jose  
+> - Calendario: Ivan 
+> - Priorities assigment: Arturo
+
+### Acuerdos tomados:
+> 1. Proporcionar retroalimentación en los issues abiertos
+> 2. Cerrar los issues que se han asignado cuando el responsable termine la asignación
+
+### Issues abiertos durante la reunión:
+> [Requisitos de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/1)
+> [Análisis de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/2)
+> [Diseño de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/3)
+> [Implementación de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/4)
+> [Testing de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/5)
 
 # 📍Cuarta reunión (#3)
 Fecha 08/11/2023  
