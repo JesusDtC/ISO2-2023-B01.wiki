@@ -56,7 +56,7 @@ Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a
 | Final     | v.1.0.0     | -          | Versión final entregada al cliente  
 ***
 
-# Ramas
+# Ramas 🌲 
 Tenemos las siguiente distribución de ramas: 
 - Hemos decidido tener una rama por iteración.
 - Una rama para la versión Alpha.
