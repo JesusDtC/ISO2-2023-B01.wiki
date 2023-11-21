@@ -86,17 +86,42 @@ Duracion: 1h
 > 2. Cerrar los issues que se han asignado cuando el responsable termine la asignación
 
 ### Issues abiertos durante la reunión:
-> [Requisitos de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/1)
-> [Análisis de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/2)
-> [Diseño de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/3)
-> [Implementación de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/4)
-> [Testing de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/5)
+> 1. [Requisitos de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/1)
+> 2. [Análisis de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/2)
+> 3. [Diseño de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/3)
+> 4. [Implementación de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/4)
+> 5. [Testing de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/5)
 
 # 📍Cuarta reunión (#3)
 Fecha 08/11/2023  
 Duracion: 1h
+
+### Lista de asuntos de reunion:
 > [!IMPORTANT]
-> Dífre.
+> 1. Rotación de las tareas del grupo 
+> 2. Maven check 
+> 3. El caso de uso "Generar número, código QR o Bluetooth para los asistentes" decidimos hacerlo en la iteración 5 
+> 4. Hemos decidido cambiar la prioridad del caso de uso anterior por una prioridad menor 
+
+1. Decidimos rotar las tareas de RADIT de cada pareja.
+2. Repaso genera a maven para comprobar el funcionamiento y resultados.
+3. Identificamos un error en la planificación donde el requisito "Generar número, código QR o Bluetooth para los asistentes" forma parte de la interacción 5 y lo corregimos.
+4. Por consecuencia del punto anterior el caso de uso "Generar número, código QR o Bluetooth para los asistentes" tiene una prioridad menor y lo corregimos en la [planificación](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificaci%C3%B3n-%F0%9F%93%83).
+
+### Revision de acuerdos tomados:
+> 1. Retroalimentacion recibida en cada issue
+> 2. Todos los issues completados y cerrados
+
+### Acuerdos tomados:
+> 1. Proporcionar retroalimentación en los issues abiertos
+> 2. Cerrar los issues que se han asignado cuando el responsable termine la asignación
+
+### Issues abiertos durante la reunión:
+> 1. [Requisitos de la iteración 2](https://github.com/JesusDtC/ISO2-2023-B01/issues/7)
+> 2. [Análisis de la iteración 2](https://github.com/JesusDtC/ISO2-2023-B01/issues/8)
+> 3. [Diseño de la iteración 2](https://github.com/JesusDtC/ISO2-2023-B01/issues/9)
+> 4. [Implementación de la iteración 2](https://github.com/JesusDtC/ISO2-2023-B01/issues/10)
+> 5. [Testing de la iteración 2](https://github.com/JesusDtC/ISO2-2023-B01/issues/11)
 
 # 📍Quinta reunión (#4)
 Fecha 15/11/2023  
