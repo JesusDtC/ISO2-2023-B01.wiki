@@ -162,10 +162,17 @@ Duracion: 1h 20 mins
 > 3. [Diseño de la iteración 3](https://github.com/JesusDtC/ISO2-2023-B01/issues/17)
 > 4. [Implementación de la iteración 3](https://github.com/JesusDtC/ISO2-2023-B01/issues/18)
 > 5. [Testing de la iteración 3](https://github.com/JesusDtC/ISO2-2023-B01/issues/19)
-> 6. [incluir el listado con todas las versiones](https://github.com/JesusDtC/ISO2-2023-B01/issues/13)
-> 7. [obtener extractos de las reuniones](https://github.com/JesusDtC/ISO2-2023-B01/issues/14)
+> 6. [Incluir el listado con todas las versiones](https://github.com/JesusDtC/ISO2-2023-B01/issues/13)
+> 7. [Obtener extractos de las reuniones](https://github.com/JesusDtC/ISO2-2023-B01/issues/14)
 
 # Sesion de control con Ismael 
+Sesion de control del 21/11/2023
+Aspectos a tener en cuenta o corregir:
+> Debemos diferenciar los diferentes sistemas en diferentes ramas con cada modulo
+> Incluir versiones de cada modulo para identificar la fase en la que se encuentra
+> En la parte del codigo añadir un nombre mas identificativo para tener mas trazabilidad en las carpetas de las iteraciones
+> Añadir la diferenciación de los sistemas en los diagramas de casos de uso
+> Generar la documentación a partir de visual paradigm en html
 
 # 📍Sexta reunión (#5)
 Fecha 22/11/2023  
