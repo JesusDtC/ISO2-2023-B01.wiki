@@ -127,18 +127,120 @@ Duracion: 1h
 Fecha 15/11/2023  
 Duracion: 1h 20 mins
 
+### Lista de asuntos de reunion:
+> [!IMPORTANT]
+> 1. Detectamos un error en el calendario [...] 
+> 2. Detectamos otro error que los pull request los estaba creando y aceptando otro miembro que no era el director del proyecto (y los merge)  
+> 3. Detectamos otro error que los modulos de las diferentes iteraciones deben incluirse en un POM 
+> 4. Corregir el apartado de branching de la wiki 
+> 5. Deberiamos hacer una rama para incluir la documentacion (actualmente esta donde el codigo, en el main y son principalmente capturas de pantalla) 
+> 6. Detectamos un fallo en la iteración 2 en las issues de análisis y de requisitos 
+> 7. No asisten a esta reunión Arturo y Jose Javier
+> 8. Se debe añadir el fichero general de configuarion de versionado (fichero inexistente)
+
+1. 
+
+### Revision de acuerdos tomados:
+> 1. Retroalimentacion recibida en cada issue
+> 2. Todos los issues completados y cerrados
+> 3. Terminada iteración 3
+> 4. Solucionado error de la prioridad
+
+### Acuerdos tomados:
+> 1. Proporcionar retroalimentación en los issues abiertos
+> 2. Cerrar los issues que se han asignado cuando el responsable termine la asignación
+> 3. Crear el listado de versiones dentro de gestión de la configuración
+> 4. Incluir extractos de las reuniones a partir del word compartido
+> 5. Solucionar error de calendario [...]
+> 6. corregir apartado branching
+> 7. Incluir archivos POM
+> 8. Crear rama para incluir la documentación
+
+### Issues abiertos durante la reunión:
+> 1. [Requisitos de la iteración 3](https://github.com/JesusDtC/ISO2-2023-B01/issues/15)
+> 2. [Análisis de la iteración 3](https://github.com/JesusDtC/ISO2-2023-B01/issues/16)
+> 3. [Diseño de la iteración 3](https://github.com/JesusDtC/ISO2-2023-B01/issues/17)
+> 4. [Implementación de la iteración 3](https://github.com/JesusDtC/ISO2-2023-B01/issues/18)
+> 5. [Testing de la iteración 3](https://github.com/JesusDtC/ISO2-2023-B01/issues/19)
+> 6. [incluir el listado con todas las versiones](https://github.com/JesusDtC/ISO2-2023-B01/issues/13)
+> 7. [obtener extractos de las reuniones](https://github.com/JesusDtC/ISO2-2023-B01/issues/14)
+
+# Sesion de control con Ismael 
+
 # 📍Sexta reunión (#5)
 Fecha 22/11/2023  
 Duracion: 
+
+### Lista de asuntos de reunion:
+> [!IMPORTANT]
+> 1.  
+
+1. 
+
+### Revision de acuerdos tomados:
+> 1. Creado el listado de todas las versiones
+> 2. Incluidos los extractos de las reuniones
+> 3. Solucionado error de calendario [...]
+
+### Acuerdos tomados:
+> 
+
+### Issues abiertos durante la reunión:
+>
 
 # 📍Septima reunión (#6)
 Fecha 29/11/2023  
 Duracion: 
 
+### Lista de asuntos de reunion:
+> [!IMPORTANT]
+> 1.  
+
+1. 
+
+### Revision de acuerdos tomados:
+> 
+
+### Acuerdos tomados:
+> 
+
+### Issues abiertos durante la reunión:
+>
+
 # 📍Octava reunión (#7)
 Fecha 06/12/2023  
 Duracion: 
 
+### Lista de asuntos de reunion:
+> [!IMPORTANT]
+> 1.  
+
+1. 
+
+### Revision de acuerdos tomados:
+> 
+
+### Acuerdos tomados:
+> 
+
+### Issues abiertos durante la reunión:
+>
+
 # 📍Novena reunión (#8)
 Fecha 13/12/2023  
 Duracion: 
+
+### Lista de asuntos de reunion:
+> [!IMPORTANT]
+> 1.  
+
+1. 
+
+### Revision de acuerdos tomados:
+> 
+
+### Acuerdos tomados:
+> 
+
+### Issues abiertos durante la reunión:
+>
