@@ -1,1 +1,1 @@
- #1. 
+ Seguimos manteniendo el plan inicial cambiando únicamente los siguientes cambios de las planificación inicial.
