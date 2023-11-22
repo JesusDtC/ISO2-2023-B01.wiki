@@ -168,11 +168,11 @@ Duracion: 1h 20 mins
 # Sesion de control con Ismael 
 Sesion de control del 21/11/2023
 Aspectos a tener en cuenta o corregir:
-> Debemos diferenciar los diferentes sistemas en diferentes ramas con cada modulo
-> Incluir versiones de cada modulo para identificar la fase en la que se encuentra
-> En la parte del codigo añadir un nombre mas identificativo para tener mas trazabilidad en las carpetas de las iteraciones
-> Añadir la diferenciación de los sistemas en los diagramas de casos de uso
-> Generar la documentación a partir de visual paradigm en html
+> - Debemos diferenciar los diferentes sistemas en diferentes ramas con cada modulo
+> - Incluir versiones de cada modulo para identificar la fase en la que se encuentra
+> - En la parte del codigo añadir un nombre mas identificativo para tener mas trazabilidad en las carpetas de las iteraciones
+> - Añadir la diferenciación de los sistemas en los diagramas de casos de uso
+> - Generar la documentación a partir de visual paradigm en html
 
 # 📍Sexta reunión (#5)
 Fecha 22/11/2023  
