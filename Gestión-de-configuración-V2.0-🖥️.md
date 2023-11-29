@@ -24,17 +24,21 @@ Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a
 - Final release:◀️ v.1.0.0
 > Será la versión final entregada a nuestro cliente, la salida a la luz de esta versión será 
 
+Dentro de la versión podemos distinguir entre:
+- s: Servidor
+- d: Docentes
+- asis: Asistentes
+- ad: Personal Administrativo
 
 | Iteración | Versión     | Fecha      | Descripción                                       |
 |-----------|-------------|------------|---------------------------------------------------|
-| 1         | v.0.1.0     | 2/11/23    | Registro y acceso del sistema (servidor y cliente)|
-| 2         | v.0.2.0     | 9/11/23    | Edición de la información (añadir, editar, …)   |
-| 3         | v.0.3.0     | 16/11/23   | Añadir funciones relacionadas con consultar la información|
-| 4         | v.0.4.0     | 23/11/23   | Añadir funcionalidades relacionadas con los casos de uso de prioridad 4|
-| 5         | v.0.5.0     | 30/11/23   | Gestión de eventos activos                         |
-| 6         | v.0.6.0     | 07/12/23   | Generación y solicitud de certificados             |
-| 7         | v.0.7.0     | 14/12/23   | Generación de informes principalmente              |
-| 8         | v.0.8.0     | 16/12/23   | Corrección de posibles fallos en la fase de transición de la planificación del proyecto|
+| 1         | 0.1.0s, 0.1.0d, 0.1.0asis, 0.1.0ad     | 2/11/23    | Registro y acceso del sistema (servidor y cliente)|
+| 2         | 0.2.0s, 0.2.0d, 0.2.0ad     | 9/11/23    | Edición de la información (añadir, editar, …)   |
+| 3         | 0.3.0s, 0.2.0asis    | 16/11/23   | Añadir funciones relacionadas con consultar la información|
+| 4         | 0.4.0s, 0.3.0d, 0.3.0asis     | 23/11/23   | Añadir funcionalidades relacionadas con los casos de uso de prioridad 4|
+| 5         | 0.5.0s, 0.4.0d     | 30/11/23   | Gestión de eventos activos                         |
+| 6         | 0.6.0s, 0.5.0d, 0.4.0asis    | 07/12/23   | Generación y solicitud de certificados             |
+| 7         | 0.7.0s, 0.3.0ad     | 14/12/23   | Generación de informes principalmente              |
 | Alpha     | v.1.0.0-alpha| 18/12/23   | Corrección de errores y bugs, todas las funcionalidades del sistema|
 | Beta      | v.1.0.0-beta | 20/12/23   | Reparación de errores encontrados, funcionalidad completa, libre de bugs|
 | Final     | v.1.0.0     | -          | Versión final entregada al cliente  
@@ -43,7 +47,7 @@ Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a
 # Ramas 🌲 
 Tenemos las siguiente distribución de ramas: 
 - Hemos decidido tener una rama para Servidor, Docentes, Administrativo y Asistentes.
-- Una sub-rama en cada una de estas para cada version.
+- Una sub-rama en cada una de estas para cada versión.
 - Una rama para la versión Alpha.
 - Una rama para la versión Beta.
 - Rama Main/Master en la que convergirán el resto de ramas que compondrán la versión final.
