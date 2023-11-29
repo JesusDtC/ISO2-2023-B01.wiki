@@ -55,4 +55,5 @@ Tenemos las siguiente distribución de ramas:
 - Una rama para la versión Beta.
 - Rama Main/Master en la que convergirán el resto de ramas que compondrán la versión final.
 
+![Diagrama sin título drawio](https://github.com/JesusDtC/ISO2-2023-B01/assets/39058929/1ce784ff-32ef-43db-a2ec-17e59713b6f2)
 
