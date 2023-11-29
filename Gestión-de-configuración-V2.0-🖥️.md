@@ -49,8 +49,8 @@ Tenemos las siguiente distribución de ramas:
 - Hemos decidido tener una rama para:
    - Servidor
    - Docentes
-   - Administrativo
    - Asistentes
+   - Personal Administrativo
 - Una rama para la versión Alpha.
 - Una rama para la versión Beta.
 - Rama Main/Master en la que convergirán el resto de ramas que compondrán la versión final.
