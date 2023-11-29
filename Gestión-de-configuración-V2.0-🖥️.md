@@ -30,18 +30,18 @@ Dentro de la versión podemos distinguir entre:
 - asis: Asistentes
 - ad: Personal Administrativo
 
-| Iteración | Versión     | Fecha      | Descripción                                       |
-|-----------|-------------|------------|---------------------------------------------------|
-| 1         | 0.1.0s, 0.1.0d, 0.1.0asis, 0.1.0ad     |    | Registro y acceso del sistema (servidor y cliente)|
-| 2         | 0.2.0s, 0.2.0d, 0.2.0ad     |     | Edición de la información (añadir, editar, …)   |
-| 3         | 0.3.0s, 0.2.0asis    | 1   | Añadir funciones relacionadas con consultar la información|
-| 4         | 0.4.0s, 0.3.0d, 0.3.0asis     |    | Añadir funcionalidades relacionadas con los casos de uso de prioridad 4|
-| 5         | 0.5.0s, 0.4.0d     |    | Gestión de eventos activos                         |
-| 6         | 0.6.0s, 0.5.0d, 0.4.0asis    |   | Generación y solicitud de certificados             |
-| 7         | 0.7.0s, 0.3.0ad     |    | Generación de informes principalmente              |
-| Alpha     | v.1.0.0-alpha|   | Corrección de errores y bugs, todas las funcionalidades del sistema|
-| Beta      | v.1.0.0-beta |   | Reparación de errores encontrados, funcionalidad completa, libre de bugs|
-| Final     | v.1.0.0     | -          | Versión final entregada al cliente  
+| Iteración | Versión                             | Fecha      | Descripción                                                                |
+|-----------|-------------------------------------|------------|----------------------------------------------------------------------------|
+|     1     | 0.1.0s, 0.1.0d, 0.1.0asis, 0.1.0ad  |            | Grupo funcional 1: Compuesto por (RF1, RF8, RF16)                          |
+|     2     | 0.2.0s, 0.2.0d, 0.2.0ad             |            | Grupo funcional 2: Compuesto por (RF2, RF17, RF18)                         |
+|     3     | 0.3.0s, 0.2.0asis                   |            | Grupo funcional 3: Compuesto por (RF9, RF11, RF14)                         |
+|     4     | 0.4.0s, 0.3.0d, 0.3.0asis           |            |  Grupo funcional 4: Compuesto por (RF3, RF10, RF12)                        |
+|     5     | 0.5.0s, 0.4.0d                      |            | Grupo funcional 5: Compuesto por (RF4, RF6, RF7)                           |
+|     6     | 0.6.0s, 0.5.0d, 0.4.0asis           |            | Grupo funcional 6: Compuesto por (RF5, RF13, RF15)                         |
+|     7     | 0.7.0s, 0.3.0ad                     |            |  Grupo funcional 7: Compuesto por (RF19, RF20, RF21)                       |
+|   Alpha   | v.1.0.0-alpha                       |            | Corrección de errores y bugs, todas las funcionalidades del sistema        |
+|    Beta   | v.1.0.0-beta                        |            | Reparación de errores encontrados, funcionalidad completa, libre de bugs   |
+|   Final   | v.1.0.0                             |            | Versión final entregada al cliente                                         |
 ***
 
 # Ramas 🌲 
