@@ -32,15 +32,15 @@ Dentro de la versión podemos distinguir entre:
 
 | Iteración | Versión     | Fecha      | Descripción                                       |
 |-----------|-------------|------------|---------------------------------------------------|
-| 1         | 0.1.0s, 0.1.0d, 0.1.0asis, 0.1.0ad     | 2/11/23    | Registro y acceso del sistema (servidor y cliente)|
-| 2         | 0.2.0s, 0.2.0d, 0.2.0ad     | 9/11/23    | Edición de la información (añadir, editar, …)   |
-| 3         | 0.3.0s, 0.2.0asis    | 16/11/23   | Añadir funciones relacionadas con consultar la información|
-| 4         | 0.4.0s, 0.3.0d, 0.3.0asis     | 23/11/23   | Añadir funcionalidades relacionadas con los casos de uso de prioridad 4|
-| 5         | 0.5.0s, 0.4.0d     | 30/11/23   | Gestión de eventos activos                         |
-| 6         | 0.6.0s, 0.5.0d, 0.4.0asis    | 07/12/23   | Generación y solicitud de certificados             |
-| 7         | 0.7.0s, 0.3.0ad     | 14/12/23   | Generación de informes principalmente              |
-| Alpha     | v.1.0.0-alpha| 18/12/23   | Corrección de errores y bugs, todas las funcionalidades del sistema|
-| Beta      | v.1.0.0-beta | 20/12/23   | Reparación de errores encontrados, funcionalidad completa, libre de bugs|
+| 1         | 0.1.0s, 0.1.0d, 0.1.0asis, 0.1.0ad     |    | Registro y acceso del sistema (servidor y cliente)|
+| 2         | 0.2.0s, 0.2.0d, 0.2.0ad     |     | Edición de la información (añadir, editar, …)   |
+| 3         | 0.3.0s, 0.2.0asis    | 1   | Añadir funciones relacionadas con consultar la información|
+| 4         | 0.4.0s, 0.3.0d, 0.3.0asis     |    | Añadir funcionalidades relacionadas con los casos de uso de prioridad 4|
+| 5         | 0.5.0s, 0.4.0d     |    | Gestión de eventos activos                         |
+| 6         | 0.6.0s, 0.5.0d, 0.4.0asis    |   | Generación y solicitud de certificados             |
+| 7         | 0.7.0s, 0.3.0ad     |    | Generación de informes principalmente              |
+| Alpha     | v.1.0.0-alpha|   | Corrección de errores y bugs, todas las funcionalidades del sistema|
+| Beta      | v.1.0.0-beta |   | Reparación de errores encontrados, funcionalidad completa, libre de bugs|
 | Final     | v.1.0.0     | -          | Versión final entregada al cliente  
 ***
 
