@@ -44,7 +44,10 @@ Dentro de la versión podemos distinguir entre:
 |   Final   | v.1.0.0                             |            | Versión final entregada al cliente                                         |
 ***
 
-# Ramas 🌲 
+# Ramas 🌲
+
+> IMPORTANTE: Tener en cuenta a partir de la iteración 4, en las anteriores no se sigue el mismo branching.
+
 Tenemos las siguiente distribución de ramas: 
 - Hemos decidido tener una rama para:
    - Servidor
