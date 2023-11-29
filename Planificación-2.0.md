@@ -7,27 +7,45 @@ La etapa de la recopilación y documentación de los requisitos es el punto de p
 
 ## Docentes 👤 :
 RF1. ☑️ Poder registrarse y hacer login
+
 RF2. ☑️ Añadir, editar, borrar, mostrar información y planificar horarios de sus eventos
+
 RF3. ☑️ Abrir eventos para recoger asistencia
+
 RF4. ☑️ Generar número, código QR o Bluetooth para los asistentes
+
 RF5. ☑️ Generar Certificados de asistencia a los eventos
+
 RF6. ☑️ Lanzar y gestionar encuestas de calidad
+
 RF7. ☑️ Gestionar consultas y listados parametrizables
 ## Asistentes 👤:
 RF8. ☑️ Poder registrarse y hacer login
+
 RF9. ☑️ Consultar los eventos
+
 RF10. ☑️ Añadir los eventos a sus calendarios
+
 RF11. ☑️ Registrarse en un evento
+
 RF12. ☑️ Valorar un evento
+
 RF13. ☑️ Solicitar certificados de asistencia
+
 RF14. ☑️ Realizar consultas
+
 RF15. ☑️ Solicitar y recoger certificados de asistencia de un conjunto de eventos
 ## Personal Administrativo 👤:
 RF16. ☑️ Poder registrarse y hacer login
+
 RF17. ☑️ Asignar alumnos a una asignatura
+
 RF18. ☑️ Asignar Profesores a una asignatura
+
 RF19. ☑️ Generar informes de la actividad organizativa
+
 RF20. ☑️ Generar informes de la actividad asistencial
+
 RF21. ☑️ Generar informes sobre los resultados de las encuestas
 
 FR#	UC	PRIORIDAD	ITERACION	DEFINICIÓN
