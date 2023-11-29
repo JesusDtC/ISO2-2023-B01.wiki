@@ -17,24 +17,8 @@ Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a
 
 # Listado de versionado 🚀 
 
-- Iteración 1: ◀️ v.0.1.0 Fecha 2/11/23 
-> Esta primera iteración se centrara el registro y acceso del sistema por el lado del servidor y por el lado del cliente.
-- Iteración 2: ◀️ v.0.2.0 Fecha 9/11/23
-> Esta segunda iteración la versión trata principalmente en la edición de la información (añadir, editar,....) 
-- Iteración 3: ◀️ v.0.3.0 Fecha 16/11/23
-> Esta tercera versión del proyecto se basara en la diferencia de la versión anterior en que se añadirán funciones relacionadas con consultar la información.
-- Iteración 4: ◀️ v.0.4.0 Fecha 23/11/23
-> Esta cuarta versión se añadirán funcionalidades relacionadas con los casos de uso de prioridad 4.
-- Iteración 5: ◀️ v.0.5.0 Fecha 30/11/23
-> Esta quinta versión se basa en la gestión de eventos activos.
-- Iteración 6: ◀️ v.0.6.0 Fecha 07/12/23
-> Esta sexta versión se basa en la generación y solicitud de certificados.
-- Iteración 7: ◀️ v.0.7.0 Fecha 14/12/23
-> Esta séptima versión se basara en la generación de informes principalmente
-- Iteración 8: ◀️ v.0.8.0 Fecha 21/12/23
-> Esta octava versión corregiremos posibles fallos, se realizara en la fase de transición de la planificación del proyecto.
-- Alpha release:◀️ v.1.0.0-alpha
-> Esta versión saldrá para ser utilizada el XX/12/23, para corregir posibles errores en el funcionamiento y posibles bug. Pero con todas las funcionalidades del sistema. 
+![Desarrollo ágil](https://github.com/JesusDtC/ISO2-2023-B01/assets/115485888/167ff3d1-ddfa-4120-999b-1ae49b148737)
+
 - Beta release: ◀️ v.1.0.0-beta
 > Posteriormente una vez ya corregido los errores encontrados en la versión alpha, lanzamos esta versión el día XX/12/23 con el objetivo de reparar de los errores encontrados en la última versión, donde tendrá la funcionalidad completa de los sistemas y estará libre bugs.
 - Final release:◀️ v.1.0.0
@@ -58,7 +42,8 @@ Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a
 
 # Ramas 🌲 
 Tenemos las siguiente distribución de ramas: 
-- Hemos decidido tener una rama por iteración.
+- Hemos decidido tener una rama para Servidor, Docentes, Administrativo y Asistentes.
+- Una sub-rama en cada una de estas para cada version.
 - Una rama para la versión Alpha.
 - Una rama para la versión Beta.
 - Rama Main/Master en la que convergirán el resto de ramas que compondrán la versión final.
