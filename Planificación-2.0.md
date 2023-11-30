@@ -80,6 +80,7 @@ Note
 Aquí el archivo excel con las estimaciones [https://pruebasaluuclm-my.sharepoint.com/❌/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA)
 
 # 4. Calendarios 📆
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/b3eca042-aa59-4c40-977c-8efd0cb0e75b)
 
 En este calendario se puede distinguir visualmente como se ha divido el trabajo entre los miembros del equipo, además de saber que días se trabajará en en el proyecto y cuando será la finalización del mismo.
 
