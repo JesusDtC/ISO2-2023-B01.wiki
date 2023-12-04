@@ -1,0 +1,17 @@
+
+Ejercicio P1:
+
+# 🥇  Problema 1 
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/bbaf8aea-3263-40fd-94cc-918cd06d0959)
+
+Grupo 1: GEORGI ANGELOV CHERVENYASHKI, JESÚS DÍAZ-TOLEDO CRIADO
+
+https://github.com/Iam-Jorge/ISO2023-B01-Testing-P1.git
+# 🥈 Problema 2
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/4ce49a02-cf17-4071-b85d-92be60a48d6a)
+
+Grupo 2: DAVID CARROBLES ILLÁN, RUBEN ROMERO FERNANDEZ MONGE
+# 🥉 Problema 3
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/61963798-d4e0-4b41-bc4c-46764403d403)
+
+Grupo3: IVÁN JIMÉNEZ QUINTANA,JOSÉ JAVIER BOGADO CANDIA
