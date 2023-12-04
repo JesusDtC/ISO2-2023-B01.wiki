@@ -1,7 +1,8 @@
- Seguimos manteniendo el plan inicial cambiando únicamente los siguientes cambios de las planificación inicial.
+>[!IMPORTANT] 
+>
+> Aquí se reflejaran únicamente los cambios que se han realizado de la planificación inicial, seguimos manteniendo el plan inicial cambiando únicamente los siguientes cambios de las planificación. Comenzaremos a partir de la **ITERACIÓN-4** a trabajar con este plan:
 
 # 2. Requisitos del proyecto 📝
-
 
 La etapa de la recopilación y documentación de los requisitos es el punto de partida esencial en cualquier proyecto. En este proceso se establece el alcance, se delimitan las funcionalidades necesarias y se identifican las restricciones. En nuestro caso se dividimos en función de cada tipo de usuario, para ello podemos distinguir varios tipos de usuarios:
 
@@ -64,18 +65,6 @@ INICIO | ELABORARACIÓN | CONSTRUCIÓN | TRANSICIÓN
 It0 | It1,It2,It3,It4 | It5,It6,It7 | It8
 
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/152b0f16-b4ec-4543-bf94-a2d72f5b78c6)
-
-##  3.1. Estimación Servidor
-
-##  3.4. Estimación Personal Administrativo
-
-##  3.5. Grupos Funcionales
-
-Important
-
-La duración estimada del proyecto es de 50 días.
-
-Note
 
 Aquí el archivo excel con las estimaciones [https://pruebasaluuclm-my.sharepoint.com/❌/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA)
 
