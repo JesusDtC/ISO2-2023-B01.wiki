@@ -8,9 +8,18 @@
 ***
 # Diseño  📌
 
-- En esta iteración hemos añadido las funcionalidades de: Abrir eventos para recoger asistencia, Añadir los eventos a sus calendarios y Valorar un evento a la capa de dominio.
+- En esta iteración hemos dividida el esquema en docentes, asistentes y sistema. Hemos añadido las funcionalidades de: Abrir eventos para recoger asistencia, Añadir los eventos a sus calendarios y Valorar un evento a la capa de dominio.
 
-![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/114737693/21075e16-f1d5-4028-be02-bae0b8d09c03)
+Servidor en v0.4.0s
+![servidor0 4 0s](https://github.com/JesusDtC/ISO2-2023-B01/assets/114737693/b718916c-7bc3-496c-a05d-4ee2ef0ff59f)
+
+Docente en v0.3.0d
+![Uploading WhatsApp Image 2023-12-05 at 19.14.28.jpeg…]()
+
+Asistente en v0.3.0asis
+![Uploading WhatsApp Image 2023-12-05 at 19.14.46.jpeg…]()
+
+
 ***
 # Implementación  📌
 
