@@ -73,5 +73,7 @@ Aquí el archivo excel con las estimaciones [https://pruebasaluuclm-my.sharepoin
 
 En este calendario se puede distinguir visualmente como se ha divido el trabajo entre los miembros del equipo, además de saber que días se trabajará en en el proyecto y cuando será la finalización del mismo.
 
+Aquí el archivo excel para ver de una forma más detallada las horas y presupuesto de cada iteración: https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA?e=EWbz7T
+
 
 # 5. Presupuestos y otras estimaciones 💵
