@@ -226,7 +226,7 @@ En este enlace se podrá tener una mejor vista del calendario de trabajo:
 
 Teniendo en cuenta:
 - El sueldo de un desarrollador software 28.500€/Año o 14,66€/hora.
-- El tiempo estimado del proyecto de 50 días laborables.
+- El tiempo estimado del proyecto de 56 días laborables un total 
 - Un horario de jornada completa de 8h (400h en total).
 - Los 7 integrantes del equipo. 
 - 10% para cambios y contingencias.
