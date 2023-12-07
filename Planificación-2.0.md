@@ -77,3 +77,12 @@ Aquí el archivo excel para ver de una forma más detallada las horas y presupue
 
 
 # 5. Presupuestos y otras estimaciones 💵
+
+Teniendo en cuenta:
+- El sueldo de un desarrollador software 28.500€/Año o 14,66€/hora.
+- El tiempo estimado del proyecto es de de 443 horas realizadas en total por todos los integrantes del equipo, un total de 56 días laborables.
+- 10% para cambios y contingencias.
+- Coste fijo de 1000€ de la iteración 0
+- Coste fijo de 2000€ de la iteración 8
+
+Daría un coste total de 10.150€ para completar el proyecto.
