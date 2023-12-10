@@ -26,6 +26,7 @@ Asistente en v0.3.0asis
 ***
 # Implementación  📌
 
+En esta iteración 4, el grupo de implementación creó las nuevas clases necesarias para implementar las funcionalidades de los casos de usos incluidos en esta iteración, se han creado las clases y métodos necesarios de cada sistema.
 ***
 # Pruebas  📌
 
