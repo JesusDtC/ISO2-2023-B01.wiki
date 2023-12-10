@@ -30,4 +30,5 @@ En esta iteración 4, el grupo de implementación creó las nuevas clases necesa
 ***
 # Pruebas  📌
 
+En esta última fase de pruebas hemos añadido la dependencia de Junit en el pom.xml de la iteración 4 para los test
 ***
