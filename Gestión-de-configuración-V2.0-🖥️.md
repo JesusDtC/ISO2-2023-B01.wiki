@@ -9,7 +9,7 @@
 
 Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a los cambios más urgentes. Para que nuestro proyecto sea viable y beneficioso. Reduciendo coste, como son los ejemplos siguientes:
 
-- Iteración 2: Mala priorización en el Caso de Uso 5 con una prioridad no adecuada que será pospuesta para una futura iteración.
+- Iteración 2: Mala priorización en el Caso de Uso 5 con una prioridad no adecuada que será pospuesta para una futura iteración. [Reunión ](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Reuniones-%F0%9F%93%8A#cuarta-reuni%C3%B3n-3)
 - Iteración 3: Hemos detectado un fallo, donde deberíamos haber creado un fichero general de configuración de versionado, donde ir incluyendo los módulos que vamos generando en cada iteración. 
 [Cuarta Reunión](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Reuniones-%F0%9F%93%8A#quinta-reuni%C3%B3n-4)
 - Iteración 3: Nos damos cuenta de que nos falta trabajar más en la parte de maven para generar correctamente los módulos. [Cuarta Reunión](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Reuniones-%F0%9F%93%8A#quinta-reuni%C3%B3n-4)
