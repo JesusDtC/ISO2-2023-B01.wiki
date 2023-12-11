@@ -11,8 +11,14 @@ Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a
 
 - Iteración 2: Mala priorización en el Caso de Uso 5 con una prioridad no adecuada que será pospuesta para una futura iteración.
 - Iteración 3: Hemos detectado un fallo, donde deberíamos haber creado un fichero general de configuración de versionado, donde ir incluyendo los módulos que vamos generando en cada iteración. 
-- Iteración 3: Nos damos cuenta de que nos falta la revisión de los pull requests donde lo debería haber realizado el jefe de proyecto en lugar del encargado de la parte de implementación.
+[Cuarta Reunión](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Reuniones-%F0%9F%93%8A#quinta-reuni%C3%B3n-4)
+- Iteración 3: Nos damos cuenta de que nos falta trabajar más en la parte de maven para generar correctamente los módulos. [Cuarta Reunión](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Reuniones-%F0%9F%93%8A#quinta-reuni%C3%B3n-4)
+- Iteración 3: Detectamos otro error que los modulos de las diferentes iteraciones deben incluirse en un POM 
+[Quinta Reunión](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Reuniones-%F0%9F%93%8A#quinta-reuni%C3%B3n-4)
 
+- Iteración 4: Problema en la planificación incicial, con ello creamos una planificación 2.0 manteniendo la planificación inicial pero con los cambios de la planificación 2.0.
+[Planificación 2.0](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificaci%C3%B3n-2.0)
+- Iteración 4: Corregir el apartado de branching de la wiki [Ramas ](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n-V2.0-%F0%9F%96%A5%EF%B8%8F#ramas-)
 ***
 
 # Listado de versionado 🚀 
