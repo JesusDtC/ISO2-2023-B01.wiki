@@ -69,9 +69,20 @@ It0 | It1,It2,It3,It4 | It5,It6,It7 | It8
 Aquí el archivo excel con las estimaciones [https://pruebasaluuclm-my.sharepoint.com/❌/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA)
 
 # 4. Calendarios 📆
-![Calendario 2 0](https://github.com/JesusDtC/ISO2-2023-B01/assets/116066561/c2cfed3a-d53a-4ffb-b95b-d66899a1e20e)
 
 En este calendario se puede distinguir visualmente como se ha divido el trabajo entre los miembros del equipo, además de saber que días se trabajará en en el proyecto y cuando será la finalización del mismo.
+
+![Calendario 2 0](https://github.com/JesusDtC/ISO2-2023-B01/assets/116066561/c2cfed3a-d53a-4ffb-b95b-d66899a1e20e)
+
+Como ya hemos trabajado las tres primeras iteraciones comenzaremos ha realizar ahora el calendario a partir de las próximas iteraciones, queda de la siguiente forma:
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/77c843c8-3dd8-44fb-a5cb-7c2f26c79852)
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/d55e6e42-ef93-4227-ba32-14f47bed24b8)
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/6361ae2a-684d-43ea-990f-16809e27b9d0)
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/ee5a2d1f-b63d-42e5-9705-6b494144e134)
+
+
+
+
 
 Aquí el archivo excel para ver de una forma más detallada las horas y presupuesto de cada iteración: https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jesus_diaz7_alu_uclm_es/ET05cTpL22JOmsixcnANAIUBZpEgk4xyEfrCLuoGSqUzIA?e=EWbz7T
 
