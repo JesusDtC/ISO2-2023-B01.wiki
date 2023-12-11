@@ -1,17 +1,29 @@
 # Autoevaluación grupal 📟 
 
 
+***
+
 
 # Autoevalución personal 🧮  
 
-## RUBEN ROMERO FERNANDEZ
+## ✴️RUBEN ROMERO FERNANDEZ
 
-## DAVID CARROBLES
+***
 
-## GEORGI ANGELOV
+## ✴️DAVID CARROBLES
 
-## IVÁN JIMÉNEZ 
+***
 
-## JOSÉ JAVIER BOGADO CANDIA
+## ✴️GEORGI ANGELOV
 
-## Jesús Díaz-Toledo Criado
+***
+
+## ✴️IVÁN JIMÉNEZ 
+
+***
+
+## ✴️JOSÉ JAVIER BOGADO CANDIA
+
+***
+
+## ✴️Jesús Díaz-Toledo Criado
