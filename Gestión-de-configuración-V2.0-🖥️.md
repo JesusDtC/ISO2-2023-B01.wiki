@@ -25,11 +25,6 @@ Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a
 
 ![Desarrollo ágil](https://github.com/JesusDtC/ISO2-2023-B01/assets/115485888/167ff3d1-ddfa-4120-999b-1ae49b148737)
 
-- Beta release: ◀️ v.1.0.0-beta
-> Posteriormente una vez ya corregido los errores encontrados en la versión alpha, lanzamos esta versión el día XX/12/23 con el objetivo de reparar de los errores encontrados en la última versión, donde tendrá la funcionalidad completa de los sistemas y estará libre bugs.
-- Final release:◀️ v.1.0.0
-> Será la versión final entregada a nuestro cliente, la salida a la luz de esta versión será 
-
 Dentro de la versión podemos distinguir entre:
 - s: Servidor
 - d: Docentes
