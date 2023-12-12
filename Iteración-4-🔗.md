@@ -6,7 +6,20 @@
 
 # Análisis  📌
 
-***
+RF-3
+
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/115485888/d61f21a3-10e3-45ef-a324-05f03537016c)
+
+RF-10
+
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/115485888/31b23d76-b40b-418d-a0e7-05433bcd895a)
+
+RF-12
+
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/115485888/81beef52-aa9c-4082-84f5-ea93a397c94b)
+
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/115485888/e6b24d43-87e3-461b-91c2-4e1648c792cc)
+
 # Diseño  📌
 
 - En esta iteración hemos dividida el esquema en docentes, asistentes y sistema. Hemos añadido las funcionalidades de: Abrir eventos para recoger asistencia, Añadir los eventos a sus calendarios y Valorar un evento a la capa de dominio.
