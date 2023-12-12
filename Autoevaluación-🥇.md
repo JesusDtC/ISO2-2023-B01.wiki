@@ -6,7 +6,7 @@
 
 # Autoevalución personal 🧮  
 
-## ✴️RUBEN ROMERO FERNANDEZ
+## ✴️RUBÉN ROMERO FERNÁNDEZ-MONGE
 
 ***
 
