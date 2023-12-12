@@ -129,9 +129,9 @@ Duracion: 1h 20 mins
 
 ### Lista de asuntos de reunion:
 > [!IMPORTANT]
-> 1. Detectamos un error en el calendario [...] 
+> 1. Detectamos un error en el calendario
 > 2. Detectamos otro error que los pull request los estaba creando y aceptando otro miembro que no era el director del proyecto (y los merge)  
-> 3. Detectamos otro error que los modulos de las diferentes iteraciones deben incluirse en un POM 
+> 3. Detectamos otro error que los modulos de las diferentes iteraciones deben incluirse en un POM [Gestion de configuracion v2.0](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n-V2.0-%F0%9F%96%A5%EF%B8%8F)
 > 4. Corregir el apartado de branching de la wiki 
 > 5. Deberiamos hacer una rama para incluir la documentacion (actualmente esta donde el codigo, en el main y son principalmente capturas de pantalla) 
 > 6. Detectamos un fallo en la iteración 2 en las issues de análisis y de requisitos 
@@ -151,7 +151,7 @@ Duracion: 1h 20 mins
 > 2. Cerrar los issues que se han asignado cuando el responsable termine la asignación
 > 3. Crear el listado de versiones dentro de gestión de la configuración
 > 4. Incluir extractos de las reuniones a partir del word compartido
-> 5. Solucionar error de calendario [...]
+> 5. Solucionar error de calendario
 > 6. corregir apartado branching
 > 7. Incluir archivos POM
 > 8. Crear rama para incluir la documentación
@@ -176,28 +176,33 @@ Aspectos a tener en cuenta o corregir:
 
 # 📍Sexta reunión (#5)
 Fecha 22/11/2023  
-Duracion: 
+Duracion: 1h 30 mins
 
 ### Lista de asuntos de reunion:
 > [!IMPORTANT]
-> 1.  
+> 1. Se debate forma para diferenciar los sistemas en la parte del codigo
 
-1. 
+1. Se acuerda separar por ramas cada uno de los diferentes modulos incluyendo su version actual [Gestion de configuracion v2.0](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n-V2.0-%F0%9F%96%A5%EF%B8%8F)
 
 ### Revision de acuerdos tomados:
 > 1. Creado el listado de todas las versiones
 > 2. Incluidos los extractos de las reuniones
-> 3. Solucionado error de calendario [...]
+> 3. Solucionado error de calendario 
+> 4. Retroalimentacion recibida en cada issue
+> 5. Cerrados Issues de proposito general abiertos en la sesion anterior 
+> 6. Corregidas las diferentes ramas del proyecto actualizadas por sistemas
+> 7. Archivos POM incluidos
+> 8. Rama de documentacion añadida
+> 9. Incluida la version de cada modulo en su correspondiente rama
+> 10. Corregidos diagramas de casos de uso
+> 11. Documentacion generada a partir de visual paradigm
 
 ### Acuerdos tomados:
 > 
 
-### Issues abiertos durante la reunión:
->
-
 # 📍Septima reunión (#6)
 Fecha 29/11/2023  
-Duracion: 
+Duracion: 1h 30 mins
 
 ### Lista de asuntos de reunion:
 > [!IMPORTANT]
@@ -216,7 +221,7 @@ Duracion:
 
 # 📍Octava reunión (#7)
 Fecha 06/12/2023  
-Duracion: 
+Duracion: 2h
 
 ### Lista de asuntos de reunion:
 > [!IMPORTANT]
@@ -244,7 +249,8 @@ Duracion:
 1. 
 
 ### Revision de acuerdos tomados:
-> 
+> 1. Todos los issues completados y cerrados
+> 2. Terminada iteración 3
 
 ### Acuerdos tomados:
 > 
