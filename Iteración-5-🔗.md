@@ -15,6 +15,15 @@
 ***
 # Diseño  📌
 
+Durante esta iteración solo trabajaremos en dos sistemas seguiendo la planificación 2.0, en las versiones 0.5.0s y en la versión 0.4.0d:
+Servidor 💻 
+Por la parte del servidor tendremos el siguiente diagrama de clases de la versión 0.5.0s:
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/034e9b81-01ae-4c39-8311-f1d9f2e3469f)
+
+Docente
+Por la parte del docente tendremos el siguiente diagrama de clases con la versión 0.4.0d:
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/a6b578f5-be09-4184-86f4-eb76d2907289)
+
 ***
 # Implementación  📌
 
