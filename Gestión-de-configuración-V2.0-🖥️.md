@@ -40,8 +40,8 @@ Dentro de la versión podemos distinguir entre:
 |     5     | 0.5.0s, 0.4.0d                      | 20/12/23   | Grupo funcional 5: Compuesto por (RF4, RF6, RF7)                           |
 |     6     | 0.6.0s, 0.5.0d, 0.4.0asis           | 29/12/23   | Grupo funcional 6: Compuesto por (RF5, RF13, RF15)                         |
 |     7     | 0.7.0s, 0.3.0ad                     | 11/01/24   |  Grupo funcional 7: Compuesto por (RF19, RF20, RF21)                       |
-|   Alpha   | v.1.0.0-alpha                       | 15/01/24   | Corrección de errores y bugs, todas las funcionalidades del sistema        |
-|    Beta   | v.1.0.0-beta                        | 17/01/24   | Reparación de errores encontrados, funcionalidad completa, libre de bugs   |
+|   Alpha   | v.1.0.0.s-alpha,1.0.0.d-alpha,1.0.0asis-alpha,1.0.0ad-alpha| 15/01/24   | Corrección de errores y bugs, todas las funcionalidades del sistema        |
+|    Beta   | v.1.0.0s-beta(para cada uno de los sistemas d,ad,asis,s)| 17/01/24   | Reparación de errores encontrados, funcionalidad completa, libre de bugs   |
 |   Final   | v.1.0.0                             | 19/01/24   | Versión final entregada al cliente                                         |
 ***
 
