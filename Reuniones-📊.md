@@ -19,6 +19,14 @@ Duracion: 1h
 > 1. Aceptar peticion para incluirnos en el repositorio.
 > 2. Configurar el entorno de visual paradigm y conectarse al repositorio compartido
 
+### Control de asistencia:
+* DAVID CARROBLES ILLÁN ✔
+* GEORGI ANGELOV CHERVENYASHKI ✔ 
+* JESÚS DÍAZ-TOLEDO CRIADO ✔  
+* IVÁN JIMÉNEZ QUINTANA ✔ 
+* RUBEN ROMERO FERNANDEZ MONGE ✔ 
+* JOSÉ JAVIER BOGADO CANDIA ✔ 
+
 # 📍Segunda reunión (#1)
 Fecha 25/10/2023  
 Duracion: 1h 30 mins
@@ -54,6 +62,14 @@ Duracion: 1h 30 mins
 
 ### Issues abiertos durante la reunión:
 > No se abren issues en la reunión
+
+### Control de asistencia:
+* DAVID CARROBLES ILLÁN ✔ 
+* GEORGI ANGELOV CHERVENYASHKI ✔ 
+* JESÚS DÍAZ-TOLEDO CRIADO ✔ 
+* IVÁN JIMÉNEZ QUINTANA ✔ 
+* RUBEN ROMERO FERNANDEZ MONGE ✔ 
+* JOSÉ JAVIER BOGADO CANDIA ✔ 
 
 # 📍Tercera reunión (#2)
 Fecha 01/11/2023  
@@ -92,6 +108,13 @@ Duracion: 1h
 > 4. [Implementación de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/4)
 > 5. [Testing de la iteración 1](https://github.com/JesusDtC/ISO2-2023-B01/issues/5)
 
+### Control de asistencia:
+* DAVID CARROBLES ILLÁN ✔ 
+* GEORGI ANGELOV CHERVENYASHKI ✔ 
+* JESÚS DÍAZ-TOLEDO CRIADO ✔ 
+* IVÁN JIMÉNEZ QUINTANA ✔ 
+* RUBEN ROMERO FERNANDEZ MONGE ✔ 
+
 # 📍Cuarta reunión (#3)
 Fecha 08/11/2023  
 Duracion: 1h
@@ -122,6 +145,14 @@ Duracion: 1h
 > 3. [Diseño de la iteración 2](https://github.com/JesusDtC/ISO2-2023-B01/issues/9)
 > 4. [Implementación de la iteración 2](https://github.com/JesusDtC/ISO2-2023-B01/issues/10)
 > 5. [Testing de la iteración 2](https://github.com/JesusDtC/ISO2-2023-B01/issues/11)
+
+### Control de asistencia:
+* DAVID CARROBLES ILLÁN ✔ 
+* GEORGI ANGELOV CHERVENYASHKI ✔ 
+* JESÚS DÍAZ-TOLEDO CRIADO ✔ 
+* ARTURO AVILÉS MORILLAS ✔ 
+* RUBEN ROMERO FERNANDEZ MONGE ✔ 
+* JOSÉ JAVIER BOGADO CANDIA ✔ 
 
 # 📍Quinta reunión (#4)
 Fecha 15/11/2023  
@@ -165,6 +196,14 @@ Duracion: 1h 20 mins
 > 6. [Incluir el listado con todas las versiones](https://github.com/JesusDtC/ISO2-2023-B01/issues/13)
 > 7. [Obtener extractos de las reuniones](https://github.com/JesusDtC/ISO2-2023-B01/issues/14)
 
+### Control de asistencia:
+* DAVID CARROBLES ILLÁN ✔ 
+* GEORGI ANGELOV CHERVENYASHKI ✔ 
+* JESÚS DÍAZ-TOLEDO CRIADO ✔ 
+* IVÁN JIMÉNEZ QUINTANA ✔ 
+* RUBEN ROMERO FERNANDEZ MONGE ✔ 
+* JOSÉ JAVIER BOGADO CANDIA ✔ 
+
 # Sesion de control con Ismael 
 Sesion de control del 21/11/2023
 Aspectos a tener en cuenta o corregir:
@@ -200,6 +239,14 @@ Duracion: 1h 30 mins
 ### Acuerdos tomados:
 > 
 
+### Control de asistencia:
+* DAVID CARROBLES ILLÁN ✔ 
+* GEORGI ANGELOV CHERVENYASHKI ✔ 
+* JESÚS DÍAZ-TOLEDO CRIADO ✔ 
+* ARTURO AVILÉS MORILLAS ✔ 
+* IVÁN JIMÉNEZ QUINTANA ✔ 
+* RUBEN ROMERO FERNANDEZ MONGE ✔ 
+
 # 📍Septima reunión (#6)
 Fecha 29/11/2023  
 Duracion: 1h 30 mins
@@ -218,6 +265,14 @@ Duracion: 1h 30 mins
 
 ### Issues abiertos durante la reunión:
 >
+
+### Control de asistencia:
+* DAVID CARROBLES ILLÁN ✔ 
+* GEORGI ANGELOV CHERVENYASHKI ✔ 
+* JESÚS DÍAZ-TOLEDO CRIADO ✔ 
+* IVÁN JIMÉNEZ QUINTANA ✔ 
+* RUBEN ROMERO FERNANDEZ MONGE ✔ 
+* JOSÉ JAVIER BOGADO CANDIA ✔ 
 
 # 📍Octava reunión (#7)
 Fecha 06/12/2023  
@@ -238,8 +293,16 @@ Duracion: 2h
 ### Issues abiertos durante la reunión:
 >
 
+### Control de asistencia:
+* DAVID CARROBLES ILLÁN ✔ 
+* GEORGI ANGELOV CHERVENYASHKI ✔ 
+* JESÚS DÍAZ-TOLEDO CRIADO ✔ 
+* ARTURO AVILÉS MORILLAS ✔ 
+* IVÁN JIMÉNEZ QUINTANA ✔  
+* JOSÉ JAVIER BOGADO CANDIA ✔ 
+
 # 📍Novena reunión (#8)
-Fecha 13/12/2023  
+Fecha 14/12/2023  
 Duracion: 
 
 ### Lista de asuntos de reunion:
@@ -257,3 +320,12 @@ Duracion:
 
 ### Issues abiertos durante la reunión:
 >
+
+### Control de asistencia:
+* DAVID CARROBLES ILLÁN ✔ 
+* GEORGI ANGELOV CHERVENYASHKI ✔ 
+* JESÚS DÍAZ-TOLEDO CRIADO ✔ 
+* ARTURO AVILÉS MORILLAS ✔ 
+* IVÁN JIMÉNEZ QUINTANA ✔ 
+* RUBEN ROMERO FERNANDEZ MONGE ✔ 
+* JOSÉ JAVIER BOGADO CANDIA ✔ 
