@@ -59,8 +59,8 @@ Tenemos las siguiente distribución de ramas:
 - Una rama para la versión Beta.
 - Rama Main/Master en la que convergirán el resto de ramas que compondrán la versión final.
 
-![Diagrama sin título drawio](https://github.com/JesusDtC/ISO2-2023-B01/assets/39058929/1ce784ff-32ef-43db-a2ec-17e59713b6f2)
- 
+![Branches drawio](https://github.com/JesusDtC/ISO2-2023-B01/assets/39058929/f631b936-0c34-4abf-b327-41bed8cb821c)
+
 Además también hemos creado estas ramas en visual paradigm, a partir de la iteración 5 ya que hasta el momento no sabíamos como realizarlo. Queda de la siguiente forma como podemos observar en la siguiente imagen.
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/a409a8d4-4b05-4ec2-be23-5db9369814e2)
 
