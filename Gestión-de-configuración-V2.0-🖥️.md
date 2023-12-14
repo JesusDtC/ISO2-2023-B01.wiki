@@ -26,10 +26,10 @@ Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a
 ![Desarrollo ágil](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/01300dda-0a4e-44b8-94f1-b89d09319135)
 
 Dentro de la versión podemos distinguir entre:
-- s: Servidor
-- d: Docentes
-- asis: Asistentes
-- ad: Personal Administrativo
+- Servidor **(s)**
+- Docentes **(d)**
+- Asistentes **(asis)**
+- Personal Administrativo **(ad)**
 
 | Iteración | Versión                             | Fecha      | Descripción                                                                |
 |-----------|-------------------------------------|------------|----------------------------------------------------------------------------|
@@ -50,7 +50,7 @@ Dentro de la versión podemos distinguir entre:
 > IMPORTANTE: Tener en cuenta a partir de la iteración 4, en las anteriores no se sigue el mismo branching.
 
 Tenemos las siguiente distribución de ramas: 
-- Hemos decidido tener una rama para:
+- Hemos decidido tener una rama por sistema:
    - Servidor
    - Docentes
    - Asistentes
