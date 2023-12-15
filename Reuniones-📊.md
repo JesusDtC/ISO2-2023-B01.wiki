@@ -269,18 +269,26 @@ Duracion: 1h 30 mins
 
 ### Lista de asuntos de reunion:
 > [!IMPORTANT]
-> 1.  
+> 1. Cambio de la planificacion por desfase
 
-1. 
+1. Se debe cambiar la planificacion generando una nueva version de la planificacion que se adapte a la nueva gestion de modulos por el listado de versionado y tenga coherencia con el calendario y con el tiempo estimado: [planificacion V2.0](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificaci%C3%B3n-2.0)
 
 ### Revision de acuerdos tomados:
-> 
+> 1. Incluida la [version](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n-V2.0-%F0%9F%96%A5%EF%B8%8F) de cada modulo en su correspondiente rama
+> 2. Diagramas de casos de uso corregidos
+> 3. La documentacion se empieza a generar a partir de visual paradigm
+> 4. Cambiadas las ramas para diferenciarlas por modulos
+> 5. Listado de versiones actualizado
 
 ### Acuerdos tomados:
-> 
+> Añadir nueva pagina con la actualizacion de la planificacion
 
 ### Issues abiertos durante la reunión:
->
+> 1. [Requisitos de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/23)
+> 2. [Análisis de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/24)
+> 3. [Diseño de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/25)
+> 4. [Implementación de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/26)
+> 5. [Testing de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/27)
 
 ### Control de asistencia:
 * DAVID CARROBLES ILLÁN ✔ 
