@@ -160,16 +160,21 @@ Duracion: 1h 20 mins
 
 ### Lista de asuntos de reunion:
 > [!IMPORTANT]
-> 1. Detectamos un error en el calendario
-> 2. Detectamos otro error que los pull request los estaba creando y aceptando otro miembro que no era el director del proyecto (y los merge)  
-> 3. Detectamos otro error que los modulos de las diferentes iteraciones deben incluirse en un POM [Gestion de configuracion v2.0](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n-V2.0-%F0%9F%96%A5%EF%B8%8F)
+> 1. Error en el calendario
+> 2. Error en los pull request y los merge 
+> 3. Error en los modulos de las iteraciones
 > 4. Corregir el apartado de branching de la wiki 
-> 5. Deberiamos hacer una rama para incluir la documentacion (actualmente esta donde el codigo, en el main y son principalmente capturas de pantalla) 
-> 6. Detectamos un fallo en la iteración 2 en las issues de análisis y de requisitos 
-> 7. No asisten a esta reunión Arturo y Jose Javier
-> 8. Se debe añadir el fichero general de configuarion de versionado (fichero inexistente)
+> 5. Crear rama especifica de documentacion 
+> 6. Fallo en las issues de la iteracion 2
+> 7. Añadir fichero general de configuracion de versionado
 
-1. 
+1. Detectamos un error en el calendario debido a un desfase de los dias seleccionados para las diferentes tareas, se debera volver a ajustar.
+2. Detectamos otro error en los pull request y los merge debido a que los estaba creando y aceptando otro miembro que no era el director del proyecto. 
+3. Detectamos otro error en los modulos de las diferentes iteraciones ya que deben incluirse en un POM [Gestion de configuracion v2.0](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n-V2.0-%F0%9F%96%A5%EF%B8%8F).
+4. Se debe corregir la estructura de ramas del repositorio para que concuerden con lo acordado.
+5. Debemos hacer una rama para incluir la documentacion (actualmente esta donde el codigo, en el main y son principalmente capturas de pantalla).
+6. Detectamos un fallo en la iteración 2 en las issues de análisis y de requisitos, se decide no vincular ninguna rama con las issues.
+7. Se debe añadir el [fichero general](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n-%F0%9F%96%A5%EF%B8%8F) de configuarion de versionado, actualmente no existe ningun fichero de configuracion de versiones.
 
 ### Revision de acuerdos tomados:
 > 1. Retroalimentacion recibida en cada issue
@@ -202,7 +207,6 @@ Duracion: 1h 20 mins
 * JESÚS DÍAZ-TOLEDO CRIADO ✔ 
 * IVÁN JIMÉNEZ QUINTANA ✔ 
 * RUBEN ROMERO FERNANDEZ MONGE ✔ 
-* JOSÉ JAVIER BOGADO CANDIA ✔ 
 
 # Sesion de control con Ismael 
 Sesion de control del 21/11/2023
@@ -220,8 +224,16 @@ Duracion: 1h 30 mins
 ### Lista de asuntos de reunion:
 > [!IMPORTANT]
 > 1. Se debate forma para diferenciar los sistemas en la parte del codigo
+> 2. Se vuelve a plantear la manera de disposicion de las ramas del proyecto
+> 3. Se reestructuran las versiones separandolas para cada modulo
+> 4. Se deben modificar algunos diagramas de la wiki
+> 5. Se realiza prueba para la generacion de documentacion
 
-1. Se acuerda separar por ramas cada uno de los diferentes modulos incluyendo su version actual [Gestion de configuracion v2.0](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n-V2.0-%F0%9F%96%A5%EF%B8%8F)
+1. Se acuerda separar por ramas cada uno de los diferentes modulos incluyendo su version actual [Gestion de configuracion v2.0](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n-V2.0-%F0%9F%96%A5%EF%B8%8F).
+2. Se plantea realizar [comits](https://github.com/JesusDtC/ISO2-2023-B01/network) en cada una de las ramas de los modulos en lugar de hacer una rama por iteracion.
+3. Se estructuran las [versiones](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n-V2.0-%F0%9F%96%A5%EF%B8%8F) por modulo y se cuadran para cada una de las iteraciones futuras.
+4. Detectados pequeños errores en los diagramas de casos de uso que se corregiran (delimitacion del sistema).
+5. Se realiza una prueba para la generacion de documentacion, ya sea pdf o html, a partir de visual paradigm usando los diagramas creados en la iteracion que se encuentre.
 
 ### Revision de acuerdos tomados:
 > 1. Creado el listado de todas las versiones
@@ -232,12 +244,16 @@ Duracion: 1h 30 mins
 > 6. Corregidas las diferentes ramas del proyecto actualizadas por sistemas
 > 7. Archivos POM incluidos
 > 8. Rama de documentacion añadida
-> 9. Incluida la version de cada modulo en su correspondiente rama
-> 10. Corregidos diagramas de casos de uso
-> 11. Documentacion generada a partir de visual paradigm
 
 ### Acuerdos tomados:
-> 
+> 1. Incluir la version de cada modulo en su correspondiente rama
+> 2. Corregir diagramas de casos de uso
+> 3. Generar documentacion a partir de visual paradigm
+> 4. Cambio en las ramas de cada iteracion
+> 5. Cambiar listado de versiones
+
+### Issues abiertos durante la reunión:
+> No se abren issues en la reunión
 
 ### Control de asistencia:
 * DAVID CARROBLES ILLÁN ✔ 
@@ -303,7 +319,7 @@ Duracion: 2h
 
 # 📍Novena reunión (#8)
 Fecha 14/12/2023  
-Duracion: 
+Duracion: 2h
 
 ### Lista de asuntos de reunion:
 > [!IMPORTANT]
