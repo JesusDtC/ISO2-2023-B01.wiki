@@ -281,7 +281,9 @@ Duracion: 1h 30 mins
 > 5. Listado de versiones actualizado
 
 ### Acuerdos tomados:
-> Añadir nueva pagina con la actualizacion de la planificacion
+> 1. Añadir nueva pagina con la actualizacion de la planificacion
+> 2. Proporcionar retroalimentacion en los issues abiertos
+> 3. Cerrar issues cuando se completen
 
 ### Issues abiertos durante la reunión:
 > 1. [Requisitos de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/23)
@@ -304,18 +306,43 @@ Duracion: 2h
 
 ### Lista de asuntos de reunion:
 > [!IMPORTANT]
-> 1.  
+> 1. Comenzamos parte de testing 
+> 2. Organizamos fechas y grupos para la parte de testing 
+> 3. Detectamos que se debe reajustar el presupuesto 
+> 4. Se deben revisar las ramas en visual paradigm debido a un error
+> 5. Se comprueba it 4 
+> 6. Se deben corregir algunos detalles de diagramas  
+> 7. Se debe modificar la gestion de cambios  
+> 8. Se linkean la gestion de configuracion con las reuniones en las que se decidio modificar 
 
-1. 
+1. Comenzamos la parte de testing a partir de los enunciados proporcionados en teoria.
+2. Se forman las parejas para trabajar en testing y se acuerda como rotaremos para generar codigo/crear los casos de prueba/ejecutar los casos de prueba.
+3. Detectamos que se debe ajustar el presupuesto para mayor coherencia con el calendario.
+4. Se debe solucionar un error producido en la rama de servidor de visual paradigm.
+5. Comprobamos que la cuarta iteracion se ha hecho de manera correcta (uploads, commits, etc).
+6. Se corrigen relaciones en los diagramas de la rama servidor en la ultima iteracion.
+7. Se debe modificar la gestion de cambios de manera que quede actualizada.
+8. En el apartado de [gestion de cambios](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n-V2.0-%F0%9F%96%A5%EF%B8%8F#gesti%C3%B3n-de-problemascambios-) dentro de la gestion de configuracion se linkean en cada cambio registrado las reuniones en las que se decidio realizar ese cambio.
 
 ### Revision de acuerdos tomados:
-> 
+> 1. Añadida pagina en la wiki con la nueva planificacion
+> 2. Retroalimentacion recibida en los issues abiertos
+> 3. Issues cerrados como completados
+> 4. Comprobada iteracion 4 (se acuerda y se revisa en la misma reunion)
 
 ### Acuerdos tomados:
-> 
+> 1. Se decide abrir los issues una vez se termine la iteracion anterior
+> 2. Terminar la codificacion de la parte de testing
+> 3. Reajustar presupuesto
+> 4. Corregir diagramas server
+> 5. Actualizar y enlazar gestion de cambios
 
 ### Issues abiertos durante la reunión:
->
+> 1. [Requisitos de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/32)
+> 2. [Análisis de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/33)
+> 3. [Diseño de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/34)
+> 4. [Implementación de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/35)
+> 5. [Testing de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/36)
 
 ### Control de asistencia:
 * DAVID CARROBLES ILLÁN ✔ 
@@ -331,7 +358,8 @@ Duracion: 2h
 
 ### Lista de asuntos de reunion:
 > [!IMPORTANT]
-> 1.  
+> 1. Añadida pagina para la valoracion personal y grupal del trabajo
+> 2. Empezar a desarrollar los casos de prueba de la parte de testing
 
 1. 
 
