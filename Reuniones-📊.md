@@ -336,13 +336,15 @@ Duracion: 2h
 > 3. Reajustar presupuesto
 > 4. Corregir diagramas server
 > 5. Actualizar y enlazar gestion de cambios
+> 6. Proporcionar retroalimentacion en los issues abiertos
+> 7. Cerrar issues cuando se completen
 
 ### Issues abiertos durante la reunión:
-> 1. [Requisitos de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/32)
-> 2. [Análisis de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/33)
-> 3. [Diseño de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/34)
-> 4. [Implementación de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/35)
-> 5. [Testing de la iteración 4](https://github.com/JesusDtC/ISO2-2023-B01/issues/36)
+> 1. [Requisitos de la iteración 5](https://github.com/JesusDtC/ISO2-2023-B01/issues/32)
+> 2. [Análisis de la iteración 5](https://github.com/JesusDtC/ISO2-2023-B01/issues/33)
+> 3. [Diseño de la iteración 5](https://github.com/JesusDtC/ISO2-2023-B01/issues/34)
+> 4. [Implementación de la iteración 5](https://github.com/JesusDtC/ISO2-2023-B01/issues/35)
+> 5. [Testing de la iteración 5](https://github.com/JesusDtC/ISO2-2023-B01/issues/36)
 
 ### Control de asistencia:
 * DAVID CARROBLES ILLÁN ✔ 
@@ -361,14 +363,21 @@ Duracion: 2h
 > 1. Añadida pagina para la valoracion personal y grupal del trabajo
 > 2. Empezar a desarrollar los casos de prueba de la parte de testing
 
-1. 
+1. Se debe añadir la pagina para la valoracion y modificarla por cada uno de los integrantes del grupo de manera que todos incluyan su valoracion
+2. Una vez hecha la codificacion de los casos de prueba se rota para hacer los casos de prueba de otro problema que pertenezca a otra pareja
 
 ### Revision de acuerdos tomados:
-> 1. Todos los issues completados y cerrados
-> 2. Terminada iteración 3
+> 1. Issues de la iteracion 5 abiertos en 12/12/23
+> 2. Codificacion de la parte de testing terminada
+> 3. Presupuesto ajustado
+> 4. Diagramas del servidor corregidos
+> 5. Gestion de cambios completa y actualizada
+> 6. Retroalimentacion recibida en los issues abiertos (solo requisitos y analisis)
+> 7. Issues cerrados como completados (solo requisitos y analisis)
 
 ### Acuerdos tomados:
-> 
+> 1. Añadir valoracion personal
+> 2. Determinar casos de prueba correspondientes
 
 ### Issues abiertos durante la reunión:
 >
