@@ -1,6 +1,6 @@
 >[!IMPORTANT] 
 >
-> Aquí se reflejaran únicamente los cambios que se han realizado de la planificación inicial, seguimos manteniendo el plan inicial cambiando únicamente los siguientes cambios de las planificación. Comenzaremos a partir de la **ITERACIÓN-4** a trabajar con este plan:
+> Aquí se reflejaran únicamente los cambios que se han realizado de la planificación inicial [(tomados en la reunion 7)](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Reuniones-%F0%9F%93%8A#septima-reuni%C3%B3n-6), seguimos manteniendo el plan inicial cambiando únicamente los siguientes cambios de las planificación. Comenzaremos a partir de la **ITERACIÓN-4** a trabajar con este plan:
 
 # 2. Requisitos del proyecto 📝
 
