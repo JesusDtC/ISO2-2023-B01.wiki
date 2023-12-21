@@ -4,10 +4,8 @@ Autoevaluación como grupo, donde esperamos que pongáis y justifiquéis la nota
 
 | Iteración | Versión del Sistema | Componente | Versión de Componente | Dependnecias | Clases | Versión de Clase|Requisitos Funcionales|
 |-----------|------------|---------|----------|-------------------|----|--------------|-----------------------------------------------|
-|[1](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Iteración-1-🔗)|0.1.0|C1-Ad, C1-Asis, C1-D, C1-S| 0.1.0  |  ---  | [RegistroUsuario](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/it2/src/main/Server/AgenteDB.java), [Usuario](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/it2/src/main/Server/AgenteDB.java), [AgenteDB](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/it2/src/main/Server/AgenteDB.java)|0.1.0, 0.1.0, 0.1.0, 0.1.0| RF1, Rf8, EF16     | 
-
-
-|[2](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Iteración-2-🔗)|0.2.0|C2-Ad, C2-D, C2-S| 0.1.0          |   RegistroUsuario, Usuario, AgenteDB   |              |   |
+|[1](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Iteración-1-🔗)|0.1.0|C1-Ad, C1-Asis, C1-D, C1-S| 0.1.0  |  ---  | [RegistroUsuario](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/it2/src/main/Server/AgenteDB.java), [Usuario](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/it2/src/main/Server/AgenteDB.java), [AgenteDB](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/it2/src/main/Server/AgenteDB.java)|0.1.0, 0.1.0, 0.1.0, 0.1.0| [Rf1](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificación-2.0#docentes--), [RF8](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificación-2.0#asistentes-), [Rf16](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificación-2.0#personal-administrativo-)     | 
+|[2](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Iteración-2-🔗)|0.2.0|C2-Ad, C2-D, C2-S| 0.1.0          | Usuario, [AgenteDB](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/it2/src/main/Server/AgenteDB.java)|              |   |
 
 |[3](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Iteración-3-🔗)|0.3.0|C2-Asis, C3-S|   0.1.0        | AgenteBD, JFrame Usuario                  |    |              |   |
 
