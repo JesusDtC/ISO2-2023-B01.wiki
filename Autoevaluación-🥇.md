@@ -47,7 +47,7 @@ Una autoevaluación personal que incluya por un lado la nota individual que cre�
 
 ## ✴️Jesús Díaz-Toledo Criado
 
-# Listado de consejos para alumnos del año que viene
+# Listado de consejos para alumnos del año que viene :running: :dash:
 
 
 ***
