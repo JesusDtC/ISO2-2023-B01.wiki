@@ -62,7 +62,8 @@ Tenemos las siguiente distribución de ramas:
 ![Branches drawio](https://github.com/JesusDtC/ISO2-2023-B01/assets/39058929/f631b936-0c34-4abf-b327-41bed8cb821c)
 
 Además también hemos creado estas ramas en visual paradigm, a partir de la iteración 5 ya que hasta el momento no sabíamos como realizarlo. Queda de la siguiente forma como podemos observar en la siguiente imagen.
-![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/a409a8d4-4b05-4ec2-be23-5db9369814e2)
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/4f8e6c7a-0d59-4cf0-b6b3-3ca391ef8dda)
+
 
 
 
