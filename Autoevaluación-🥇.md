@@ -1,4 +1,4 @@
-# Autoevaluación grupal del proyecto 📟 
+# Autoevaluación grupal del proyecto :bookmark_tabs:
 
 Autoevaluación como grupo, donde esperamos que pongáis y justifiquéis la nota que creéis que vais a sacar. Esa justificación se puede apoyar en la traza de al menos uno de los requisitos funcionales. (desde el requisito hasta la release correspondiente)
 
