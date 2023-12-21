@@ -1,10 +1,22 @@
 # Autoevaluación grupal del proyecto 📟 
 
 Autoevaluación como grupo, donde esperamos que pongáis y justifiquéis la nota que creéis que vais a sacar. Esa justificación se puede apoyar en la traza de al menos uno de los requisitos funcionales. (desde el requisito hasta la release correspondiente)
+
+| Iteración | Versión del Sistema | Componente | Versión de Componente | Dependnecias | Clases | Versión de Clase|Requisitos Funcionales|
+|-----------|------------|---------|----------|-------------------|----|--------------|-----------------------------------------------|
+|[1](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Iteración-1-🔗)|0.1.0|C1-Ad, C1-Asis, C1-D, C1-S| 0.1.0  |  --  | RegistroUsuario, Usuario, AgenteD   |              |        |
+|[2](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Iteración-2-🔗)|0.2.0|C2-Ad, C2-D, C2-S| 0.1.0          |   RegistroUsuario, Usuario, AgenteDB   |              |   |
+|[3](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Iteración-3-🔗)|0.3.0|C2-Asis, C3-S|   0.1.0        | AgenteBD, JFrame Usuario                  |    |              |   |
+|[4](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Iteración-3-🔗)|0.4.0|C3-D, C3-Asis, C4-S  |  0.1.0 |                   |    |              |   |
+|[5](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Iteración-5-🔗)|0.5.0|C4-D, C5-S|  0.1.0  |                   |    |              |   |
+|[6](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Iteración-6-🔗)|     |         |          |                   |    |              |  |
+
+
+
+
+
+
 ***
-
-
-
 
 # Autoevaluación grupal de la asignatura 📟 
 
