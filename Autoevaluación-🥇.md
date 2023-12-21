@@ -1,6 +1,6 @@
 # Autoevaluación grupal del proyecto :bookmark_tabs:
 
-Justificación de nuestro proyecto apoyada en la traza de los requisitos funcionales y versiones de nuestros sistemas.
+Justificación de nuestro proyecto apoyada en la traza de requisitos funcionales y versionado de los sistemas de nuestro proyecto.
 
 | It | Versión del Sistema | Componente | Versión de Componente | Dependnecias | Clases | Versión de Clase|Requisitos Funcionales|
 |:-----------:|:------------------:|:----------:|:----------:|:---------------:|:----:|:----------:|:------------:|
