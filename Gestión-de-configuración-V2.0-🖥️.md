@@ -66,5 +66,7 @@ Además también hemos creado estas ramas en visual paradigm, a partir de la ite
 
 
 # Proceso de Gestión de Cambios :twisted_rightwards_arrows:
+La gestión del cambio tiene que asegurar que la evolución del sistema sea un proceso gestionado en el que se da prioridad a los cambios más urgentes.
 
+![GestionCambio](https://github.com/JesusDtC/ISO2-2023-B01/assets/39058929/57e77538-387a-4cfc-a43f-a7954cf76d4f)
 
