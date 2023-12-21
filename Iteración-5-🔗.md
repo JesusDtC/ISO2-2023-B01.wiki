@@ -26,8 +26,9 @@ Por la parte del docente tendremos el siguiente diagrama de clases con la versi�
 
 ***
 # Implementación  📌
+En esta iteración 5, el grupo de implementación creó las nuevas clases necesarias para implementar las funcionalidades de los casos de usos incluidos en esta iteración, se han creado las clases y métodos en los sistemas de Servidor y Docente.
 
 ***
 # Pruebas  📌
-
+En esta última fase de pruebas hemos añadido la dependencia de Junit en el pom.xml de la iteración 5 para los test, en cada uno de los sistemas(Servidor y Docente)
 ***
