@@ -18,6 +18,11 @@ Por parte de las versiones en esta iteración, son las siguientes:
 
 # Requisitos 📌 
 
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/b5bf9efe-23d6-4fed-be37-4421e3d790b4)
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/0f874206-7ccb-42fb-b3df-6ed27acebacf)
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/f3843426-7bf4-40fe-b5cb-79fe04217426)
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/f07bfc87-5642-4fb7-952d-ac118901f7f1)
+
 ***
 
 # Análisis  📌
