@@ -35,6 +35,8 @@ Una autoevaluación personal que incluya por un lado la nota individual que cre�
 
 ## ✴️GEORGI ANGELOV
 
+![B01](https://github.com/JesusDtC/ISO2-2023-B01/assets/39058929/7d636ab0-d4fa-4130-8254-b097742e1b1c)
+
 ***
 
 ## ✴️IVÁN JIMÉNEZ 
