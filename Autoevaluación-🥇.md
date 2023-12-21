@@ -1,6 +1,6 @@
 # Autoevaluación grupal del proyecto :bookmark_tabs:
 
-Autoevaluación como grupo, donde esperamos que pongáis y justifiquéis la nota que creéis que vais a sacar. Esa justificación se puede apoyar en la traza de al menos uno de los requisitos funcionales. (desde el requisito hasta la release correspondiente)
+Justificación de nuestro proyecto apoyada en la traza de los requisitos funcionales y versiones de nuestros sistemas.
 
 | It | Versión del Sistema | Componente | Versión de Componente | Dependnecias | Clases | Versión de Clase|Requisitos Funcionales|
 |:-----------:|:------------------:|:----------:|:----------:|:---------------:|:----:|:----------:|:------------:|
