@@ -18,7 +18,7 @@ Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a
 
 - Iteración 4: Problema en la planificación incicial, con ello creamos una planificación 2.0 manteniendo la planificación inicial pero con los cambios de la planificación 2.0.
 [Planificación 2.0](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificaci%C3%B3n-2.0)
-- Iteración 4: Corregir el apartado de branching de la wiki [Ramas ](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Gesti%C3%B3n-de-configuraci%C3%B3n-V2.0-%F0%9F%96%A5%EF%B8%8F#ramas-)
+- Iteración 4: Corregir el apartado de [branching](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Gestión-de-configuración-V2.0-🖥%EF%B8%8F#branching-)
 ***
 
 # Listado de versionado 🚀 
