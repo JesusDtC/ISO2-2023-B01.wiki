@@ -24,7 +24,7 @@ qué os ha parecido, cosas que cambiaríais, cosas que os hayan gustado y que no
 
 # Autoevalución personal 🧮  
 
-## ✴️Rubén Romero Fernández-Monge
+## ✴️Rubén Romero Fernández
 
 ***
 
