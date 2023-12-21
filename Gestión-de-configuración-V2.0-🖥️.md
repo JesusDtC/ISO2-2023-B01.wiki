@@ -23,7 +23,7 @@ Los principales cambios que hemos aprobado en el proyecto son dar la prioridad a
 
 # Listado de versionado 🚀 
 
-![Desarrollo ágil](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/01300dda-0a4e-44b8-94f1-b89d09319135)
+![Desarrollo ágil](https://github.com/JesusDtC/ISO2-2023-B01/assets/115485888/9b0361d2-280e-4c7b-9568-e2abdfcfcff3)
 
 Dentro de la versión podemos distinguir entre:
 - Servidor **(s)**
