@@ -24,24 +24,24 @@ qué os ha parecido, cosas que cambiaríais, cosas que os hayan gustado y que no
 
 # Autoevalución personal 🧮  
 
-## ✴️RUBÉN ROMERO FERNÁNDEZ-MONGE
+## ✴️Rubén Romero Fernández-Monge
 
 ***
 
-## ✴️DAVID CARROBLES
+## ✴️David Carrobles
 
 Una autoevaluación personal que incluya por un lado la nota individual que creéis que os merecéis y una descripción de lo que habéis aprendido o en qué habéis mejorado.
 ***
 
-## ✴️GEORGI ANGELOV
+## ✴️Georgi Angelov
 
 ***
 
-## ✴️IVÁN JIMÉNEZ 
+## ✴️Iván Jiménez 
 
 ***
 
-## ✴️JOSÉ JAVIER BOGADO CANDIA
+## ✴️José Javier Bogado Candia
 
 ***
 
