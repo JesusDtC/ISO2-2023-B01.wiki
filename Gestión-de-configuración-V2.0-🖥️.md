@@ -45,7 +45,7 @@ Dentro de la versión podemos distinguir entre:
 |   Final   | v.1.0.0                             | 19/01/24   | Versión final entregada al cliente                                         |
 ***
 
-# Ramas 🌲
+# Branching 🌲
 
 > IMPORTANTE: Tener en cuenta a partir de la iteración 4, en las anteriores no se sigue el mismo branching.
 
@@ -65,5 +65,5 @@ Además también hemos creado estas ramas en visual paradigm, a partir de la ite
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/4f8e6c7a-0d59-4cf0-b6b3-3ca391ef8dda)
 
 
-
+# Proceso de Gestión de Cambios :twisted_rightwards_arrows:
 
