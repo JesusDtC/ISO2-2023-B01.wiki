@@ -15,4 +15,7 @@ Ejercicio P1:
 
 [Grupo3: IVÁN JIMÉNEZ QUINTANA,JOSÉ JAVIER BOGADO CANDIA ](https://github.com/werth2002/ISO2023_B01_Testing_P3)
 
+
+# Reparto y organización 📋
+
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/39058929/7d2822d4-ba6e-4a2b-9e2c-d95c0ac00f56)
