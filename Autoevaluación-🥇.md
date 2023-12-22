@@ -49,6 +49,11 @@ Una autoevaluación personal que incluya por un lado la nota individual que cre�
 
 ## ✴️Jesús Díaz-Toledo Criado
 
+***
+
+## ✴️Arturo Avilés Morillas 
+Yo pienso que podría haberme involucrado más con el proyecto dado que hubo un momento en el que perdi el ritmo y me fue mas dificil el reincorporarme al flujo de trabajo, ciertamente mis compañeros han sido capaces de desarrollarlo de una manera magnífica resolviendo todos los problemas de manera rápida 
+
 # Listado de consejos para futuros alumnos :running::dash:
 
 
