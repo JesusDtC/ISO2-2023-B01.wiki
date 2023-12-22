@@ -20,11 +20,11 @@ Justificación de nuestro proyecto apoyada en la trazabilidad de los requisitos 
 
 ☑️ Cambios desde el comienzo hasta el final, podemos decir que el proyecto es una 💩, pero más pequeña que desde un inicio. Obteniendo un resultado muy satisfactorio.
 
-☑️ Hemos realizado un seguimiento esencial, donde cada miembro esté plenamente consciente de las tareas asignadas para asegurar una ejecución coherente, gracias a la labor del líder del proyecto.
+☑️ Hemos realizado un seguimiento esencial, donde cada miembro esté plenamente consciente de las tareas asignadas para asegurar una ejecución coherente.
 
-☑️ A partir de estas las reuniones de seguimiento con el profesor (Jefe) el proyecto tiene un giro de 180º ya que desde entonces necesitamos crear una Planificación 2.0 y una gestión de configuración 2.0.
+☑️ A partir de las reuniones de seguimiento con el profesor (Jefe) el proyecto tiene un giro de 180º replantenado muchas cosas, surge una Planificación 2.0 y una Gestión de Configuración 2.0.
 
-☑️ Hemos cumplido con el calendario realizando todos las tareas planificadas, en nuestro caso hasta la it-6 Análisis hasta su conclusión hoy día 22/12/23.
+☑️ Hemos cumplido con el calendario realizando todos las tareas planificadas, en nuestro caso hasta la Iteración 6 fase de Análisis hasta su conclusión a día de hoy 22/12/23.
 
 ☑️ Consideramos que nuestro trabajo y compromiso se merece una nota cercana al 9.
 
