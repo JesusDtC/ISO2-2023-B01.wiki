@@ -22,9 +22,11 @@ Justificación de nuestro proyecto apoyada en la trazabilidad de los requisitos 
 qué os ha parecido, cosas que cambiaríais, cosas que os hayan gustado y que no hayan gustado
 ***
 
-# Autoevalución personal 🧮  
+# Autoevaluación personal 🧮  
 
-## ✴️Rubén Romero Fernández
+## ✴️Rubén Romero Fernández-Monge
+
+Por mi parte creo que he estado bastante implicado en el trabajo del grupo y he cumplido con regularidad el trabajo que se me ha asignado, por otra parte agradecer a los miembros del grupo ya que la buena comunicación que hemos tenido ha facilitado mucho el trabajo en equipo. 
 
 ***
 
