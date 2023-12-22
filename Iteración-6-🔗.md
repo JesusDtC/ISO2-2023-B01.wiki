@@ -1,5 +1,7 @@
 Durante esta iteración 6 trabajaremos los siguientes casos de uso:
 
+# [Requisitos](https://github.com/JesusDtC/ISO2-2023-B01/issues/43) 📌 
+
 ✅ UC-5 Generar certificado de asistencia a los eventos.
 
 ✅ UC-13 Solicitar certificados de la asistencia.
@@ -16,7 +18,7 @@ Por parte de las versiones en esta iteración, son las siguientes:
 
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/4f0a891f-8e0c-4450-b04b-b4d284f07700)
 
-# Requisitos 📌 
+# [Requisitos](https://github.com/JesusDtC/ISO2-2023-B01/issues/44) 📌 
 
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/b5bf9efe-23d6-4fed-be37-4421e3d790b4)
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/0f874206-7ccb-42fb-b3df-6ed27acebacf)
