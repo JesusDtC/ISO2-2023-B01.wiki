@@ -55,6 +55,10 @@ Considero que mi nota estaría sobre un 8.
 
 ## ✴️Jesús Díaz-Toledo Criado
 
+Tuve el privilegio o la desfortuna según como lo mires de liderar el proyecto en el grupo, durante este cuatrimestre me he sentido como “un padre👪” recordando siempre cuando había que hacer las entregas: (Recordar que hay que subir análisis hoy…., Recordar que tenemos que actualizar las reuniones…, Recordar que tenemos que hacer las preguntas…, Recordar que tenemos que arreglar la gestión de configuración….), además asumí la responsabilidad de la asignación de tareas y coordinación del equipo, considero que mi capacidad para organizar y dirigir fue muy efectiva💯. Aunque nuestro proyecto es una 💩, al igual que él de todos los otros grupos, puedo decir es que es una buena forma de tener un primer contacto con el desarrollo de proyectos ISO,  es primera vez que utilizamos e implementamos diversas tecnologías, destacando el uso de Maven y GitHub. Gracias a este proyecto puedo decir que me puedo manejar usando estas herramientas, ya que mi conocimiento anteriormente era nulo. Por parte de mis compañeros, puedo decir que siento haber sido tan pesado, pero esto nos ha venido bien en realidad bajo mi punto de vista, todos hemos colaborado y si era necesario ayudábamos a miembros de equipos distinto para nuestro beneficio grupal.
+ 
+En conclusión, bien trabajos de otros años y el trabajo realizado por nuestra parte, puedo decir que nuestro proyecto lo veo bastante superior al resto de años anteriores y creo que nos merecemos una nota cercana al 9.
+
 ***
 
 ## ✴️Arturo Avilés Morillas 
