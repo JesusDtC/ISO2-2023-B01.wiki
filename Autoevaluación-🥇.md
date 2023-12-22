@@ -19,7 +19,7 @@ Justificación de nuestro proyecto apoyada en la trazabilidad de los requisitos 
 
 # Autoevaluación grupal de la asignatura 📟 
 
-qué os ha parecido, cosas que cambiaríais, cosas que os hayan gustado y que no hayan gustado
+El laboratorio ha sido diferente, nuestra experiencia con el equipo ha sido positiva, se nos han presentando nuevos retos y conocimientos, en el uso de herramientas como GitHub, Maven y Jacoco. Podemos decir que hemos tenido una buena comunicación grupal y constancia en el trabajo, obteniendo como resultado un muy buen trabajo.
 ***
 
 # Autoevaluación personal 🧮  
