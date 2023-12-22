@@ -26,6 +26,19 @@ Por parte de las versiones en esta iteración, son las siguientes:
 ***
 
 # Análisis  📌
+Servidor v0.6.0s
+
+
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/0083626f-9c87-46ea-a9f0-095e093162b8)
+
+Docente v0.5.0d
+
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/d1993474-e0c0-4e22-9c5f-e2a5ea529b53)
+
+Asistente v0.4.0asis
+
+![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/fa140e85-728f-4229-a52e-32c1d6dbf2e0)
+
 
 ***
 # Diseño  📌
