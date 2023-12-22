@@ -59,15 +59,15 @@ Yo pienso que podría haberme involucrado más con el proyecto dado que hubo un 
 
 # Listado de consejos para futuros alumnos :running::dash:
 
--**Organización**: Es OBLIGATORIO realizar reuniones de grupo semanalmente.
--**Constancia**: Se requiere gran dedicación desde el inicio del proyecto.
--**Comunicación**: Las reuniones no son suficientes para asegurar una comunicación continua y efectiva.
--**Seguimiento**: Es esencial que cada integrante esté consciente de sus tareas asignadas.
--**Comprensión**: Es fácil sentirse sobrepasado en algún momento durante el desarrollo del proyecto.
--**Recordatorios**: Cumplir con los plazos establecidos no es negociable.
--**Aprovechamiento**: Las reuniones de seguimiento con el profesor son una oportunidad de mejora.
--**Pruebas**: Es aconsejable tener un repositorio secundario dedicado a pruebas.
--**Equipo**: Ante todo ser un equipo con un compromiso colectivo.
+- **Organización**: Es OBLIGATORIO realizar reuniones de grupo semanalmente.
+- **Constancia**: Se requiere gran dedicación desde el inicio del proyecto.
+- **Comunicación**: Las reuniones no son suficientes para asegurar una comunicación continua y efectiva.
+- **Seguimiento**: Es esencial que cada integrante esté consciente de sus tareas asignadas.
+- **Comprensión**: Es fácil sentirse sobrepasado en algún momento durante el desarrollo del proyecto.
+- **Recordatorios**: Cumplir con los plazos establecidos no es negociable.
+- **Aprovechamiento**: Las reuniones de seguimiento con el profesor son una oportunidad de mejora.
+- **Pruebas**: Es aconsejable tener un repositorio secundario dedicado a pruebas.
+- **Equipo**: Ante todo ser un equipo con un compromiso colectivo.
 
 
 ***
