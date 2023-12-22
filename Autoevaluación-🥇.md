@@ -12,7 +12,7 @@ Justificación de nuestro proyecto apoyada en la traza de requisitos funcionales
 |[6](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Iteración-6-🔗)| [0.6.0s](https://github.com/JesusDtC/ISO2-2023-B01/tree/0.6.0s)<br/> [0.5.0d](https://github.com/JesusDtC/ISO2-2023-B01/tree/0.5.0d)<br/>  [0.4.0asis](https://github.com/JesusDtC/ISO2-2023-B01/tree/0.3.0asis) |C-S,<br /> C-D,<br /> C-Asis |0.6.0,<br /> 0.5.0,<br /> 0.4.0 || | |[RF5](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificación-2.0#docentes--),<br /> [RF13](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificación-2.0#asistentes-),<br /> [RF15](https://github.com/JesusDtC/ISO2-2023-B01/wiki/Planificación-2.0#asistentes-)|
 | [Release Alpha](https://github.com/JesusDtC/ISO2-2023-B01/tags) | [Alpha-0.5.0s](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Alpha-0.5.0s),<br />[Alpha-0.4.0d](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Alpha-0.4.0d),<br />[Alpha0.3.0asis](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Alpha-0.3.0asis),<br />[Alpha-0.2.0ad](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Alpha-0.2.0ad)| | || | ||
 |[Release Beta](https://github.com/JesusDtC/ISO2-2023-B01/tags)| [Beta-0.5.0s](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Beta-0.5.0s), [Beta-0.4.0d](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Beta-0.4.0d), [Beta-0.3.0asis](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Beta-0.3.0asis), [Beta-0.2.0ad](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Beta-0.2.0ad)| | || | ||
-|[Release Final](https://github.com/JesusDtC/ISO2-2023-B01/releases)| | | || | ||
+|[Release Final](https://github.com/JesusDtC/ISO2-2023-B01/tags)| | | || | ||
 
 
 ***
