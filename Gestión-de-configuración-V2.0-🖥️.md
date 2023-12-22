@@ -56,8 +56,8 @@ Tenemos las siguiente distribución de ramas:
 - [Personal Administrativo](https://github.com/JesusDtC/ISO2-2023-B01/tree/Administrativo)
    - En cada una de estas ramas tendremos subramas compuestas por la versión del sistema en un momento dado.
 - Una rama [Gestión de configuración](https://github.com/JesusDtC/ISO2-2023-B01/tree/Gestión-de-Configuración)
-- Una rama para la versión Alpha.
-- Una rama para la versión Beta.
+- Una release Alpha por cada sistema.
+- Una release Betapor cada sistema.
 - Rama [Main/Master](https://github.com/JesusDtC/ISO2-2023-B01) en la que convergirán el resto de ramas que compondrán la versión final.
 
 ![Branches drawio](https://github.com/JesusDtC/ISO2-2023-B01/assets/39058929/f631b936-0c34-4abf-b327-41bed8cb821c)
