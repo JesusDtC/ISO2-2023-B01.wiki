@@ -15,7 +15,6 @@ Justificación de nuestro proyecto apoyada en la trazabilidad de los requisitos 
 |[Release Final](https://github.com/JesusDtC/ISO2-2023-B01/tags)| [Final-0.5.0s](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Final-0.5.0s), [Final-0.4.0d](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Final-0.4.0d), [Final-0.3.0asis](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Final-0.3.0asis), [Final-0.2.0ad](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Final-0.2.0ad) | | || | ||
 
 
-El laboratorio ha sido diferente, nuestra experiencia con el equipo ha sido positiva, se nos han presentando nuevos retos y conocimientos, en el uso de herramientas como GitHub, Maven y Jacoco. Podemos decir que hemos tenido una buena comunicación grupal y constancia en el trabajo, obteniendo como resultado un muy buen trabajo.
 
 ☑️ La realización de reuniones grupales de manera semanal en imperativa y continua.
 
@@ -23,17 +22,23 @@ El laboratorio ha sido diferente, nuestra experiencia con el equipo ha sido posi
 
 ☑️ Hemos realizado un seguimiento esencial, donde cada miembro esté plenamente consciente de las tareas asignadas para asegurar una ejecución coherente, gracias a la labor del líder del proyecto.
 
-☑️ Las reuniones de seguimiento con el profesor son una oportunidad de mejora.
+☑️ A partir de estas las reuniones de seguimiento con el profesor (Jefe) el proyecto tiene un giro de 180º ya que desde entonces necesitamos crear una Planificación 2.0 y una gestión de configuración 2.0.
 
-☑️ A partir de estas reuniones el proyecto tiene un giro de 180º ya que desde entonces necesitamos crear una Planificación 2.0 y una gestión de configuración 2.0
+☑️ Hemos cumplido con el calendario realizando todos las tareas planificadas, en nuestro caso hasta la it-6 Análisis hasta su conclusión hoy día 22/12/23.
 
-☑️ Hemos cumplido con el calendario realizando todos las tareas a realizar, en nuestro caso hasta la it-6 Análisis hasta su conclusión hoy día 22/12/23
+☑️ Consideramos que nuestro trabajo y compromiso se merece una nota cercana al 9.
 
 ***
 
 # Autoevaluación grupal de la asignatura 📟 
 
+Es un laboratorio diferente simulando nuestra primera toma de contacto con algo parecido a lo que nos encontraremos allí fuera. 
 
+Nos hemos enfrentado a dificultades tanto técnicas (GitHub, Maven y JUnit) como de gestión de equipo al trabajar en un grupo relativamente grande (7 integrantes), nos hemos adentrado en una dinámica de colaboración y autonomía propia que era nueva para nosotros donde cada uno de nosotros ha tenido la oportunidad de tomar iniciativas y responsabilidades propias.
+
+Han surgido conflictos, problemas, imprevistos que hemos intentado sanizar de la mejor forma posible, esta experiencia nos ha enseñado la importancia de la adaptabilidad y la flexibilidad en un entorno de trabajo colaborativo aprendido a equilibrar las opiniones y fortalezas de cada miembro.
+
+En resumen, este laboratorio ha sido más que un ejercicio académico; ha sido una valiosa preparación para nuestras futuras carreras.
 
 ***
 
