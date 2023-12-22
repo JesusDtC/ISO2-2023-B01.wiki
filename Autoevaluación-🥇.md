@@ -39,7 +39,10 @@ Una autoevaluación personal que incluya por un lado la nota individual que cre�
 
 ***
 
-## ✴️Iván Jiménez 
+## ✴️Iván Jiménez Quintana
+
+Yo pienso que este laboratorio es bastante distinto comparado con los demás de la carrera y que conforme avanzabamos cada vez iban apareciendo nuevos retos y más conocimientos que aprender, que creo que al final hemos sabido solventar bien. Pero creo que aunque ha sido un poco más trabajoso que otros al final merecerá la pena porque hemos aprendido en el uso de GitHub, Maven, Jacoco, etc...  Además estoy muy contento y agradecido con mis otros miembros del grupo, con los cuáles ha habido una gran comunicación y hemos sido muy constantes en el trabajo grupal como en el trabajo de parejas. Me gustaría mencionar especialmente a Jesús el cuál ha estado detrás de nosotros y siempre ha estado pendiente por si a alguien se le olvidaba algo. Ha sido una manera distinta de enfocar el trabajo respecto a otras asignaturas, y creo que hemos conseguido ser un grupo que trabajando bien en equipo hemos hecho un buen trabajo.
+En mi opinión creo que he cumplido con el trabajo que he tenido que realizar e intentado hacerlo de la mejor manera posible, y me he implicado en el trabajo en grupo, por eso creo que mi nota debe rondar en un 8.
 
 ***
 
