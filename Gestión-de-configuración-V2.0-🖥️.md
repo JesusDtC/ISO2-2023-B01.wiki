@@ -50,13 +50,12 @@ Dentro de la versión podemos distinguir entre:
 > IMPORTANTE: Tener en cuenta a partir de la iteración 4, en las anteriores no se sigue el mismo branching.
 
 Tenemos las siguiente distribución de ramas: 
-- Hemos decidido tener una rama por sistema:
-   - [Servidor](https://github.com/JesusDtC/ISO2-2023-B01/tree/Servidor)
-   - [Docentes](https://github.com/JesusDtC/ISO2-2023-B01/tree/Docente)
-   - [Asistentes](https://github.com/JesusDtC/ISO2-2023-B01/tree/Asistente)
-   - [Personal Administrativo](https://github.com/JesusDtC/ISO2-2023-B01/tree/Administrativo)
-      - En cada una de estas ramas tendremos subramas compuestas por la versión del sistema en un momento dado.
-   - Una rama [Gestión de configuración](https://github.com/JesusDtC/ISO2-2023-B01/tree/Gestión-de-Configuración)
+- [Servidor](https://github.com/JesusDtC/ISO2-2023-B01/tree/Servidor)
+- [Docentes](https://github.com/JesusDtC/ISO2-2023-B01/tree/Docente)
+- [Asistentes](https://github.com/JesusDtC/ISO2-2023-B01/tree/Asistente)
+- [Personal Administrativo](https://github.com/JesusDtC/ISO2-2023-B01/tree/Administrativo)
+   - En cada una de estas ramas tendremos subramas compuestas por la versión del sistema en un momento dado.
+- Una rama [Gestión de configuración](https://github.com/JesusDtC/ISO2-2023-B01/tree/Gestión-de-Configuración)
 - Una rama para la versión Alpha.
 - Una rama para la versión Beta.
 - Rama [Main/Master](https://github.com/JesusDtC/ISO2-2023-B01) en la que convergirán el resto de ramas que compondrán la versión final.
