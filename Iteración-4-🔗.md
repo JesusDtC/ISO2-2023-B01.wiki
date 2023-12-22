@@ -1,10 +1,10 @@
-# Requisitos 📌 
+# [Requisitos](https://github.com/JesusDtC/ISO2-2023-B01/issues/23) 📌 
 
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/7b2466c9-648f-4b7f-95a8-71d8ed5b1c02)
 
 ***
 
-# Análisis  📌
+# [Análisis](https://github.com/JesusDtC/ISO2-2023-B01/issues/24)  📌
 
 RF-3
 
@@ -20,7 +20,7 @@ RF-12
 
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/115485888/e6b24d43-87e3-461b-91c2-4e1648c792cc)
 
-# Diseño  📌
+# [Diseño](https://github.com/JesusDtC/ISO2-2023-B01/issues/25)  📌
 
 - En esta iteración hemos dividida el esquema en docentes, asistentes y sistema. Hemos añadido las funcionalidades de: Abrir eventos para recoger asistencia, Añadir los eventos a sus calendarios y Valorar un evento a la capa de dominio.
 
@@ -37,11 +37,12 @@ Asistente en v0.3.0asis
 
 
 ***
-# Implementación  📌
+# [Implementación](https://github.com/JesusDtC/ISO2-2023-B01/issues/26)  📌
 
 En esta iteración 4, el grupo de implementación creó las nuevas clases necesarias para implementar las funcionalidades de los casos de usos incluidos en esta iteración, se han creado las clases y métodos necesarios de cada sistema.
 ***
-# Pruebas  📌
+
+# [Pruebas](https://github.com/JesusDtC/ISO2-2023-B01/issues/27)  📌
 
 En esta última fase de pruebas hemos añadido la dependencia de Junit en el pom.xml de la iteración 4 para los test
 ***
