@@ -1,4 +1,4 @@
-# Requisitos 📌 
+# [Requisitos](https://github.com/JesusDtC/ISO2-2023-B01/issues/1) 📌 
 
 > Como primera prioridad de nuestro proyecto desarrollaremos nuestro caso de uso 1, que se basa en el desarrollo de dos sistemas (cliente-servidor). Hemos identificado que en función de quién esté iniciando sesión los potenciales actores pueden ser: Docentes, Personal de Administración y Asistentes. De la misma forma hemos identificado varias interfaces que es lo primero que implementaremos para validar y dar acceso a los usuarios al resto de funcionalidades que se irán implementando.
 La aplicación debe gestionar información importante, que se almacenará en una base de datos siguiendo el modelo relacional. Elegimos MySQL. Para interactuar con la base de datos, usaremos JDBC en lugar de capas de abstracción como ORM. En cuanto a la interfaz de usuario, optamos por Java Swing y utilizaremos el complemento WindowBuilder en Eclipse para agilizar el desarrollo.
@@ -20,7 +20,7 @@ El usuario debe poder:
 
 ***
 
-# Análisis  📌
+# [Análisis](https://github.com/JesusDtC/ISO2-2023-B01/issues/2)  📌
 
 - Desde el punto de vista del análisis estático obtenemos el siguiente diagrama:
 - Donde por un lado el usuario podrá hacer login en la interfaz de usuario,  y por otro el control de registro se encargara de recuperar credenciales y validarlos. Y esto dará acceso al usuario.
@@ -30,7 +30,8 @@ El usuario debe poder:
 >[!Note]
 > Aquí el archivo de requisitos y análisis 📲  [IT_1_Req&Ana.vpp](https://github.com/JesusDtC/ISO2-2023-B01/blob/main/IT_1_Req%26Ana.vpp)
 ***
-# Diseño  📌
+
+# [Diseño](https://github.com/JesusDtC/ISO2-2023-B01/issues/3)  📌
 
 - Todos los usuarios son agrupados en la misma clase Usuario cuyos objetos pueden ser de diferente tipoUsuario.
 - El registro y validación de los usuarios seria mediante la clase RegistroUsuario y se muestran en la misma pantalla.
@@ -38,11 +39,11 @@ El usuario debe poder:
 
 ![it1](https://github.com/JesusDtC/ISO2-2023-B01/assets/114737693/a9fc5f8b-4585-4b59-908e-e1db569b748c)
 ***
-# Implementación  📌
+# [Implementación](https://github.com/JesusDtC/ISO2-2023-B01/issues/4)  📌
 Se ha creado el proyecto en maven con el arquetipo basico maven-archetype-quickstart y se ha seguido el desarrollo a partir de las clases de la etapa de diseño
 
 ***
-# Pruebas  📌
+# [Pruebas](https://github.com/JesusDtC/ISO2-2023-B01/issues/5)  📌
 Se ha realizado las pruebas con la herramienta maven en eclipse
 [test1](https://ibb.co/ZBdSX0Y)
 
