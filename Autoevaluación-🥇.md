@@ -20,10 +20,15 @@ Justificación de nuestro proyecto apoyada en la trazabilidad de los requisitos 
 # Autoevaluación grupal de la asignatura 📟 
 
 El laboratorio ha sido diferente, nuestra experiencia con el equipo ha sido positiva, se nos han presentando nuevos retos y conocimientos, en el uso de herramientas como GitHub, Maven y Jacoco. Podemos decir que hemos tenido una buena comunicación grupal y constancia en el trabajo, obteniendo como resultado un muy buen trabajo.
+
 ☑️ La realización de reuniones grupales de manera semanal en imperativa y continua.
+
 ☑️ Cambios desde el comienzo hasta el final, podemos decir que el proyecto es una 💩, pero más pequeña que desde un inicio. Obteniendo un resultado muy satisfactorio.
+
 ☑️ Hemos realizado un seguimiento esencial, donde cada miembro esté plenamente consciente de las tareas asignadas para asegurar una ejecución coherente, gracias a la labor del líder del proyecto.
+
 ☑️ Las reuniones de seguimiento con el profesor son una oportunidad de mejora.
+
 ☑️ A partir de estas reuniones el proyecto tiene un giro de 180º ya que desde entonces necesitamos crear una Planificación 2.0 y una gestión de configuración 2.0
 
 ***
