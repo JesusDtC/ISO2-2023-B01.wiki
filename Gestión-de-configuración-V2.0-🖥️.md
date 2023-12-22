@@ -56,7 +56,7 @@ Tenemos las siguiente distribución de ramas:
    - [Asistentes](https://github.com/JesusDtC/ISO2-2023-B01/tree/Asistente)
    - [Personal Administrativo](https://github.com/JesusDtC/ISO2-2023-B01/tree/Administrativo)
       - En cada una de estas ramas tendremos subramas compuestas por la versión del sistema en un momento dado.
-   - Una rama [Gestión de configuración](En cada una de estas ramas tendremos subramas compuestas por la versión del sistema en un momento dado.)
+   - Una rama [Gestión de configuración](https://github.com/JesusDtC/ISO2-2023-B01/tree/Gestión-de-Configuración)
 - Una rama para la versión Alpha.
 - Una rama para la versión Beta.
 - Rama [Main/Master](https://github.com/JesusDtC/ISO2-2023-B01) en la que convergirán el resto de ramas que compondrán la versión final.
