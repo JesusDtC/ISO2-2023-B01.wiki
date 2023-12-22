@@ -34,11 +34,11 @@ Justificación de nuestro proyecto apoyada en la trazabilidad de los requisitos 
 
 Es un laboratorio diferente simulando nuestra primera toma de contacto con algo parecido a lo que nos encontraremos allí fuera. 
 
-Nos hemos enfrentado a dificultades tanto técnicas (GitHub, Maven y JUnit) como de gestión de equipo al trabajar en un grupo relativamente grande (7 integrantes), nos hemos adentrado en una dinámica de colaboración y autonomía propia que era nueva para nosotros donde cada uno de nosotros ha tenido la oportunidad de tomar iniciativas y responsabilidades propias.
+Nos hemos enfrentado a dificultades tanto técnicas (GitHub, Maven, JUnit) como de gestión de equipo, al trabajar en un grupo relativamente grande (7 integrantes) nos hemos adentrado en una dinámica de colaboración y autonomía propia que era nueva para nosotros donde cada uno de nosotros ha tenido la oportunidad de tomar iniciativas y responsabilidades propias.
 
-Han surgido conflictos, problemas, imprevistos que hemos intentado sanizar de la mejor forma posible, esta experiencia nos ha enseñado la importancia de la adaptabilidad y la flexibilidad en un entorno de trabajo colaborativo aprendido a equilibrar las opiniones y fortalezas de cada miembro.
+Han surgido dudas, conflictos, problemas, imprevistos que hemos intentado sanizar de la mejor forma posible, esta experiencia nos ha enseñado la importancia de la adaptabilidad y la flexibilidad en un entorno de desarrollo sowtware colaborativo aprendido a equilibrar las opiniones y fortalezas de cada miembro del grupo.
 
-En resumen, este laboratorio ha sido más que un ejercicio académico; ha sido una valiosa preparación para nuestras futuras carreras.
+En resumen, este laboratorio ha sido más que un ejercicio académico; ha sido una valiosa preparación para nuestras futuras carreras, algo que agradecemos a nuestros profesores.
 
 ***
 
