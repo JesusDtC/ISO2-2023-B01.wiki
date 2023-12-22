@@ -55,6 +55,7 @@ Tenemos las siguiente distribución de ramas:
    - [Docentes](https://github.com/JesusDtC/ISO2-2023-B01/tree/Docente)
    - [Asistentes](https://github.com/JesusDtC/ISO2-2023-B01/tree/Asistente)
    - [Personal Administrativo](https://github.com/JesusDtC/ISO2-2023-B01/tree/Administrativo)
+      - a
 - Una rama para la versión Alpha.
 - Una rama para la versión Beta.
 - Rama [Main/Master](https://github.com/JesusDtC/ISO2-2023-B01) en la que convergirán el resto de ramas que compondrán la versión final.
