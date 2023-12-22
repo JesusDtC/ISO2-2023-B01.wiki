@@ -15,10 +15,6 @@ Justificación de nuestro proyecto apoyada en la trazabilidad de los requisitos 
 |[Release Final](https://github.com/JesusDtC/ISO2-2023-B01/tags)| [Final-0.5.0s](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Final-0.5.0s), [Final-0.4.0d](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Final-0.4.0d), [Final-0.3.0asis](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Final-0.3.0asis), [Final-0.2.0ad](https://github.com/JesusDtC/ISO2-2023-B01/releases/tag/Final-0.2.0ad) | | || | ||
 
 
-***
-
-# Autoevaluación grupal de la asignatura 📟 
-
 El laboratorio ha sido diferente, nuestra experiencia con el equipo ha sido positiva, se nos han presentando nuevos retos y conocimientos, en el uso de herramientas como GitHub, Maven y Jacoco. Podemos decir que hemos tenido una buena comunicación grupal y constancia en el trabajo, obteniendo como resultado un muy buen trabajo.
 
 ☑️ La realización de reuniones grupales de manera semanal en imperativa y continua.
@@ -32,6 +28,12 @@ El laboratorio ha sido diferente, nuestra experiencia con el equipo ha sido posi
 ☑️ A partir de estas reuniones el proyecto tiene un giro de 180º ya que desde entonces necesitamos crear una Planificación 2.0 y una gestión de configuración 2.0
 
 ☑️ Hemos cumplido con el calendario realizando todos las tareas a realizar, en nuestro caso hasta la it-6 Análisis hasta su conclusión hoy día 22/12/23
+
+***
+
+# Autoevaluación grupal de la asignatura 📟 
+
+
 
 ***
 
