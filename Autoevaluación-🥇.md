@@ -70,6 +70,7 @@ Yo pienso que podría haberme involucrado más con el proyecto dado que hubo un 
 - **Pruebas**: Es aconsejable tener un repositorio secundario dedicado a pruebas.
 - **Equipo**: Ante todo ser un equipo con un compromiso colectivo.
 
-![ThisIsFine](https://github.com/JesusDtC/ISO2-2023-B01/assets/39058929/d40ce270-be1a-4a5d-8c73-9104a3fad0c9)
+![ThisIsFine](https://github.com/JesusDtC/ISO2-2023-B01/assets/39058929/f21a6eeb-0055-4cd7-9de8-c97c95628205)
+
 
 ***
