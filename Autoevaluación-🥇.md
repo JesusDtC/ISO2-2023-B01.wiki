@@ -58,6 +58,7 @@ En mi opinión creo que he cumplido con el trabajo que he tenido que realizar e 
 Yo pienso que podría haberme involucrado más con el proyecto dado que hubo un momento en el que perdi el ritmo y me fue mas dificil el reincorporarme al flujo de trabajo, ciertamente mis compañeros han sido capaces de desarrollarlo de una manera magnífica resolviendo todos los problemas de manera rápida 
 
 # Listado de consejos para futuros alumnos :running::dash:
+
 -**Organización**: Es OBLIGATORIO realizar reuniones de grupo semanalmente.
 -**Constancia**: Se requiere gran dedicación desde el inicio del proyecto.
 -**Comunicación**: Las reuniones no son suficientes para asegurar una comunicación continua y efectiva.
