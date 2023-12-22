@@ -52,6 +52,12 @@ Por mi parte creo que he estado bastante implicado en el trabajo del grupo y he 
 
 ## ✴️David Carrobles
 
+Para empezar, creo que todos los miembros del equipo han trabajado muy bien, a excepcion de Arturo, ya que todas las tareas se han cargado a tiempo (cabe mencionar que Jesús nos iba recordando las fechas de entrega y realización de las cosas que se retrasaban mas de lo normal o de las que no se tenian en cuenta y se iba acercando el dia de entrega) es por eso que no ha habido ningún retraso. Esta sincronización se debe a la buena comunicación del equipo al principio y al final ya que considero que el equipo tiene una buena sintonía y cooperación entre los miembros. También me gustaría destacar las reuniones ya que han sido muy colaborativas y útiles para la realización del proyecto a medida que aumentaba su dificultad y surgían nuevas dudas.
+
+Cabe mencionar que yo personalmente opino que se deberia de orientar un poco mas el proyecto al comienzo de las practicas, para que no tengamos que "pelearnos" con todas las herramientas que se necesitan para abordar el proyecto.
+
+En general, me he sentido a gusto en el equipo, especialmente como compañeros de trabajo, ya que si había algún problema lo resolvíamos de forma cooperativa. En conclusión, independientemente de la nota final, creo que todos hemos aprendido cosas nuevas, especialmente sobre ingeniería del software, y hemos adquirido una experiencia que puede ser útil en el futuro, porque tengo la sensacion de que estas practicas en concreto si seran utiles y aplicables a la hora de desempeñar un trabajo profesional. Considero que de manera objetiva el equipo se merece un 9.
+
 ***
 
 ## ✴️Georgi Angelov
