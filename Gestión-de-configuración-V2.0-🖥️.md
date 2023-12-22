@@ -51,13 +51,13 @@ Dentro de la versión podemos distinguir entre:
 
 Tenemos las siguiente distribución de ramas: 
 - Hemos decidido tener una rama por sistema:
-   - Servidor
-   - Docentes
-   - Asistentes
-   - Personal Administrativo
+   - [Servidor](https://github.com/JesusDtC/ISO2-2023-B01/tree/Servidor)
+   - [Docentes](https://github.com/JesusDtC/ISO2-2023-B01/tree/Docente)
+   - [Asistentes](https://github.com/JesusDtC/ISO2-2023-B01/tree/Asistente)
+   - [Personal Administrativo](https://github.com/JesusDtC/ISO2-2023-B01/tree/Administrativo)
 - Una rama para la versión Alpha.
 - Una rama para la versión Beta.
-- Rama Main/Master en la que convergirán el resto de ramas que compondrán la versión final.
+- Rama [Main/Master](https://github.com/JesusDtC/ISO2-2023-B01) en la que convergirán el resto de ramas que compondrán la versión final.
 
 ![Branches drawio](https://github.com/JesusDtC/ISO2-2023-B01/assets/39058929/f631b936-0c34-4abf-b327-41bed8cb821c)
 
