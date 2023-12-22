@@ -48,6 +48,8 @@ En mi opinión creo que he cumplido con el trabajo que he tenido que realizar e 
 
 ## ✴️José Javier Bogado Candia
 
+Estoy bastante contento con el trabajo realizado, creo que ha habido una gran implicación en el proyecto, tanto mía como del resto del equipo.
+El ritmo del equipo invitaba a trabajar día a día, una gran comunicación desde el principio y mucha ayuda por parte de los compañeros, me llevo la experiencia con herramientas como git o maven.
 ***
 
 ## ✴️Jesús Díaz-Toledo Criado
