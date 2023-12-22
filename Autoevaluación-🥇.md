@@ -31,6 +31,8 @@ El laboratorio ha sido diferente, nuestra experiencia con el equipo ha sido posi
 
 ☑️ A partir de estas reuniones el proyecto tiene un giro de 180º ya que desde entonces necesitamos crear una Planificación 2.0 y una gestión de configuración 2.0
 
+☑️ Hemos cumplido con el calendario realizando todos las tareas a realizar, en nuestro caso hasta la it-6 Análisis hasta su conclusión hoy día 22/12/23
+
 ***
 
 # Autoevaluación personal 🧮  
