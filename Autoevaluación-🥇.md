@@ -36,6 +36,7 @@ Una autoevaluación personal que incluya por un lado la nota individual que cre�
 ***
 
 ## ✴️Georgi Angelov
+Considero que me he involucrado en todas las fases del proyecto y he tenido compromiso y constancia con las tareas que me fueron asignadas. También me siento satisfecho con la contribución de mis compañeros y el resultado final de nuestro proyecto.
 
 ***
 
@@ -68,6 +69,8 @@ Yo pienso que podría haberme involucrado más con el proyecto dado que hubo un 
 - **Aprovechamiento**: Las reuniones de seguimiento con el profesor son una oportunidad de mejora.
 - **Pruebas**: Es aconsejable tener un repositorio secundario dedicado a pruebas.
 - **Equipo**: Ante todo ser un equipo con un compromiso colectivo.
+
+![ThisIsFine](https://github.com/JesusDtC/ISO2-2023-B01/assets/39058929/74651eb0-3fe3-4baf-8e74-d8a33e3cf802)
 
 
 ***
