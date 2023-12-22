@@ -35,7 +35,7 @@ Por mi parte creo que he estado bastante implicado en el trabajo del grupo y he 
 ***
 
 ## ✴️Georgi Angelov
-Considero que me he involucrado en todas las fases del proyecto y he tenido compromiso y constancia con las tareas que me fueron asignadas. También me siento satisfecho con la contribución de mis compañeros y el resultado final de nuestro proyecto.
+Considero que me he involucrado en todas las fases del proyecto y he tenido compromiso y constancia con las tareas que me fueron asignadas. También me siento satisfecho con la contribución de mis compañeros y el resultado final de nuestro proyecto. Considero que mi nota estaría sobre un 9.
 
 ***
 
