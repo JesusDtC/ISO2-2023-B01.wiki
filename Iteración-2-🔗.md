@@ -1,4 +1,4 @@
-# Requisitos 📌 
+# [Requisitos](https://github.com/JesusDtC/ISO2-2023-B01/issues/7) 📌 
 En primer lugar nuestro intención para realizar en la iteración 2 eran hacer los casos de usos siguientes:
 >- ✔️UC2 (Añadir, editar, borrar, mostrar información y planificar horarios de sus eventos), 
 >- ✔️ UC15 (Asignar alumnos a una asignatura), 
@@ -19,7 +19,7 @@ Y para los casos de uso 15 y 16 han de ser realizados por el personal administra
 
 ***
 
-# Análisis  📌
+# [Análisis](https://github.com/JesusDtC/ISO2-2023-B01/issues/8)  📌
 - En cuanto al análisis podemos diferenciar dos diagramas pues el caso de uso 15 y 16 son prácticamente idénticos.
 - El primer diagrama seria el siguiente, en este el docente a través de una interfaz altera los datos de los eventos los cuales son revisados para asegurarnos que sean viables y luego son almacenados en la base de datos.
 
@@ -30,7 +30,7 @@ Y para los casos de uso 15 y 16 han de ser realizados por el personal administra
 ![WhatsApp Image 2023-11-15 at 12 53 39](https://github.com/JesusDtC/ISO2-2023-B01/assets/146983233/6d503826-e7d3-4cd9-bffc-c9296b12f70f)
 
 ***
-# Diseño  📌
+# [Diseño](https://github.com/JesusDtC/ISO2-2023-B01/issues/9)  📌
 
 En esta iteración 2 hemos añadido dentro del dominio del servidor los tipos de usuario: 
 - Docente
@@ -45,11 +45,11 @@ Además de esto, hemos creado las clases:
 
 
 ***
-# Implementación  📌
+# [Implementación](https://github.com/JesusDtC/ISO2-2023-B01/issues/10)  📌
 
 Se ha continuado el proyecto en maven con el arquetipo basico maven-archetype-quickstart y se ha seguido el desarrollo a partir de las clases de la etapa de diseño
 ***
-# Pruebas  📌
+# [Pruebas](https://github.com/JesusDtC/ISO2-2023-B01/issues/11)  📌
 
 Se ha realizado las pruebas con la herramienta maven en eclipse
 
