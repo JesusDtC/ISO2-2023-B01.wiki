@@ -4,7 +4,7 @@ Ejercicio P1:
 # 🥇  Problema 1 
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/bbaf8aea-3263-40fd-94cc-918cd06d0959)
 
-[Grupo 1: GEORGI ANGELOV CHERVENYASHKI, JESÚS DÍAZ-TOLEDO CRIADO](https://github.com/Iam-Jorge/ISO2023-B01-Testing-P1.git)
+[Grupo 1: GEORGI ANGELOV, JESÚS DÍAZ-TOLEDO CRIADO](https://github.com/Iam-Jorge/ISO2023-B01-Testing-P1.git)
 
 # 🥈 Problema 2
 ![image](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/4ce49a02-cf17-4071-b85d-92be60a48d6a)
