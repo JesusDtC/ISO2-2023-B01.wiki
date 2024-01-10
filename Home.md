@@ -7,11 +7,11 @@ Los integrantes para abordar este proyecto son los siguientes:
 
 - ✴️ JESÚS DÍAZ-TOLEDO CRIADO - Project manager
 - ✴️ DAVID CARROBLES ILLÁN - Secretary
-- ✴️ GEORGI ANGELOV CHERVENYASHKI 
-- ✴️ ARTURO AVILÉS MORILLAS 
-- ✴️ IVÁN JIMÉNEZ QUINTANA 
+- ✴️ IVÁN JIMÉNEZ QUINTANA
+- ✴️ GEORGI ANGELOV
 - ✴️ RUBEN ROMERO FERNANDEZ MONGE 
-- ✴️ JOSÉ JAVIER BOGADO CANDIA 
+- ✴️ JOSÉ JAVIER BOGADO CANDIA
+- ✴️ ARTURO AVILÉS MORILLAS 
 
 ![logo-footer](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/2fcff35f-4390-40c4-b6c0-ec7adc5af043)
 ![LogoESI_cabecera-1](https://github.com/JesusDtC/ISO2-2023-B01/assets/148382926/1a174d3e-f1cc-4124-891d-39e8786f40d6)
